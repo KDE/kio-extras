@@ -114,7 +114,7 @@ bool KMTPd::checkDevice(const Solid::Device &solidDevice)
 
                     LIBMTP_mtpdevice_t *mtpDevice = LIBMTP_Open_Raw_Device_Uncached(rawDevice);
                     if (mtpDevice) {
-                        auto device = new MTPDevice(QStringLiteral("/modules/kmtpd/device%1").arg(m_devices.count()), mtpDevice, rawDevice, solidDevice.udi());
+                        auto device = new MTPDevice(QStringLiteral("/modules/kmtpd/device%1").arg(m_nextDeviceId++), mtpDevice, rawDevice, solidDevice.udi());
 
                         // Always let MTPDevice know any changes to devices. It might be helpful Daemon interfaces
                         connect(this, &KMTPd::devicesChanged, device, [device] {

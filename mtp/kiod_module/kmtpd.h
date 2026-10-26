@@ -32,6 +32,7 @@ private:
     MTPDevice *deviceFromUdi(const QString &udi) const;
 
     QList<MTPDevice *> m_devices;
+    quint64 m_nextDeviceId = 0;
 
 public Q_SLOTS:
     // D-Bus methods
