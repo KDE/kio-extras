@@ -29,6 +29,7 @@ target_link_libraries(
    kio_activities
    Qt::Sql
    KF6::KIOCore
+   KF6::ConfigCore
    KF6::DBusAddons
    Plasma::Activities
    KF6::I18n
@@ -50,6 +51,7 @@ target_link_libraries(
    kio_activities_a
    Qt::Sql
    KF6::KIOCore
+   KF6::ConfigCore
    KF6::DBusAddons
    Plasma::Activities
    KF6::I18n

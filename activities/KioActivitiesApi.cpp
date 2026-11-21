@@ -23,6 +23,7 @@
 #include <QStandardPaths>
 #include <QUrl>
 
+#include <KDesktopFile>
 #include <KIO/StatJob>
 #include <KLocalizedString>
 #include <KUser>
@@ -115,7 +116,11 @@ KIO::UDSEntry ActivitiesProtocolApi::filesystemEntry(const QString &path)
     // QProcess::execute("kdialog", { "--passivepopup", mangled });
 
     uds.replace(KIO::UDSEntry::UDS_NAME, mangled);
-    uds.replace(KIO::UDSEntry::UDS_DISPLAY_NAME, url.fileName());
+    QString displayName;
+    if (KDesktopFile::isDesktopFile(path)) {
+        displayName = KDesktopFile(path).readName();
+    }
+    uds.replace(KIO::UDSEntry::UDS_DISPLAY_NAME, displayName.isEmpty() ? url.fileName() : displayName);
     uds.replace(KIO::UDSEntry::UDS_TARGET_URL, url.url());
     uds.replace(KIO::UDSEntry::UDS_LOCAL_PATH, path);
 
