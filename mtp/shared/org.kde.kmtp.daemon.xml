@@ -24,6 +24,7 @@
         <property name="version" type="s" access="read"/>
 
         <!-- listDevices: The currently discovered and connected devices in the daemon.
+            Opens the attached devices that are not open yet.
             @devices: A list of the currently accessible devices represented as an array of D-Bus object paths.
         -->
         <method name="listDevices">

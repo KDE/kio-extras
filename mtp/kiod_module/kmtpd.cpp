@@ -9,8 +9,6 @@
 
 #include "kmtpd.h"
 
-#include <chrono>
-
 #include <QDBusConnection>
 #include <QDebug>
 
@@ -25,8 +23,6 @@
 #include "mtpprotocols_p.h"
 #include "mtpdevice.h"
 
-using namespace std::chrono_literals;
-
 K_PLUGIN_CLASS_WITH_JSON(KMTPd, "kmtpd.json")
 
 namespace
@@ -40,6 +36,16 @@ bool isSupportedMtpPlayer(const Solid::Device &device)
     const auto *player = device.as<Solid::PortableMediaPlayer>();
     return player && KMTP::supportsMtpProtocol(player->supportedProtocols());
 }
+
+QStringList attachedUdis()
+{
+    QStringList udis;
+    const auto devices = Solid::Device::listFromQuery(KMTP::mtpPlayerPredicate());
+    for (const Solid::Device &device : devices) {
+        udis.append(device.udi());
+    }
+    return udis;
+}
 }
 
 KMTPd::KMTPd(QObject *parent, const QList<QVariant> &parameters)
@@ -48,11 +54,6 @@ KMTPd::KMTPd(QObject *parent, const QList<QVariant> &parameters)
     Q_UNUSED(parameters)
 
     LIBMTP_Init();
-
-    // search for already connected devices
-    for (const Solid::Device &solidDevice : Solid::Device::listFromQuery(KMTP::mtpPlayerPredicate())) {
-        checkDevice(solidDevice);
-    }
 
     auto notifier = Solid::DeviceNotifier::instance();
     connect(notifier, &Solid::DeviceNotifier::deviceAdded, this, &KMTPd::deviceAdded);
@@ -72,6 +73,18 @@ KMTPd::~KMTPd()
 QString KMTPd::version() const
 {
     return QStringLiteral(LIBMTP_VERSION_STRING);
+}
+
+void KMTPd::openAttachedDevices()
+{
+    QStringList openUdis;
+    for (const MTPDevice *device : std::as_const(m_devices)) {
+        openUdis.append(device->udi());
+    }
+
+    m_openPolicy.openDevices(attachedUdis(), openUdis, [this](const QString &udi) {
+        return checkDevice(Solid::Device(udi));
+    });
 }
 
 bool KMTPd::checkDevice(const Solid::Device &solidDevice)
@@ -121,10 +134,8 @@ bool KMTPd::checkDevice(const Solid::Device &solidDevice)
                             device->setDevicesUpdatedStatus(true);
                             org::kde::KDirNotify::emitFilesAdded(device->url());
                         });
-                        org::kde::KDirNotify::emitFilesAdded(device->url()); // notify for the current change as well
 
                         m_devices.append(device);
-                        Q_EMIT devicesChanged();
                         return true;
                     } else {
                         qCWarning(LOG_KIOD_KMTPD) << "LIBMTP_Open_Raw_Device_Uncached: Could not open MTP device";
@@ -152,8 +163,10 @@ MTPDevice *KMTPd::deviceFromUdi(const QString &udi) const
     return deviceIt == m_devices.constEnd() ? nullptr : *deviceIt;
 }
 
-QList<QDBusObjectPath> KMTPd::listDevices() const
+QList<QDBusObjectPath> KMTPd::listDevices()
 {
+    openAttachedDevices();
+
     QList<QDBusObjectPath> list;
     for (const auto &device : m_devices) {
         list.append(QDBusObjectPath(device->dbusObjectName()));
@@ -167,9 +180,16 @@ void KMTPd::deviceAdded(const QString &udi)
     qCDebug(LOG_KIOD_KMTPD) << "New device attached with udi=" << udi << ". Checking if it supports MTP...";
 
     const Solid::Device device(udi);
-    if (isSupportedMtpPlayer(device) && checkDevice(device)) {
+    if (isSupportedMtpPlayer(device)) {
         qCDebug(LOG_KIOD_KMTPD) << "SOLID: New Device with udi=" << udi;
 
+        // A view that still shows the device has to list it again, e.g. after access was allowed on the device
+        const QUrl returnedUrl = m_openPolicy.takeReturnedUrl(udi);
+        if (!returnedUrl.isEmpty()) {
+            org::kde::KDirNotify::emitFilesAdded(returnedUrl);
+        }
+
+        Q_EMIT devicesChanged();
         org::kde::KDirNotify::emitFilesAdded(QUrl(QStringLiteral("mtp:/")));
     }
 }
@@ -177,6 +197,7 @@ void KMTPd::deviceAdded(const QString &udi)
 void KMTPd::deviceRemoved(const QString &udi)
 {
     MTPDevice *device = deviceFromUdi(udi);
+    m_openPolicy.deviceRemoved(udi, device ? device->url() : QUrl());
     if (device) {
         qCDebug(LOG_KIOD_KMTPD) << "SOLID: Device with udi=" << udi << " removed.";
 
@@ -186,8 +207,8 @@ void KMTPd::deviceRemoved(const QString &udi)
         // If we were to signal removal right away that would lead the KDirModel to leave the directory as it thinks
         // the dir no longer exists. To mitigate we delay the removal and if it was a real removal, rather than a
         // temporary remove-add dance, we'll emit it.
-        QTimer::singleShot(5s, this, [this, udi, url] {
-            if (!deviceFromUdi(udi)) {
+        QTimer::singleShot(KMTP::OpenPolicy::returnTime, this, [this, udi, url] {
+            if (KMTP::OpenPolicy::isGone(udi, attachedUdis())) {
                 qCDebug(LOG_KIOD_KMTPD) << "executing scheduled removal of " << udi;
                 org::kde::KDirNotify::emitFilesRemoved({url});
             }

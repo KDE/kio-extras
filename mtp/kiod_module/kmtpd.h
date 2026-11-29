@@ -14,6 +14,8 @@
 
 #include <QDBusObjectPath>
 
+#include "mtpopenpolicy_p.h"
+
 class MTPDevice;
 
 class KMTPd : public KDEDModule
@@ -28,15 +30,17 @@ public:
     QString version() const;
 
 private:
+    void openAttachedDevices();
     bool checkDevice(const Solid::Device &solidDevice);
     MTPDevice *deviceFromUdi(const QString &udi) const;
 
     QList<MTPDevice *> m_devices;
     quint64 m_nextDeviceId = 0;
+    KMTP::OpenPolicy m_openPolicy;
 
 public Q_SLOTS:
     // D-Bus methods
-    QList<QDBusObjectPath> listDevices() const;
+    QList<QDBusObjectPath> listDevices();
 
 private Q_SLOTS:
     void deviceAdded(const QString &udi);
