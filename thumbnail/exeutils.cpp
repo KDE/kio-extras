@@ -395,12 +395,35 @@ QVector<PeResourceDirectoryEntry> readResourceDataDirectoryEntry(QDataStream &ds
     return entries;
 }
 
+// Language IDs
+constexpr quint16 LocaleNeutral = 0x0000;
+constexpr quint16 LocaleUserDefault = 0x0400;
+constexpr quint16 LocaleSystemDefault = 0x0800;
+
+QMap<quint32, PeResourceDataEntry>::const_iterator selectLanguage(const QMap<quint32, PeResourceDataEntry> &languageMap)
+{
+    for (auto it = languageMap.begin(); it != languageMap.end(); ++it) {
+        if (it.key() != LocaleNeutral && it.key() != LocaleUserDefault && it.key() != LocaleSystemDefault) {
+            return it;
+        }
+    }
+    auto it = languageMap.find(LocaleNeutral);
+    if (it != languageMap.end()) {
+        return it;
+    }
+    it = languageMap.find(LocaleUserDefault);
+    if (it != languageMap.end()) {
+        return it;
+    }
+    return languageMap.begin();
+}
+
 bool readPortableExecutablePrimaryIcon(QDataStream &ds, const DosHeader &dosHeader, QIODevice *outputDevice)
 {
     PeFileHeader fileHeader;
     bool isPe32Plus;
-    QMap<quint32, PeResourceDataEntry> iconResources;
-    std::optional<PeResourceDataEntry> primaryIconGroupResource;
+    QMap<quint32, QMap<quint32, PeResourceDataEntry>> iconResources;
+    QMap<quint32, QMap<quint32, PeResourceDataEntry>> groupIconResources;
     QVector<PeSection> sections;
     QDataStream out{outputDevice};
 
@@ -511,23 +534,30 @@ bool readPortableExecutablePrimaryIcon(QDataStream &ds, const DosHeader &dosHead
 
                 switch (ResourceType(entry1.resourceId)) {
                 case ResourceType::Icon:
-                    iconResources[entry2.resourceId] = dataEntry;
+                    iconResources[entry2.resourceId][entry3.resourceId] = dataEntry;
                     break;
 
                 case ResourceType::GroupIcon:
-                    if (!primaryIconGroupResource.has_value()) {
-                        primaryIconGroupResource = dataEntry;
-                    }
+                    groupIconResources[entry2.resourceId][entry3.resourceId] = dataEntry;
+                    break;
                 }
             }
         }
     }
 
-    if (!primaryIconGroupResource.has_value()) {
+    if (groupIconResources.empty()) {
         return false;
     }
 
-    if (!ds.device()->seek(addressToOffset(sections, primaryIconGroupResource->dataAddress))) {
+    const auto &primaryGroupLanguageMap = groupIconResources.first();
+    if (primaryGroupLanguageMap.empty()) {
+        return false;
+    }
+    auto groupIt = selectLanguage(primaryGroupLanguageMap);
+    quint32 primaryIconGroupLanguage = groupIt.key();
+    PeResourceDataEntry primaryIconGroupResource = *groupIt;
+
+    if (!ds.device()->seek(addressToOffset(sections, primaryIconGroupResource.dataAddress))) {
         return false;
     }
 
@@ -548,10 +578,19 @@ bool readPortableExecutablePrimaryIcon(QDataStream &ds, const DosHeader &dosHead
         ds >> entry;
 
         IconDirEntry icoFileEntry{entry, dataOffset};
-        out << icoFileEntry;
 
         if (auto it = iconResources.find(entry.resourceId); it != iconResources.end()) {
-            PeResourceDataEntry iconResource = *it;
+            const auto &languageMap = it.value();
+            if (languageMap.empty()) {
+                return false;
+            }
+            auto languageIt = languageMap.find(primaryIconGroupLanguage);
+            if (languageIt == languageMap.end()) {
+                languageIt = selectLanguage(languageMap);
+            }
+            PeResourceDataEntry iconResource = *languageIt;
+            icoFileEntry.size = iconResource.size;
+            out << icoFileEntry;
             resourceOffsetSizePairs.append({addressToOffset(sections, iconResource.dataAddress), iconResource.size});
             dataOffset += iconResource.size;
         } else {
