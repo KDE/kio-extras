@@ -5,7 +5,10 @@
 
 #include <utility>
 
+#include <unistd.h>
+
 #include <QProcess>
+#include <QScopeGuard>
 #include <QTest>
 
 #include <KIO/Job>
@@ -159,6 +162,116 @@ private Q_SLOTS:
         QVERIFY(std::holds_alternative<WorkerResult>(resumeVariant));
         auto result = std::get<WorkerResult>(resumeVariant);
         QCOMPARE(result.error(), KIO::ERR_FILE_ALREADY_EXIST);
+    }
+
+    // A new file of one segment is written under its own name, without a ".part" file.
+    void newSmallFileHasItsOwnName()
+    {
+        FakeWorker worker;
+        QDir().mkdir(tmpPath("newSmallFile"));
+        const QUrl url = tmpUrl("newSmallFile/thing");
+        int fd = -1;
+        auto resumeVariant = Transfer::createNewFileOrResume<QFileResumeIO>(url, KIO::JobFlags(), c_minSegmentSize, 0600, &fd, &worker);
+        QVERIFY(std::holds_alternative<TransferContext>(resumeVariant));
+        const auto resume = std::get<TransferContext>(resumeVariant);
+        QVERIFY(resume.newFile);
+        QCOMPARE(resume.destination, url);
+        QCOMPARE(resume.completeDestination, url);
+        QVERIFY(fd >= 0);
+        QCOMPARE(::write(fd, "data", 4), 4);
+        QCOMPARE(::close(fd), 0);
+
+        QVERIFY(Transfer::concludeResumeHasError<QFileResumeIO>(WorkerResult::pass(), resume, &worker).success());
+        QFile file(url.toLocalFile());
+        QVERIFY(file.open(QFile::ReadOnly));
+        QCOMPARE(file.readAll(), QByteArray("data"));
+        QVERIFY(!QFileInfo::exists(tmpPath("newSmallFile/thing.part")));
+    }
+
+    // A new file that is incomplete after an error or a cancel is removed.
+    void incompleteNewSmallFileIsRemoved()
+    {
+        FakeWorker worker;
+        QDir().mkdir(tmpPath("incompleteNewSmallFile"));
+        const QUrl url = tmpUrl("incompleteNewSmallFile/thing");
+        int fd = -1;
+        auto resumeVariant = Transfer::createNewFileOrResume<QFileResumeIO>(url, KIO::JobFlags(), 4, 0600, &fd, &worker);
+        QVERIFY(std::holds_alternative<TransferContext>(resumeVariant));
+        QVERIFY(fd >= 0);
+        QCOMPARE(::close(fd), 0);
+
+        const WorkerResult failure = WorkerResult::fail(KIO::ERR_CANNOT_WRITE, url.toDisplayString());
+        const WorkerResult result = Transfer::concludeResumeHasError<QFileResumeIO>(failure, std::get<TransferContext>(resumeVariant), &worker);
+        QCOMPARE(result.error(), KIO::ERR_CANNOT_WRITE);
+        QVERIFY(!QFileInfo::exists(url.toLocalFile()));
+    }
+
+    // A name that is taken keeps its file, and the copy reports the conflict.
+    void newSmallFileWithATakenNameKeepsTheFile()
+    {
+        FakeWorker worker;
+        QDir().mkdir(tmpPath("takenName"));
+        const QUrl url = tmpUrl("takenName/thing");
+        QFile existing(url.toLocalFile());
+        QVERIFY(existing.open(QFile::WriteOnly));
+        existing.write("old");
+        existing.close();
+
+        int fd = 0;
+        auto resumeVariant = Transfer::createNewFileOrResume<QFileResumeIO>(url, KIO::JobFlags(), 4, 0600, &fd, &worker);
+        QCOMPARE(fd, -1);
+        QVERIFY(std::holds_alternative<WorkerResult>(resumeVariant));
+        QCOMPARE(std::get<WorkerResult>(resumeVariant).error(), KIO::ERR_FILE_ALREADY_EXIST);
+        QVERIFY(existing.open(QFile::ReadOnly));
+        QCOMPARE(existing.readAll(), QByteArray("old"));
+    }
+
+    void copyThroughAPartFile_data()
+    {
+        QTest::addColumn<int>("flags");
+        QTest::addColumn<qint64>("size");
+        QTest::newRow("larger than one segment") << int(KIO::JobFlags()) << qint64(c_minSegmentSize + 1);
+        QTest::newRow("overwrite") << int(KIO::Overwrite) << qint64(4);
+        QTest::newRow("resume") << int(KIO::Resume) << qint64(4);
+    }
+
+    // A copy that is larger than one segment, overwrites or resumes goes through a ".part" file.
+    void copyThroughAPartFile()
+    {
+        QFETCH(int, flags);
+        QFETCH(qint64, size);
+        FakeWorker worker;
+        QDir().mkdir(tmpPath("partFile"));
+        const QUrl url = tmpUrl("partFile/thing");
+        int fd = 0;
+        auto resumeVariant = Transfer::createNewFileOrResume<QFileResumeIO>(url, KIO::JobFlags(flags), size, 0600, &fd, &worker);
+        QCOMPARE(fd, -1);
+        QVERIFY(std::holds_alternative<TransferContext>(resumeVariant));
+        const auto resume = std::get<TransferContext>(resumeVariant);
+        QVERIFY(!resume.newFile);
+        QCOMPARE(resume.destination, tmpUrl("partFile/thing.part"));
+        QVERIFY(!QFileInfo::exists(url.toLocalFile()));
+    }
+
+    // A file that cannot be created leaves the copy to a ".part" file, whose open reports the reason.
+    void newSmallFileThatCannotBeCreatedGoesThroughAPartFile()
+    {
+        if (::geteuid() == 0) {
+            QSKIP("root writes in any folder");
+        }
+        FakeWorker worker;
+        QDir().mkdir(tmpPath("readOnly"));
+        QVERIFY(QFile::setPermissions(tmpPath("readOnly"), QFile::ReadOwner | QFile::ExeOwner));
+        const auto restore = qScopeGuard([this] {
+            QFile::setPermissions(tmpPath("readOnly"), QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner);
+        });
+        const QUrl url = tmpUrl("readOnly/thing");
+        int fd = 0;
+        auto resumeVariant = Transfer::createNewFileOrResume<QFileResumeIO>(url, KIO::JobFlags(), 4, 0600, &fd, &worker);
+        QCOMPARE(fd, -1);
+        QVERIFY(std::holds_alternative<TransferContext>(resumeVariant));
+        QCOMPARE(std::get<TransferContext>(resumeVariant).destination, tmpUrl("readOnly/thing.part"));
+        QVERIFY(!QFileInfo::exists(url.toLocalFile()));
     }
 };
 
