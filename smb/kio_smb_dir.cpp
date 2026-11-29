@@ -345,8 +345,11 @@ WorkerResult SMBWorker::smbCopyPut(const QUrl &ksrc, const QUrl &kdst, int permi
     totalSize(static_cast<filesize_t>(srcInfo.size()));
 
     const SMBUrl dstOrigUrl(kdst);
+    const mode_t mode = permissions == -1 ? (S_IRUSR | S_IWUSR) : (permissions | S_IRUSR | S_IWUSR);
 
-    auto resumeVariant = Transfer::shouldResume<SMBResumeIO>(dstOrigUrl, flags, this);
+    // When a new small file cannot be created, the copy goes through shouldResume() and the open below.
+    int dstfd = -1;
+    auto resumeVariant = Transfer::createNewFileOrResume<SMBResumeIO>(dstOrigUrl, flags, srcInfo.size(), mode, &dstfd, this);
     if (std::holds_alternative<WorkerResult>(resumeVariant)) { // had an error
         return std::get<WorkerResult>(resumeVariant);
     }
@@ -355,9 +358,10 @@ WorkerResult SMBWorker::smbCopyPut(const QUrl &ksrc, const QUrl &kdst, int permi
     KIO::filesize_t processed_size = 0;
     const SMBUrl dstUrl(resume.destination);
 
-    int dstfd = -1;
     int errNum = 0;
-    if (resume.resuming) {
+    if (resume.newFile) {
+        qCDebug(KIO_SMB_LOG) << "new file" << dstUrl;
+    } else if (resume.resuming) {
         // append if resuming
         qCDebug(KIO_SMB_LOG) << "resume" << dstUrl;
         dstfd = smbc_open(dstUrl.toSmbcUrl(), O_RDWR, 0);
@@ -372,13 +376,6 @@ WorkerResult SMBWorker::smbCopyPut(const QUrl &ksrc, const QUrl &kdst, int permi
             processed_size = offset;
         }
     } else {
-        mode_t mode = 0;
-        if (permissions == -1) {
-            mode = S_IRUSR | S_IWUSR;
-        } else {
-            mode = permissions | S_IRUSR | S_IWUSR;
-        }
-
         qCDebug(KIO_SMB_LOG) << "NO resume" << dstUrl;
         dstfd = smbc_open(dstUrl.toSmbcUrl(), O_CREAT | O_TRUNC | O_WRONLY, mode);
         if (dstfd < 0) {
@@ -427,9 +424,13 @@ WorkerResult SMBWorker::smbCopyPut(const QUrl &ksrc, const QUrl &kdst, int permi
     // FINISHED
     if (smbc_close(dstfd) < 0) {
         qCDebug(KIO_SMB_LOG) << dstUrl << "could not write";
-        return WorkerResult::fail(KIO::ERR_CANNOT_WRITE, dstUrl.toDisplayString());
+        const WorkerResult failure = WorkerResult::fail(KIO::ERR_CANNOT_WRITE, dstUrl.toDisplayString());
+        return resume.newFile ? Transfer::concludeResumeHasError<SMBResumeIO>(failure, resume, this) : failure;
     }
 
+    if (resume.newFile && wasKilled()) {
+        result = WorkerResult::fail(KIO::ERR_USER_CANCELED, dstUrl.toDisplayString());
+    }
     if (auto conclusionResult = Transfer::concludeResumeHasError<SMBResumeIO>(result, resume, this); !conclusionResult.success()) {
         return conclusionResult;
     }

@@ -7,11 +7,14 @@
 
 #include <optional>
 
+#include <fcntl.h>
+
 #include <QFileInfo>
 
 #include <kio/ioworker_defaults.h>
 
 #include "kio_smb.h"
+#include "transfer.h"
 
 // Carries the context of a file transfer.
 struct TransferContext {
@@ -27,6 +30,8 @@ struct TransferContext {
 
     // The offest to resume from in the destination. Naturally only should be used when resuming is true.
     const off_t destinationOffset = -1;
+    // A new file written under its final name. No ".part" marks it as incomplete, so an error removes it.
+    const bool newFile = false;
 };
 
 // Simple encapsulation for SMB resume IO for use with shouldResume.
@@ -58,7 +63,13 @@ public:
 
     bool remove()
     {
-        return smbc_unlink(m_url.toSmbcUrl());
+        return smbc_unlink(m_url.toSmbcUrl()) == 0;
+    }
+
+    // Returns the descriptor of a new file opened for writing, or -1 with errno set.
+    int createExclusive(mode_t mode)
+    {
+        return smbc_open(m_url.toSmbcUrl(), O_CREAT | O_EXCL | O_WRONLY, mode);
     }
 
     // smbc_rename() replaces a file that already has the new name.
@@ -99,6 +110,12 @@ public:
     bool remove()
     {
         return QFile::remove(filePath());
+    }
+
+    // Returns the descriptor of a new file opened for writing, or -1 with errno set.
+    int createExclusive(mode_t mode)
+    {
+        return ::open(QFile::encodeName(filePath()).constData(), O_CREAT | O_EXCL | O_WRONLY, mode);
     }
 
     bool renameTo(const SMBUrl &newUrl)
@@ -171,6 +188,9 @@ Q_REQUIRED_RESULT WorkerResult concludeResumeHasError(const WorkerResult &result
                          << resume.completeDestination;
 
     if (resume.destination == resume.completeDestination) {
+        if (!result.success() && resume.newFile && !ResumeIO(resume.destination).remove()) {
+            qCWarning(KIO_SMB_LOG) << "could not remove the incomplete file" << resume.destination;
+        }
         return result;
     }
 
@@ -189,6 +209,23 @@ Q_REQUIRED_RESULT WorkerResult concludeResumeHasError(const WorkerResult &result
     }
 
     return result;
+}
+
+// Opens a new file of one segment under its own name, saving the four requests of a ".part" file.
+// *fd is the descriptor of the new file, or -1 with the result of shouldResume().
+template<typename ResumeIO, typename WorkerInterface>
+Q_REQUIRED_RESULT std::variant<TransferContext, WorkerResult>
+createNewFileOrResume(const SMBUrl &destination, KIO::JobFlags flags, off_t size, mode_t mode, int *fd, WorkerInterface *worker)
+{
+    *fd = -1;
+    if (!(flags & (KIO::Overwrite | KIO::Resume)) && size <= c_minSegmentSize) {
+        *fd = ResumeIO(destination).createExclusive(mode);
+        if (*fd >= 0) {
+            return TransferContext{false, destination, QUrl(), destination, -1, true};
+        }
+        qCDebug(KIO_SMB_LOG) << "could not create" << destination << "->" << strerror(errno);
+    }
+    return shouldResume<ResumeIO>(destination, flags, worker);
 }
 
 } // namespace Transfer
