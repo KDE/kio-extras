@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio_sftp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-17 00:49+0000\n"
+"POT-Creation-Date: 2026-11-29 13:07+0000\n"
 "PO-Revision-Date: 2026-01-04 16:37+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -50,7 +50,7 @@ msgstr " SFTP பொட்டலதை படிக்க இயலாது."
 msgid "Could not set log callback."
 msgstr " SFTP பொட்டலத்திர்க்கு நினைவகம் ஒதுக்க இயலாது"
 
-#: kio_sftp.cpp:424 kio_sftp.cpp:426 kio_sftp.cpp:979
+#: kio_sftp.cpp:424 kio_sftp.cpp:426 kio_sftp.cpp:986
 #, kde-format
 msgid "SFTP Login"
 msgstr "SFTP நுழைவு "
@@ -65,7 +65,7 @@ msgstr "இக்கேள்விக்கு பதிலளிக்க, ப
 msgid "Please enter your password."
 msgstr "உங்கள் கடவுச்சொல்லை உள்ளிடுங்கள்."
 
-#: kio_sftp.cpp:461 kio_sftp.cpp:982
+#: kio_sftp.cpp:461 kio_sftp.cpp:989
 #, kde-format
 msgid "Site:"
 msgstr "தளம்:"
@@ -121,22 +121,32 @@ msgstr "விருப்பத்தேர்வுக்கோப்பை �
 msgid "Opening SFTP connection to host %1:%2"
 msgstr "%1 என்ற புரவனுக்கு SFTP இணைப்பு திறக்கப்படுகிறது: %2"
 
-#: kio_sftp.cpp:770
+#: kio_sftp.cpp:739
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Could not apply the SSH configuration.\n"
+"Check ~/.ssh/config for a token that libssh does not support, such as %i, "
+"%L, %k, %T or %n in IdentityFile, CertificateFile, UserKnownHostsFile or "
+"ProxyCommand."
+msgstr ""
+
+#: kio_sftp.cpp:777
 #, kde-format
 msgid "Could not get server public key type name"
 msgstr "புரவனின் பொது சாவியின் வகையின் பெயரை கண்டறிய முடியவில்லை"
 
-#: kio_sftp.cpp:782
+#: kio_sftp.cpp:789
 #, kde-format
 msgid "Could not create hash from server public key"
 msgstr "புரவனின் பொது சாவியிலிருந்து சரிகாண்தொகையை உருவாக்க முடியவில்லை"
 
-#: kio_sftp.cpp:791
+#: kio_sftp.cpp:798
 #, kde-format
 msgid "Could not create fingerprint for server public key"
 msgstr "புரவனின் பொது சாவியிலிருந்து கைரேகையை உருவாக்க முடியவில்லை"
 
-#: kio_sftp.cpp:850
+#: kio_sftp.cpp:857
 #, kde-format
 msgid ""
 "An %1 host key for this server was not found, but another type of key "
@@ -152,13 +162,13 @@ msgstr ""
 "உங்கள் கணினியின் நிர்வாகியைத் தொடர்பு கொள்ளுங்கள்.\n"
 "%2"
 
-#: kio_sftp.cpp:867
+#: kio_sftp.cpp:874
 #, kde-format
 msgctxt "@title:window"
 msgid "Host Identity Change"
 msgstr "புரவனின் அடையாளம் மாறியுள்ளது"
 
-#: kio_sftp.cpp:869
+#: kio_sftp.cpp:876
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -173,13 +183,13 @@ msgstr ""
 "அதன் சாவியும் ஒரே நேரத்தில் மாறியிருக்கலாம்.</para><para>தொலை புரவன் அனுப்பிய %2 "
 "சாவியின் கைரேகை:<bcode>%3</bcode>உறுதியாக இணைவதைத் தொடர வேண்டுமா?</para>"
 
-#: kio_sftp.cpp:879
+#: kio_sftp.cpp:886
 #, kde-format
 msgctxt "@title:window"
 msgid "Host Verification Failure"
 msgstr "புரவன் உறுதிப்பாடு தோல்வியடைந்த‍து"
 
-#: kio_sftp.cpp:881
+#: kio_sftp.cpp:888
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -191,35 +201,35 @@ msgstr ""
 "para><para>அதன் %2 சாவியின் கைரேகை:<bcode>%3</bcode>உறுதியாக இணைவதைத் தொடர "
 "வேண்டுமா?</para>"
 
-#: kio_sftp.cpp:890
+#: kio_sftp.cpp:897
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect Anyway"
 msgstr "இருப்பினும் இணை"
 
-#: kio_sftp.cpp:913 kio_sftp.cpp:932 kio_sftp.cpp:953 kio_sftp.cpp:971
-#: kio_sftp.cpp:1023 kio_sftp.cpp:1033
+#: kio_sftp.cpp:920 kio_sftp.cpp:939 kio_sftp.cpp:960 kio_sftp.cpp:978
+#: kio_sftp.cpp:1030 kio_sftp.cpp:1040
 #, kde-format
 msgid "Authentication failed."
 msgstr "சான்றளித்தல் தோல்வியடைந்த‍து."
 
-#: kio_sftp.cpp:920
+#: kio_sftp.cpp:927
 #, kde-format
 msgid ""
 "Authentication failed. The server didn't send any authentication methods"
 msgstr "சான்றளித்தல் தோல்வியடைந்த‍து. சான்றளிக்க வேண்டிய முறையை சேவையகம் கூறவில்லை."
 
-#: kio_sftp.cpp:980
+#: kio_sftp.cpp:987
 #, kde-format
 msgid "Please enter your username and password."
 msgstr "உங்கள் பயனர்பெயரையும் கடவுச்சொல்லையும் உள்ளிடுங்கள்."
 
-#: kio_sftp.cpp:991
+#: kio_sftp.cpp:998
 #, kde-format
 msgid "Incorrect username or password"
 msgstr "தவறான பயனர்பெயர் அல்லது கடவுச்சொல்"
 
-#: kio_sftp.cpp:1040
+#: kio_sftp.cpp:1047
 #, kde-format
 msgid ""
 "Unable to request the SFTP subsystem. Make sure SFTP is enabled on the "
@@ -228,22 +238,22 @@ msgstr ""
 "SFTP கூறை தொடர்புகொள்ள முடியவில்லை. சேவையகத்தில் SFTP இயக்கப்பட்டுள்ளதா என்பதை உறுதி "
 "செய்யுங்கள்."
 
-#: kio_sftp.cpp:1045
+#: kio_sftp.cpp:1052
 #, kde-format
 msgid "Could not initialize the SFTP session."
 msgstr "SFTP அமர்வை துவக்க முடியவில்லை."
 
-#: kio_sftp.cpp:1049
+#: kio_sftp.cpp:1056
 #, kde-format
 msgid "Successfully connected to %1"
 msgstr "%1 என்பதற்கான இணைப்பு வெற்றிகரமாக உண்டாக்கப்பட்டுள்ளது"
 
-#: kio_sftp.cpp:1106
+#: kio_sftp.cpp:1113
 #, kde-format
 msgid "Invalid sftp context"
 msgstr "செல்லுபடியாகாத SFTP பயன்முறை (context)"
 
-#: kio_sftp.cpp:1655
+#: kio_sftp.cpp:1662
 #, kde-format
 msgid ""
 "Could not change permissions for\n"

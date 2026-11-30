@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio_sftp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-17 00:49+0000\n"
+"POT-Creation-Date: 2026-11-29 13:07+0000\n"
 "PO-Revision-Date: 2022-07-22 15:25+0100\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English <kde-l10n-en_gb@kde.org>\n"
@@ -44,7 +44,7 @@ msgstr "Could not set log userdata."
 msgid "Could not set log callback."
 msgstr "Could not set log callback."
 
-#: kio_sftp.cpp:424 kio_sftp.cpp:426 kio_sftp.cpp:979
+#: kio_sftp.cpp:424 kio_sftp.cpp:426 kio_sftp.cpp:986
 #, kde-format
 msgid "SFTP Login"
 msgstr "SFTP Login"
@@ -59,7 +59,7 @@ msgstr "Use the username input field to answer this question."
 msgid "Please enter your password."
 msgstr "Please enter your password."
 
-#: kio_sftp.cpp:461 kio_sftp.cpp:982
+#: kio_sftp.cpp:461 kio_sftp.cpp:989
 #, kde-format
 msgid "Site:"
 msgstr "Site:"
@@ -115,22 +115,32 @@ msgstr "Could not parse the config file."
 msgid "Opening SFTP connection to host %1:%2"
 msgstr "Opening SFTP connection to host %1:%2"
 
-#: kio_sftp.cpp:770
+#: kio_sftp.cpp:739
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Could not apply the SSH configuration.\n"
+"Check ~/.ssh/config for a token that libssh does not support, such as %i, "
+"%L, %k, %T or %n in IdentityFile, CertificateFile, UserKnownHostsFile or "
+"ProxyCommand."
+msgstr ""
+
+#: kio_sftp.cpp:777
 #, kde-format
 msgid "Could not get server public key type name"
 msgstr "Could not get server public key type name"
 
-#: kio_sftp.cpp:782
+#: kio_sftp.cpp:789
 #, kde-format
 msgid "Could not create hash from server public key"
 msgstr "Could not create hash from server public key"
 
-#: kio_sftp.cpp:791
+#: kio_sftp.cpp:798
 #, kde-format
 msgid "Could not create fingerprint for server public key"
 msgstr "Could not create fingerprint for server public key"
 
-#: kio_sftp.cpp:850
+#: kio_sftp.cpp:857
 #, kde-format
 msgid ""
 "An %1 host key for this server was not found, but another type of key "
@@ -147,13 +157,13 @@ msgstr ""
 "Please contact your system administrator.\n"
 "%2"
 
-#: kio_sftp.cpp:867
+#: kio_sftp.cpp:874
 #, kde-format
 msgctxt "@title:window"
 msgid "Host Identity Change"
 msgstr "Host Identity Change"
 
-#: kio_sftp.cpp:869
+#: kio_sftp.cpp:876
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -169,13 +179,13 @@ msgstr ""
 "para><para>The %2 key fingerprint sent by the remote host is:<bcode>%3</"
 "bcode>Are you sure you want to continue connecting?</para>"
 
-#: kio_sftp.cpp:879
+#: kio_sftp.cpp:886
 #, kde-format
 msgctxt "@title:window"
 msgid "Host Verification Failure"
 msgstr "Host Verification Failure"
 
-#: kio_sftp.cpp:881
+#: kio_sftp.cpp:888
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -187,36 +197,36 @@ msgstr ""
 "</para><para>The %2 key fingerprint is:<bcode>%3</bcode>Are you sure you "
 "want to continue connecting?</para>"
 
-#: kio_sftp.cpp:890
+#: kio_sftp.cpp:897
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect Anyway"
 msgstr "Connect Anyway"
 
-#: kio_sftp.cpp:913 kio_sftp.cpp:932 kio_sftp.cpp:953 kio_sftp.cpp:971
-#: kio_sftp.cpp:1023 kio_sftp.cpp:1033
+#: kio_sftp.cpp:920 kio_sftp.cpp:939 kio_sftp.cpp:960 kio_sftp.cpp:978
+#: kio_sftp.cpp:1030 kio_sftp.cpp:1040
 #, kde-format
 msgid "Authentication failed."
 msgstr "Authentication failed."
 
-#: kio_sftp.cpp:920
+#: kio_sftp.cpp:927
 #, kde-format
 msgid ""
 "Authentication failed. The server didn't send any authentication methods"
 msgstr ""
 "Authentication failed. The server didn't send any authentication methods"
 
-#: kio_sftp.cpp:980
+#: kio_sftp.cpp:987
 #, kde-format
 msgid "Please enter your username and password."
 msgstr "Please enter your username and password."
 
-#: kio_sftp.cpp:991
+#: kio_sftp.cpp:998
 #, kde-format
 msgid "Incorrect username or password"
 msgstr "Incorrect username or password"
 
-#: kio_sftp.cpp:1040
+#: kio_sftp.cpp:1047
 #, kde-format
 msgid ""
 "Unable to request the SFTP subsystem. Make sure SFTP is enabled on the "
@@ -225,22 +235,22 @@ msgstr ""
 "Unable to request the SFTP subsystem. Make sure SFTP is enabled on the "
 "server."
 
-#: kio_sftp.cpp:1045
+#: kio_sftp.cpp:1052
 #, kde-format
 msgid "Could not initialize the SFTP session."
 msgstr "Could not initialise the SFTP session."
 
-#: kio_sftp.cpp:1049
+#: kio_sftp.cpp:1056
 #, kde-format
 msgid "Successfully connected to %1"
 msgstr "Successfully connected to %1"
 
-#: kio_sftp.cpp:1106
+#: kio_sftp.cpp:1113
 #, kde-format
 msgid "Invalid sftp context"
 msgstr "Invalid sftp context"
 
-#: kio_sftp.cpp:1655
+#: kio_sftp.cpp:1662
 #, kde-format
 msgid ""
 "Could not change permissions for\n"

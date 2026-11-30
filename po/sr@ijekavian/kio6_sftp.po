@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio_sftp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-17 00:49+0000\n"
+"POT-Creation-Date: 2026-11-29 13:07+0000\n"
 "PO-Revision-Date: 2026-11-16 12:41+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -47,7 +47,7 @@ msgstr "Не могу да поставим корисничке податке 
 msgid "Could not set log callback."
 msgstr "Не могу да поставим контрапозив биљежења."
 
-#: kio_sftp.cpp:424 kio_sftp.cpp:426 kio_sftp.cpp:979
+#: kio_sftp.cpp:424 kio_sftp.cpp:426 kio_sftp.cpp:986
 #, kde-format
 msgid "SFTP Login"
 msgstr "СФТП пријављивање"
@@ -62,7 +62,7 @@ msgstr "На ово питање одговорите у пољу за унос 
 msgid "Please enter your password."
 msgstr "Унесите лозинку."
 
-#: kio_sftp.cpp:461 kio_sftp.cpp:982
+#: kio_sftp.cpp:461 kio_sftp.cpp:989
 #, kde-format
 msgid "Site:"
 msgstr "Сајт:"
@@ -118,22 +118,32 @@ msgstr "Не могу да рашчланим поставни фајл."
 msgid "Opening SFTP connection to host %1:%2"
 msgstr "Отварам СФТП везу ка домаћину %1:%2"
 
-#: kio_sftp.cpp:770
+#: kio_sftp.cpp:739
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Could not apply the SSH configuration.\n"
+"Check ~/.ssh/config for a token that libssh does not support, such as %i, "
+"%L, %k, %T or %n in IdentityFile, CertificateFile, UserKnownHostsFile or "
+"ProxyCommand."
+msgstr ""
+
+#: kio_sftp.cpp:777
 #, kde-format
 msgid "Could not get server public key type name"
 msgstr "Не могу да добавим име типа јавног кључа сервера"
 
-#: kio_sftp.cpp:782
+#: kio_sftp.cpp:789
 #, kde-format
 msgid "Could not create hash from server public key"
 msgstr "Не могу да направим дисперзију јавног кључа сервера"
 
-#: kio_sftp.cpp:791
+#: kio_sftp.cpp:798
 #, kde-format
 msgid "Could not create fingerprint for server public key"
 msgstr "Не могу да направим отисак јавног кључа сервера"
 
-#: kio_sftp.cpp:850
+#: kio_sftp.cpp:857
 #, kde-format
 msgid ""
 "An %1 host key for this server was not found, but another type of key "
@@ -150,13 +160,13 @@ msgstr ""
 "Обратите се систем-администратору.\n"
 "%2"
 
-#: kio_sftp.cpp:867
+#: kio_sftp.cpp:874
 #, kde-format
 msgctxt "@title:window"
 msgid "Host Identity Change"
 msgstr "Промјена идентитета домаћина"
 
-#: kio_sftp.cpp:869
+#: kio_sftp.cpp:876
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -172,13 +182,13 @@ msgstr ""
 "%2 са отиском:<bcode>%3</bcode>Желите ли заиста да наставите с повезивањем?</"
 "para>"
 
-#: kio_sftp.cpp:879
+#: kio_sftp.cpp:886
 #, kde-format
 msgctxt "@title:window"
 msgid "Host Verification Failure"
 msgstr "Неуспјела провјера домаћина"
 
-#: kio_sftp.cpp:881
+#: kio_sftp.cpp:888
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -190,19 +200,19 @@ msgstr ""
 "</para><para>Отисак кључа типа %2 је:<bcode>%3</bcode>Желите ли заиста да "
 "наставите с повезивањем?</para>"
 
-#: kio_sftp.cpp:890
+#: kio_sftp.cpp:897
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect Anyway"
 msgstr "Ипак се повежи"
 
-#: kio_sftp.cpp:913 kio_sftp.cpp:932 kio_sftp.cpp:953 kio_sftp.cpp:971
-#: kio_sftp.cpp:1023 kio_sftp.cpp:1033
+#: kio_sftp.cpp:920 kio_sftp.cpp:939 kio_sftp.cpp:960 kio_sftp.cpp:978
+#: kio_sftp.cpp:1030 kio_sftp.cpp:1040
 #, kde-format
 msgid "Authentication failed."
 msgstr "Аутентификација није успјела."
 
-#: kio_sftp.cpp:920
+#: kio_sftp.cpp:927
 #, kde-format
 msgid ""
 "Authentication failed. The server didn't send any authentication methods"
@@ -210,17 +220,17 @@ msgstr ""
 "Аутентификација није успјела. Сервер није послао ниједан метод "
 "аутентификације."
 
-#: kio_sftp.cpp:980
+#: kio_sftp.cpp:987
 #, kde-format
 msgid "Please enter your username and password."
 msgstr "Унесите своје корисничко име и лозинку."
 
-#: kio_sftp.cpp:991
+#: kio_sftp.cpp:998
 #, kde-format
 msgid "Incorrect username or password"
 msgstr "Погрешно корисничко име или лозинка"
 
-#: kio_sftp.cpp:1040
+#: kio_sftp.cpp:1047
 #, kde-format
 msgid ""
 "Unable to request the SFTP subsystem. Make sure SFTP is enabled on the "
@@ -229,22 +239,22 @@ msgstr ""
 "Не могу да затражим СФТП подсистем. Постарајте се да је СФТП укључен на "
 "серверу."
 
-#: kio_sftp.cpp:1045
+#: kio_sftp.cpp:1052
 #, kde-format
 msgid "Could not initialize the SFTP session."
 msgstr "Не могу да припремим СФТП сесију."
 
-#: kio_sftp.cpp:1049
+#: kio_sftp.cpp:1056
 #, kde-format
 msgid "Successfully connected to %1"
 msgstr "Успјешно успостављена веза са %1"
 
-#: kio_sftp.cpp:1106
+#: kio_sftp.cpp:1113
 #, kde-format
 msgid "Invalid sftp context"
 msgstr "Лош СФТП контекст"
 
-#: kio_sftp.cpp:1655
+#: kio_sftp.cpp:1662
 #, kde-format
 msgid ""
 "Could not change permissions for\n"

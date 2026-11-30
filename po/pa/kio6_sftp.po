@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kio_sftp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-17 00:49+0000\n"
+"POT-Creation-Date: 2026-11-29 13:07+0000\n"
 "PO-Revision-Date: 2024-01-30 09:52-0600\n"
 "Last-Translator: A S Alam <aalam@punlinux.org>\n"
 "Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
@@ -46,7 +46,7 @@ msgstr "ਲਾਗ ਯੂਜ਼ਰ-ਡਾਟਾ ਸੈੱਟ ਨਹੀਂ ਕੀਤ�
 msgid "Could not set log callback."
 msgstr "callbacks ਜਾਰੀ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕੇ"
 
-#: kio_sftp.cpp:424 kio_sftp.cpp:426 kio_sftp.cpp:979
+#: kio_sftp.cpp:424 kio_sftp.cpp:426 kio_sftp.cpp:986
 #, kde-format
 msgid "SFTP Login"
 msgstr "SFTP ਲਾਗਇਨ"
@@ -61,7 +61,7 @@ msgstr "ਇਹ ਸਵਾਲ ਦੇ ਜਵਾਬ ਲਈ ਯੂਜ਼ਰ-ਨਾਂ
 msgid "Please enter your password."
 msgstr "ਆਪਣਾ ਪਾਸਵਰਡ ਦਿਉ ਜੀ।"
 
-#: kio_sftp.cpp:461 kio_sftp.cpp:982
+#: kio_sftp.cpp:461 kio_sftp.cpp:989
 #, kde-format
 msgid "Site:"
 msgstr "ਸਾਇਟ:"
@@ -118,23 +118,33 @@ msgstr "ਸੰਰਚਨਾ ਫਾਇਲ ਪਾਰਸ ਨਹੀਂ ਕੀਤੀ �
 msgid "Opening SFTP connection to host %1:%2"
 msgstr "SFTP ਕਨੈਕਸ਼ਨ ਹੋਸਟ %1:%2 ਨਾਲ ਖੋਲ੍ਹਿਆ ਜਾ ਰਿਹਾ ਹੈ"
 
-#: kio_sftp.cpp:770
+#: kio_sftp.cpp:739
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Could not apply the SSH configuration.\n"
+"Check ~/.ssh/config for a token that libssh does not support, such as %i, "
+"%L, %k, %T or %n in IdentityFile, CertificateFile, UserKnownHostsFile or "
+"ProxyCommand."
+msgstr ""
+
+#: kio_sftp.cpp:777
 #, fuzzy, kde-format
 #| msgid "Could not set username."
 msgid "Could not get server public key type name"
 msgstr "ਯੂਜ਼ਰ-ਨਾਂ ਸੈੱਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।"
 
-#: kio_sftp.cpp:782
+#: kio_sftp.cpp:789
 #, kde-format
 msgid "Could not create hash from server public key"
 msgstr ""
 
-#: kio_sftp.cpp:791
+#: kio_sftp.cpp:798
 #, kde-format
 msgid "Could not create fingerprint for server public key"
 msgstr ""
 
-#: kio_sftp.cpp:850
+#: kio_sftp.cpp:857
 #, kde-format
 msgid ""
 "An %1 host key for this server was not found, but another type of key "
@@ -145,13 +155,13 @@ msgid ""
 "%2"
 msgstr ""
 
-#: kio_sftp.cpp:867
+#: kio_sftp.cpp:874
 #, kde-format
 msgctxt "@title:window"
 msgid "Host Identity Change"
 msgstr "ਹੋਸਟ ਦੀ ਪਛਾਣ ਬਦਲੀ"
 
-#: kio_sftp.cpp:869
+#: kio_sftp.cpp:876
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -162,13 +172,13 @@ msgid ""
 "bcode>Are you sure you want to continue connecting?</para>"
 msgstr ""
 
-#: kio_sftp.cpp:879
+#: kio_sftp.cpp:886
 #, kde-format
 msgctxt "@title:window"
 msgid "Host Verification Failure"
 msgstr "ਹੋਸਟ ਵੇਰੀਫਿਕੇਸ਼ਨ ਅਸਫ਼ਲ"
 
-#: kio_sftp.cpp:881
+#: kio_sftp.cpp:888
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -177,57 +187,57 @@ msgid ""
 "want to continue connecting?</para>"
 msgstr ""
 
-#: kio_sftp.cpp:890
+#: kio_sftp.cpp:897
 #, kde-format
 msgctxt "@action:button"
 msgid "Connect Anyway"
 msgstr "ਕਿਵੇਂ ਵੀ ਕਨੈਕਟ ਕਰੋ"
 
-#: kio_sftp.cpp:913 kio_sftp.cpp:932 kio_sftp.cpp:953 kio_sftp.cpp:971
-#: kio_sftp.cpp:1023 kio_sftp.cpp:1033
+#: kio_sftp.cpp:920 kio_sftp.cpp:939 kio_sftp.cpp:960 kio_sftp.cpp:978
+#: kio_sftp.cpp:1030 kio_sftp.cpp:1040
 #, kde-format
 msgid "Authentication failed."
 msgstr "ਪਰਮਾਣੀਕਰਣ ਅਸਫ਼ਲ ਹੈ।"
 
-#: kio_sftp.cpp:920
+#: kio_sftp.cpp:927
 #, kde-format
 msgid ""
 "Authentication failed. The server didn't send any authentication methods"
 msgstr "ਪਰਮਾਣੀਕਰਣ ਅਸਫ਼ਲ ਹੈ। ਸਰਵਰ ਨੇ ਕੋਈ ਵੀ ਪਰਮਾਣੀਕਰਨ ਢੰਗ ਨਹੀਂ ਭੇਜਿਆ ਹੈ"
 
-#: kio_sftp.cpp:980
+#: kio_sftp.cpp:987
 #, kde-format
 msgid "Please enter your username and password."
 msgstr "ਆਪਣਾ ਵਰਤੋਂਕਾਰ ਨਾਂ ਅਤੇ ਪਾਸਵਰਡ ਦਿਓ ਜੀ।"
 
-#: kio_sftp.cpp:991
+#: kio_sftp.cpp:998
 #, kde-format
 msgid "Incorrect username or password"
 msgstr "ਗਲਤ ਵਰਤੋਂਕਾਰ ਨਾਂ ਜਾਂ ਪਾਸਵਰਡ"
 
-#: kio_sftp.cpp:1040
+#: kio_sftp.cpp:1047
 #, kde-format
 msgid ""
 "Unable to request the SFTP subsystem. Make sure SFTP is enabled on the "
 "server."
 msgstr "SFTP ਸਬ-ਸਿਸਟਮ ਲਈ ਮੰਗ ਵਾਸਤੇ ਅਸਮਰੱਥ ਹੈ। ਯਕੀਨੀ ਬਣਾਉ ਕਿ ਸਰਵਰ ਉੱਤੇ SFTP ਚਾਲੂ ਹੈ।"
 
-#: kio_sftp.cpp:1045
+#: kio_sftp.cpp:1052
 #, kde-format
 msgid "Could not initialize the SFTP session."
 msgstr "SFTP ਸ਼ੈਸ਼ਨ ਸ਼ੁਰੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।"
 
-#: kio_sftp.cpp:1049
+#: kio_sftp.cpp:1056
 #, kde-format
 msgid "Successfully connected to %1"
 msgstr "ਕਾਮਯਾਬੀ %1 ਨਾਲ ਜੋੜਿਆ ਗਿਆ"
 
-#: kio_sftp.cpp:1106
+#: kio_sftp.cpp:1113
 #, kde-format
 msgid "Invalid sftp context"
 msgstr ""
 
-#: kio_sftp.cpp:1655
+#: kio_sftp.cpp:1662
 #, kde-format
 msgid ""
 "Could not change permissions for\n"
