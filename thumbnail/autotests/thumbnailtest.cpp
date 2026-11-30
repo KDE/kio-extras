@@ -13,6 +13,34 @@
 #include <KConfigGroup>
 #include <KIO/PreviewJob>
 
+// Returns where actual differs from expected by more than tolerance levels in a channel, or an empty
+// string. Versions of Qt round the antialiased edges differently, by a level or two.
+static QString imageDifference(const QImage &actual, const QImage &expected, int tolerance = 2)
+{
+    if (actual.size() != expected.size()) {
+        return QStringLiteral("size %1x%2 instead of %3x%4").arg(actual.width()).arg(actual.height()).arg(expected.width()).arg(expected.height());
+    }
+    const QImage a = actual.convertToFormat(QImage::Format_ARGB32_Premultiplied);
+    const QImage e = expected.convertToFormat(QImage::Format_ARGB32_Premultiplied);
+    for (int y = 0; y < a.height(); ++y) {
+        const auto *actualLine = reinterpret_cast<const QRgb *>(a.constScanLine(y));
+        const auto *expectedLine = reinterpret_cast<const QRgb *>(e.constScanLine(y));
+        for (int x = 0; x < a.width(); ++x) {
+            const QRgb pa = actualLine[x];
+            const QRgb pe = expectedLine[x];
+            if (qAbs(qRed(pa) - qRed(pe)) > tolerance || qAbs(qGreen(pa) - qGreen(pe)) > tolerance || qAbs(qBlue(pa) - qBlue(pe)) > tolerance
+                || qAbs(qAlpha(pa) - qAlpha(pe)) > tolerance) {
+                return QStringLiteral("pixel %1,%2 is #%3 instead of #%4 (premultiplied ARGB)")
+                    .arg(x)
+                    .arg(y)
+                    .arg(pa, 8, 16, QLatin1Char('0'))
+                    .arg(pe, 8, 16, QLatin1Char('0'));
+            }
+        }
+    }
+    return {};
+}
+
 class ThumbnailTest : public QObject
 {
     Q_OBJECT
@@ -123,9 +151,8 @@ private Q_SLOTS:
         QImage expectedImage;
         QVERIFY(expectedImage.load(QFINDTESTDATA("data/" + expectedThumbnail)));
         expectedImage.setDevicePixelRatio(dpr);
-        // the expected image went through a file, which holds colours unpremultiplied, so both are
-        // read the same way round before they are compared
-        QCOMPARE(rendered, expectedImage.convertToFormat(QImage::Format_ARGB32));
+        const QString difference = imageDifference(rendered, expectedImage);
+        QVERIFY2(difference.isEmpty(), qPrintable(difference));
     }
 
     void testThumbnail_data()
@@ -225,13 +252,9 @@ private Q_SLOTS:
             expectedImage.load(QFINDTESTDATA("data/" + expectedThumbnail));
             expectedImage.setDevicePixelRatio(dpr);
 
-            if (expectedImage.format() == QImage::Format_ARGB32) {
-                // QImage load loads differently from KPreviewJob
-                expectedImage = expectedImage.convertToFormat(QImage::Format_ARGB32_Premultiplied);
-            }
-
             QCOMPARE(preview.devicePixelRatio(), dpr);
-            QCOMPARE(preview.toImage(), expectedImage);
+            const QString difference = imageDifference(preview.toImage(), expectedImage);
+            QVERIFY2(difference.isEmpty(), qPrintable(difference));
         });
 
         QSignalSpy failedSpy(job, &KIO::PreviewJob::failed);
