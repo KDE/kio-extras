@@ -421,16 +421,21 @@ WorkerResult SMBWorker::listDir(const QUrl &kurl)
     QList<QSharedPointer<Discoverer>> discoverers;
     discoverers << smbc;
 
+    // Discoverers can report the same host or share twice. The entries of a folder are unique, and a
+    // Linux server can hold two names that differ only in case.
+    const bool skipDuplicates = m_current_url.getType() != SMBURLTYPE_SHARE_OR_PATH;
     auto appendDiscovery = [&](const Discovery::Ptr &discovery) {
-        if (discoveredNames.contains(discovery->udsName(), Qt::CaseInsensitive)) {
-            return;
+        if (skipDuplicates) {
+            if (discoveredNames.contains(discovery->udsName(), Qt::CaseInsensitive)) {
+                return;
+            }
+            // Not tracking hosts. Tracking hosts means **guessing** if foo.local
+            // and foo and foo.kio-discovery-wsd will actually resolve to the same
+            // IP address, which is tricky to do at best. In the interest of efficiency
+            // I'd rather have the de-duplication requirement be that the name of
+            // two competing service discovery systems needs to be the same.
+            discoveredNames << discovery->udsName();
         }
-        // Not tracking hosts. Tracking hosts means **guessing** if foo.local
-        // and foo and foo.kio-discovery-wsd will actually resolve to the same
-        // IP address, which is tricky to do at best. In the interest of efficiency
-        // I'd rather have the de-duplication requirement be that the name of
-        // two competing service discovery systems needs to be the same.
-        discoveredNames << discovery->udsName();
         list.append(discovery->toEntry());
     };
 

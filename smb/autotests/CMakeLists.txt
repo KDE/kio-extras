@@ -19,7 +19,7 @@ ecm_add_tests(
         kio_smb_static
 )
 
-# Copies through a Samba server that the test starts as the current user.
+# Copies and listings through a Samba server that the test starts as the current user.
 if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
     find_program(SMBD_EXECUTABLE smbd PATHS /usr/sbin /usr/local/sbin)
     find_program(PDBEDIT_EXECUTABLE pdbedit PATHS /usr/bin /usr/sbin /usr/local/bin /usr/local/sbin)
@@ -28,7 +28,11 @@ if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
             TEST_NAME smbcopytest
             LINK_LIBRARIES Qt::Test Qt::Network KF6::KIOCore
         )
+        ecm_add_test(smblisttest.cpp run_smbserver.cpp
+            TEST_NAME smblisttest
+            LINK_LIBRARIES Qt::Test Qt::Network KF6::KIOCore
+        )
     else()
-        message(STATUS "smbd or pdbedit not found. smbcopytest skipped.")
+        message(STATUS "smbd or pdbedit not found. smbcopytest and smblisttest skipped.")
     endif()
 endif()
