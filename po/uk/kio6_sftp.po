@@ -6,20 +6,20 @@
 # Eugene Onischenko <oneugene@ukr.net>, 2002, 2004, 2005.
 # Andriy Rysin <rysin@kde.org>, 2003, 2004.
 # Ivan Petrouchtchak <fr.ivan@ukrainian-orthodox.org>, 2006, 2007, 2008.
-# Yuri Chornoivan <yurchor@ukr.net>, 2008, 2009, 2010, 2012, 2013, 2014, 2015, 2018, 2021, 2022.
+# SPDX-FileCopyrightText: 2008, 2009, 2010, 2012, 2013, 2014, 2015, 2018, 2021, 2022, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio5_sftp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 13:07+0000\n"
-"PO-Revision-Date: 2022-07-22 09:28+0300\n"
+"PO-Revision-Date: 2026-11-30 09:25+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
-"Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
+"Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 20.12.0\n"
+"X-Generator: Lokalize 25.12.1\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 
@@ -128,6 +128,10 @@ msgid ""
 "%L, %k, %T or %n in IdentityFile, CertificateFile, UserKnownHostsFile or "
 "ProxyCommand."
 msgstr ""
+"Не вдалося застосувати налаштування SSH.\n"
+"Перевірте файл ~/.ssh/config на наявність записів, підтримки яких не "
+"передбачено у бібліотеці libssh — наприклад, %i, %L, %k, %T або %n у "
+"параметрах IdentityFile, CertificateFile, UserKnownHostsFile чи ProxyCommand."
 
 #: kio_sftp.cpp:777
 #, kde-format

@@ -1,13 +1,13 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# Freek de Kruijf <freekdekruijf@kde.nl>, 2015, 2018, 2021, 2022.
+# SPDX-FileCopyrightText: 2015, 2018, 2021-2022, 2026 Freek de Kruijf <freekdekruijf@kde.nl>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 13:07+0000\n"
-"PO-Revision-Date: 2022-07-23 13:44+0200\n"
+"PO-Revision-Date: 2026-11-30 18:11+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 22.04.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: kio_sftp.cpp:316
 #, kde-format
@@ -124,6 +124,10 @@ msgid ""
 "%L, %k, %T or %n in IdentityFile, CertificateFile, UserKnownHostsFile or "
 "ProxyCommand."
 msgstr ""
+"De SSH-configuratie kon niet worden toegepast.\n"
+"Controleer ~/.ssh/config op een token dat niet door libssh wordt "
+"ondersteund, zoals %i, %L, %k, %T of %n in IdentityFile, CertificateFile, "
+"UserKnownHostsFile of ProxyCommand."
 
 #: kio_sftp.cpp:777
 #, kde-format
