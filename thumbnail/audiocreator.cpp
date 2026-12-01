@@ -170,6 +170,10 @@ KIO::ThumbnailResult AudioCreator::create(const KIO::ThumbnailRequest &request)
     if (type.inherits("audio/x-flac") || type.inherits("audio/flac")) {
         TagLib::FLAC::File file(fileName);
 
+        if (!file.isValid()) {
+            return KIO::ThumbnailResult::fail();
+        }
+
         if (auto result = parseFlacPictures(file.pictureList()); result.isValid()) {
             return result;
         }
