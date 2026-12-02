@@ -122,6 +122,10 @@ msgid ""
 "%L, %k, %T or %n in IdentityFile, CertificateFile, UserKnownHostsFile or "
 "ProxyCommand."
 msgstr ""
+"无法应用 SSH 配置。\n"
+"请在 ~/.ssh/config 目录中检查 IdentityFile、CertificateFile、"
+"UserKnownHostsFile 或 ProxyCommand 等文件中是否存在 libssh 不支持的令牌，例"
+"如 %i、%L、%k、%T 或 %n。"
 
 #: kio_sftp.cpp:777
 #, kde-format

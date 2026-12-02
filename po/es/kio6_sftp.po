@@ -1,14 +1,14 @@
 # Spanish translations for kio6_sftp.po package.
-# Copyright (C) 2014-2025 This file is copyright:
+# Copyright (C) 2014-2026 This file is copyright:
 # This file is distributed under the same license as the kio-extras package.
 #
-# SPDX-FileCopyrightText: 2014, 2018, 2021, 2022, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2014, 2018, 2021-2022, 2025-2026 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio6_sftp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 13:07+0000\n"
-"PO-Revision-Date: 2025-05-18 12:46+0100\n"
+"PO-Revision-Date: 2026-12-01 21:46+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 22.04.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: kio_sftp.cpp:316
 #, kde-format
@@ -125,6 +125,10 @@ msgid ""
 "%L, %k, %T or %n in IdentityFile, CertificateFile, UserKnownHostsFile or "
 "ProxyCommand."
 msgstr ""
+"No se ha podido aplicar la configuración SSH.\n"
+"Revise ~/.ssh/config en busca de algún token que libssh no admita, como %i, "
+"%L, %k, %T o %n en IdentityFile, CertificateFile, UserKnownHostsFile o "
+"ProxyCommand."
 
 #: kio_sftp.cpp:777
 #, kde-format
