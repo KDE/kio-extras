@@ -4,6 +4,7 @@
 # Lukáš Tinkl <ltinkl@redhat.com>, 2011.
 # Tomáš Chvátal <tomas.chvatal@gmail.com>, 2012.
 # Vit Pelcak <vit@pelcak.org>, 2021, 2023.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 # SPDX-FileCopyrightText: 2026 Jan Papez (honyczek)
 msgid ""
@@ -11,15 +12,15 @@ msgstr ""
 "Project-Id-Version: kio_sftp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-17 00:49+0000\n"
-"PO-Revision-Date: 2026-04-14 22:26+0200\n"
-"Last-Translator: Jan Papez (honyczek) <honyczek@centrum.cz>\n"
-"Language-Team: Czech <kde-i18n-cs@kde.org>\n"
+"PO-Revision-Date: 2026-12-01 14:00+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.03.90\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kio_sftp.cpp:316
 #, kde-format
@@ -29,7 +30,7 @@ msgstr "Nesprávné nebo neplatné heslo"
 #: kio_sftp.cpp:365
 #, kde-format
 msgid "Could not allocate callbacks"
-msgstr "Nelze rezervovat zpětná volání."
+msgstr "Nelze rezervovat zpětná volání"
 
 #: kio_sftp.cpp:378
 #, kde-format
