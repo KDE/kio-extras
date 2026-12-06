@@ -3,19 +3,19 @@
 # Copyright (C) 2003, 2004, 2005 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: kio_man\n"
+"Project-Id-Version: kio6_man\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-06 00:46+0000\n"
-"PO-Revision-Date: 2005-09-25 13:55+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: kio_man.cpp:517
@@ -29,6 +29,12 @@ msgid ""
 "envar> environment variable or a configuration file in the <filename>/etc</"
 "filename> directory."
 msgstr ""
+"<resource>%1</resource> ga mos keladigan man sahifasi topilmadi.<nl/><nl/"
+">Sahifa nomini xato yozmaganingizni tekşiring va man sahifasi nomlari katta-"
+"kiçik harflarga sezgir ekanligini unutmang.<nl/><nl/>Agar nomi töğri bölsa, "
+"<envar>MANPATH</envar> muhit özgaruvçisi yoki <filename>/etc</filename> "
+"jildidagi moslama fayli yordamida man sahifalari qidiruv yölini "
+"kengaytirişingiz kerak bölişi mumkin."
 
 #: kio_man.cpp:632
 #, kde-kuit-format
@@ -37,35 +43,35 @@ msgid ""
 "The specified man page references another page <filename>%1</filename>,<nl/"
 ">but the referenced page <filename>%2</filename> could not be found."
 msgstr ""
+"Körsatilgan man sahifasi boşqa <filename>%1</filename> sahifasiga havola "
+"qiladi,<nl/>lekin havola qilingan <filename>%2</filename> sahifasi topilmadi."
 
 #: kio_man.cpp:649
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The man page <filename>%1</filename> could not be read."
-msgstr ""
+msgstr "<filename>%1</filename> man sahifasini öqib bölmadi."
 
 #: kio_man.cpp:658
 #, kde-kuit-format
 msgctxt "@info"
 msgid "The man page <filename>%1</filename> could not be converted."
-msgstr ""
+msgstr "<filename>%1</filename> man sahifasini ögirib bölmadi."
 
 #: kio_man.cpp:713
-#, fuzzy, kde-format
-#| msgid "<body><h1>KDE Man Viewer Error</h1>"
+#, kde-format
 msgid "Manual Page Viewer Error"
-msgstr "<body><h1>KDE MAN koʻruvchi xatosi</h1>"
+msgstr "Qöllanma sahifasi körsatgiçi xatosi"
 
 #: kio_man.cpp:747
 #, kde-format
 msgid "Multiple Manual Pages"
-msgstr ""
+msgstr "Bir neçta qöllanma sahifalari"
 
 #: kio_man.cpp:748
-#, fuzzy, kde-format
-#| msgid "There is more than one matching man page."
+#, kde-format
 msgid "There is more than one matching man page:"
-msgstr "Bittadan ortiq MAN varagʻi topildi."
+msgstr "Bittadan köp mos keladigan man sahifasi mavjud:"
 
 #: kio_man.cpp:749
 #, kde-format
@@ -74,16 +80,19 @@ msgid ""
 "mistakes or be obsolete. In case of doubt, you should have a look at the "
 "English version."
 msgstr ""
+"Eslatma: agar siz man sahifasini öz tilingizda öqisangiz, unda baʼzi xatolar "
+"bölişi yoki eskirgan bölişi mumkinligini yodda tuting. Şubha tuğilganda "
+"inglizça versiyasiga qarang."
 
 #: kio_man.cpp:757
 #, kde-format
 msgid "Possible Alternative Manual Pages"
-msgstr ""
+msgstr "Mumkin bölgan muqobil qöllanma sahifalari"
 
 #: kio_man.cpp:758
 #, kde-format
 msgid "There were possible close matches:"
-msgstr ""
+msgstr "Yaqin mosliklar mavjud edi:"
 
 #: kio_man.cpp:760
 #, kde-kuit-format
@@ -92,44 +101,44 @@ msgid ""
 "No man page matching <resource>%1</resource> could be found, but there were "
 "close or case insensitive matches as above."
 msgstr ""
+"<resource>%1</resource> ga mos man sahifasi topilmadi, lekin yuqoridagi kabi "
+"yaqin yoki harf registridan qatʼi nazar mosliklar mavjud."
 
 #: kio_man.cpp:788 kio_man.cpp:1382
-#, fuzzy, kde-format
-#| msgid "UNIX Manual Index"
+#, kde-format
 msgctxt "@item the folder that holds every manual page"
 msgid "Manual Pages"
-msgstr "UNIX uchun koʻllanma indeksi"
+msgstr "Qöllanma sahifalari"
 
 #: kio_man.cpp:842
 #, kde-format
 msgid "Header Files"
-msgstr ""
+msgstr "Sarlavha fayllari"
 
 #: kio_man.cpp:844
 #, kde-format
 msgid "Header Files (POSIX)"
-msgstr ""
+msgstr "Sarlavha fayllari (POSIX)"
 
 #: kio_man.cpp:846
 #, kde-format
 msgid "User Commands"
-msgstr "Foydalanuvchi buyruqlari"
+msgstr "Foydalanuvçi buyruqlari"
 
 #: kio_man.cpp:848
-#, fuzzy, kde-format
-#| msgid "User Commands"
+#, kde-format
 msgid "User Commands (POSIX)"
-msgstr "Foydalanuvchi buyruqlari"
+msgstr "Foydalanuvçi buyruqlari (POSIX)"
 
 #: kio_man.cpp:850
 #, kde-format
 msgid "System Calls"
-msgstr "Tizim chaqiruvlari"
+msgstr "Tizim çağiruvlari"
 
 #: kio_man.cpp:852
 #, kde-format
 msgid "Subroutines"
-msgstr ""
+msgstr "Qism-dasturlar"
 
 #: kio_man.cpp:855
 #, kde-format
@@ -144,7 +153,7 @@ msgstr "Tarmoq funksiyalari"
 #: kio_man.cpp:859
 #, kde-format
 msgid "Devices"
-msgstr "Uskunalar"
+msgstr "Qurilmalar"
 
 #: kio_man.cpp:861
 #, kde-format
@@ -154,27 +163,27 @@ msgstr "Fayl formatlari"
 #: kio_man.cpp:863
 #, kde-format
 msgid "Games"
-msgstr "Oʻyinlar"
+msgstr "Öyinlar"
 
 #: kio_man.cpp:865
 #, kde-format
 msgid "Miscellaneous"
-msgstr ""
+msgstr "Har xil"
 
 #: kio_man.cpp:867
 #, kde-format
 msgid "System Administration"
-msgstr "Tizimni boshqarish"
+msgstr "Tizim maʼmuriyati"
 
 #: kio_man.cpp:869
 #, kde-format
 msgid "Kernel"
-msgstr "Kernel"
+msgstr "Yadro"
 
 #: kio_man.cpp:871
 #, kde-format
 msgid "Local Documentation"
-msgstr "Shu kompyuterdagi koʻllanmalar"
+msgstr "Lokal hujjatlar"
 
 #: kio_man.cpp:874
 #, kde-format
@@ -182,28 +191,24 @@ msgid "New"
 msgstr "Yangi"
 
 #: kio_man.cpp:901
-#, fuzzy, kde-format
-#| msgid "UNIX Manual Index"
+#, kde-format
 msgid "Main Manual Page Index"
-msgstr "UNIX uchun koʻllanma indeksi"
+msgstr "Asosiy qöllanma sahifalari indeksi"
 
 #: kio_man.cpp:926
-#, fuzzy, kde-format
-#| msgid "Section "
+#, kde-format
 msgid "Section %1"
-msgstr "Boʻlim"
+msgstr "Bölim %1"
 
 #: kio_man.cpp:1177
-#, fuzzy, kde-format
-#| msgid "Index for Section %1: %2"
+#, kde-format
 msgid "Index for section %1: %2"
-msgstr "%1: %2 boʻlimi uchun indeks"
+msgstr "%1-bölim indeksi: %2"
 
 #: kio_man.cpp:1177
-#, fuzzy, kde-format
-#| msgid "UNIX Manual Index"
+#, kde-format
 msgid "Manual Page Index"
-msgstr "UNIX uchun koʻllanma indeksi"
+msgstr "Qöllanma sahifalari indeksi"
 
 #: kio_man.cpp:1186
 #, kde-format
@@ -211,30 +216,13 @@ msgid "Generating Index"
 msgstr "Indeks yaratilmoqda"
 
 #: kio_man.cpp:1444
-#, fuzzy, kde-kuit-format
-#| msgid ""
-#| "Could not find the sgml2roff program on your system. Please install it, "
-#| "if necessary, and extend the search path by adjusting the environment "
-#| "variable PATH before starting KDE."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Could not find the <command>%1</command> program on your system. Please "
 "install it if necessary, and ensure that it can be found using the "
 "environment variable <envar>PATH</envar>."
 msgstr ""
-"Sgml2roff dasturi topilmadi. Iltimos uni oʻtnating va u oʻrnatilgan "
-"direktoriya sizning $PATH oʻzgaruvchingizga kiritilganligini tekshiring."
-
-#~ msgid "Open of %1 failed."
-#~ msgstr "%1'ni ochish muvaffaqiyatsiz tugadi."
-
-#~ msgctxt "NAME OF TRANSLATORS"
-#~ msgid "Your names"
-#~ msgstr "Mashrab Quvatov"
-
-#~ msgctxt "EMAIL OF TRANSLATORS"
-#~ msgid "Your emails"
-#~ msgstr "kmashrab@uni-bremen.de"
-
-#~ msgid "KMan"
-#~ msgstr "KMan"
+"Tizimingizda <command>%1</command> dasturi topilmadi. Agar kerak bölsa, uni "
+"örnating va <envar>PATH</envar> muhit özgaruvçisi orqali topilişini "
+"taʼminlang."

@@ -87,7 +87,7 @@
 <para
 ><acronym
 >SSH</acronym
-> art alan sürecini standart olmayan bir kapıda çalıştırıyorsanız bu kapıyı normal &URL; sözdizimiyle aşağıda gösterildiği gibi belirtebilirsiniz: <userinput
+> art alan sürecini standart olmayan bir kapıda çalıştırıyorsanız bu kapıyı normal &URL; söz dizimiyle aşağıda gösterildiği gibi belirtebilirsiniz: <userinput
 >fish://<replaceable
 >makineadı</replaceable
 >:<replaceable

@@ -1,0 +1,48 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kio6_filenamesearch\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-23 12:56+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kio_filenamesearch.cpp:112
+#, kde-format
+msgid "Search Folder"
+msgstr "Qidiruv jildi"
+
+#: kio_filenamesearch.cpp:523
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"Invalid search location\n"
+"Trying to search the %1 directory"
+msgstr ""
+"Qidiruv joylaşuvi notöğri\n"
+"%1 jildidan qidirişga urinilmoqda"
+
+#: kio_filenamesearch.cpp:548
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"Invalid search query: '%1'\n"
+"Expected a regular expression: %2"
+msgstr ""
+"Qidiruv sörovi notöğri: '%1'\n"
+"Muntazam ifoda kutilgan edi: %2"
+
+#: kio_filenamesearch.cpp:844
+#, kde-format
+msgctxt "@info:%1 is the program used to do the search"
+msgid "%1 failed, exit code: %2, error messages: %3"
+msgstr "%1 muvaffaqiyatsiz tugadi, çiqiş kodi: %2, xato xabarlari: %3"

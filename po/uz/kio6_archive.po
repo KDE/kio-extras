@@ -1,19 +1,19 @@
 # translation of kio_tar.po to Uzbek
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2005.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: kio_tar\n"
+"Project-Id-Version: kio-extras\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-10 00:46+0000\n"
-"PO-Revision-Date: 2005-09-25 12:28+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-23 10:38+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: kio_archivebase.cpp:256 kio_archivebase.cpp:336 kio_archivebase.cpp:427
@@ -22,7 +22,7 @@ msgid ""
 "Could not open the file, probably due to an unsupported file format.\n"
 "%1"
 msgstr ""
-"Arxiv faylini ochib boʻlmadi. Ehtimol bu faylning turi qoʻllanmagan.\n"
+"Faylni oçib bölmadi, ehtimol fayl formati qöllab-quvvatlanmaydi.\n"
 "%1"
 
 #: kio_archivebase.cpp:466
@@ -32,5 +32,5 @@ msgid ""
 "unsupported.\n"
 "%1"
 msgstr ""
-"Arxiv faylini ochib boʻlmadi. Ehtimol bu faylning turi qoʻllanmagan.\n"
+"Arxiv faylini oçib bölmadi, ehtimol formati qöllab-quvvatlanmaydi.\n"
 "%1"
