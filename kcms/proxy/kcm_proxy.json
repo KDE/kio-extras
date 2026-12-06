@@ -44,6 +44,7 @@
         "Description[ta]": "பயன்படுத்தப்படும் பதிலி சேவையகங்களை அமையுங்கள்",
         "Description[tr]": "Vekil sunucuların kullanımını yapılandır",
         "Description[uk]": "Налаштування проксі-сервера",
+        "Description[uz]": "Foydalaniladigan proksi-serverlarni sozlaş",
         "Description[zh_CN]": "配置使用的代理服务器",
         "Description[zh_TW]": "設定所使用的代理伺服器",
         "Icon": "preferences-system-network-proxy",
@@ -91,6 +92,7 @@
         "Name[tr]": "Vekil",
         "Name[ug]": "ۋاكالەتچى",
         "Name[uk]": "Проксі",
+        "Name[uz]": "Proksi",
         "Name[zh_CN]": "代理服务器",
         "Name[zh_TW]": "代理伺服器"
     },
@@ -136,6 +138,7 @@
     "X-KDE-Keywords[ta]": "Proxy,Proxy server,Firewall,Squid,பதிலி,பதிலி சேவையகம்,தீயரண்",
     "X-KDE-Keywords[tr]": "vekil,proksi,proxy,vekil sunucu,proksi sunucusu,proxy sunucusu,güvenlik duvarı,firewall,squid",
     "X-KDE-Keywords[uk]": "Proxy,Proxy server,Firewall,Squid,proxy,проксі,сервер,проксі-сервер,брандмауер,файрвол",
+    "X-KDE-Keywords[uz]": "Proksi,Proksi-server,Xavfsizlik devori,Squid,Proxy,Firewall",
     "X-KDE-Keywords[zh_CN]": "Proxy,Proxy server,Firewall,Squid,代理,代理服务器,防火墙,daili,dailifuwuqi,fanghuoqiang",
     "X-KDE-Keywords[zh_TW]": "代理,代理伺服器,防火牆",
     "X-KDE-ParentApp": "kcontrol",
