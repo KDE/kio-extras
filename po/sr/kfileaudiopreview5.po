@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kfileaudiopreview4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2019-05-20 03:10+0200\n"
+"POT-Creation-Date: 2025-11-17 09:01+0000\n"
 "PO-Revision-Date: 2009-06-11 19:51+0200\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -21,17 +21,17 @@ msgstr ""
 "X-Environment: kde\n"
 "X-Wrapping: fine\n"
 
-#: kfileaudiopreview.cpp:81
+#: kfileaudiopreview.cpp:68
 #, kde-format
 msgid "Play &automatically"
 msgstr "Пусти &аутоматски"
 
-#: mediacontrols_p.h:51
+#: mediacontrols_p.h:39
 #, kde-format
 msgid "start playback"
 msgstr "Почни пуштање"
 
-#: mediacontrols_p.h:56
+#: mediacontrols_p.h:44
 #, kde-format
 msgid "pause playback"
 msgstr "Паузирај пуштање"
