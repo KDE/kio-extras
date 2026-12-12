@@ -2,6 +2,8 @@ if(WITH_LIBPROXY)
     add_subdirectory(wpad-detector)
 endif()
 
+find_package(Qt6 ${QT_MIN_VERSION} CONFIG REQUIRED COMPONENTS Qml QuickControls2)
+
 kcmutils_add_qml_kcm(kcm_proxy
     SOURCES
         proxy.cpp
