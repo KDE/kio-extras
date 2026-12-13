@@ -126,6 +126,10 @@ msgid ""
 "%L, %k, %T or %n in IdentityFile, CertificateFile, UserKnownHostsFile or "
 "ProxyCommand."
 msgstr ""
+"Konfiguráciu SSH sa nepodarilo použiť.\n"
+"Skontrolujte, či ~/.ssh/config neobsahuje token, ktorý libssh nepodporuje, "
+"napríklad %i, %L, %k, %T alebo %n v IdentityFile, CertificateFile, "
+"UserKnownHostsFile alebo ProxyCommand."
 
 #: kio_sftp.cpp:777
 #, kde-format
