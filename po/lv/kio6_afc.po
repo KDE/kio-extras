@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kio-extras package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio-extras\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-30 00:44+0000\n"
-"PO-Revision-Date: 2024-11-20 16:38+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -26,18 +27,18 @@ msgstr "Neapstrādāta AFC kļūda ar kodu „%1“"
 #: afcutils.cpp:73
 #, kde-format
 msgid "Unhandled housearrest error code '%1'"
-msgstr "Nepastrādāta „housearrest“ kļūda, kods „%1“"
+msgstr "Neapstrādāta „housearrest“ kļūda, kods „%1“"
 
 #: afcutils.cpp:89
 #, kde-format
 msgid "Unhandled instproxy error code '%1'"
-msgstr "Nepastrādāta „instproxy“ kļūda, kods „%1“"
+msgstr "Neapstrādāta „instproxy“ kļūda, kods „%1“"
 
 #: afcutils.cpp:105
 #, kde-format
 msgid ""
 "The device is locked. Please enter the passcode on the device and try again."
-msgstr "Ierīce ir bloķēta. Ierakstiet ierīces paroli un mēģiniet vēlreiz."
+msgstr "Ierīce ir bloķēta. Ievadiet ierīcē piekļuves kodu un mēģiniet vēlreiz."
 
 #: afcutils.cpp:112
 #, kde-format
@@ -59,13 +60,13 @@ msgid ""
 "Cannot access the device. Make sure it is unlocked and allows this computer "
 "to access it."
 msgstr ""
-"Neizdodas piekļūt ierīcei. Pārliecinieties, ka tā ir atbloķēta un ļaujiet "
-"šim datoram tai piekļūt."
+"Neizdodas piekļūt ierīcei. Pārliecinieties, ka tā ir atbloķēta un ļauj šim "
+"datoram tai piekļūt."
 
 #: afcutils.cpp:134
 #, kde-format
 msgid "Unhandled lockdownd code '%1'"
-msgstr "Nepastrādāta „lockdownd“ kļūda, kods „%1“"
+msgstr "Neapstrādāta „lockdownd“ kļūda, kods „%1“"
 
 #: afcutils.cpp:147
 #, kde-format
@@ -91,7 +92,7 @@ msgstr "Nevar nolasīt, datni vispirms neatverot"
 #: kio_afc.cpp:637
 #, kde-format
 msgid "Cannot seek without opening file first"
-msgstr "Nevar meklēt celiņā, datni vispirms neatverot"
+msgstr "Nevar pāriet uz pozīciju, datni vispirms neatverot"
 
 #: kio_afc.cpp:665
 #, kde-format

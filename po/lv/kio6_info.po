@@ -4,13 +4,14 @@
 #
 # Maris Nartiss <maris.kde@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio_info\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-02-27 13:12+0000\n"
-"PO-Revision-Date: 2024-11-20 16:41+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -26,5 +27,5 @@ msgid ""
 "Unable to locate files which are necessary to run this service:<br>"
 "%1<br>Please check your software installation."
 msgstr ""
-"Nespēja atrast datnes, kas ir nepieciešams šī servisa darbināšanai:"
-"<br>„%1“<br> Pārbaudiet programmatūras instalāciju."
+"Neizdevās atrast datnes, kas nepieciešamas šī servisa darbībai:"
+"<br>„%1“<br>Pārbaudiet programmatūras instalāciju."

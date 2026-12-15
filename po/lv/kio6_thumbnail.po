@@ -5,13 +5,14 @@
 # Oskars <osk@one.lv>, 2007.
 # Maris Nartiss <maris.kde@gmail.com>, 2009, 2011.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio_thumbnail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 18:17+0000\n"
-"PO-Revision-Date: 2024-11-20 16:58+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -24,12 +25,12 @@ msgstr ""
 #: thumbnail.cpp:292
 #, kde-format
 msgid "No MIME Type specified."
-msgstr "Nav atrasts MIME tips"
+msgstr "Nav norādīts MIME tips."
 
 #: thumbnail.cpp:299
 #, kde-format
 msgid "No or invalid size specified."
-msgstr "Izmērs nav noteikts vai tas ir nepareizs."
+msgstr "Izmērs nav norādīts vai ir nederīgs."
 
 #: thumbnail.cpp:324
 #, kde-format
@@ -69,7 +70,7 @@ msgstr "Neizdevās pievienoties koplietošanas atmiņas apgabalam „%1“"
 #: thumbnail.cpp:408
 #, kde-format
 msgid "Image is too big for the shared memory segment"
-msgstr "Attēls ir pālāk liels izdalītajam atmiņas segmentam"
+msgstr "Attēls ir pārāk liels koplietojamās atmiņas segmentam"
 
 #~ msgctxt "@option:check"
 #~ msgid "Rotate the image automatically"
