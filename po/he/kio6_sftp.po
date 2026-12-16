@@ -13,21 +13,22 @@
 # tahmar1900 <tahmar1900@gmail.com>, 2006.
 # Diego Iastrubni <elcuco@kde.org>, 2008, 2012.
 # Elkana Bardugo <ttv200@gmail.com>, 2017. #zanata
+# SPDX-FileCopyrightText: 2026 Yaron Shahrabani <sh.yaron@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio5_sftp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 13:07+0000\n"
-"PO-Revision-Date: 2023-10-23 00:00+0300\n"
-"Last-Translator: Elkana Bardugo <ttv200@gmail.com>\n"
-"Language-Team: Hebrew <kde-i18n-doc@kde.org>\n"
+"PO-Revision-Date: 2026-12-15 09:29+0200\n"
+"Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Poedit 3.3.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: kio_sftp.cpp:316
 #, kde-format
@@ -134,6 +135,10 @@ msgid ""
 "%L, %k, %T or %n in IdentityFile, CertificateFile, UserKnownHostsFile or "
 "ProxyCommand."
 msgstr ""
+"לא ניתן להחיל את הגדרות ה־SSH.\n"
+"יש לבדוק אם תחת ‎~/.ssh/config לא מופיע אסימון ש־libssh לא תומך בו, כגון ‎%i,‏"
+" ‎%L,‏ ‎%k,‏ ‎%T או ‎%n תחת IdentityFile,‏ CertificateFile,‏ UserKnownHostsFile או "
+"ProxyCommand."
 
 #: kio_sftp.cpp:777
 #, kde-format
