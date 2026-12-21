@@ -2,14 +2,15 @@
 # Copyright (C) 2003, 2004, 2005 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005.
 #
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-28 00:45+0000\n"
 "PO-Revision-Date: 2005-10-13 21:27+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,7 +22,7 @@ msgstr ""
 #: proxy/kioslave.kcfg:12
 #, kde-format
 msgid "Mark partially uploaded files"
-msgstr "Qisman yozib olingan fayllarni belgilash"
+msgstr "Qisman yozib olingan fayllarni belgilaş"
 
 #. i18n: ectx: whatsthis, entry (MarkPartial), group (&lt;default&gt;)
 #: proxy/kioslave.kcfg:13
@@ -30,32 +31,29 @@ msgid ""
 "While a file is being uploaded its extension is \".part\". When fully "
 "uploaded it is renamed to its real name."
 msgstr ""
+"Fayl yuklanayotganda uning kengaytmasi \".part\" böladi. Töliq yuklangandan "
+"söng haqiqiy nomiga qayta nomlanadi."
 
 #: proxy/ui/main.qml:33
-#, fuzzy, kde-format
-#| msgid ""
-#| "You have to restart the running applications for these changes to take "
-#| "effect."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Restart running applications to make these changes take effect for them."
 msgstr ""
-"Oʻzgarishlar kuchga kirishi uchun ishlayotgan dasturlarni qaytadan ishga "
-"tushirishingiz kerak."
+"Uşbu özgartirişlar işlab turgan ilovalarga taʼsir qilişi uçun ularni qayta "
+"işga tuşiring."
 
 #: proxy/ui/main.qml:49
-#, fuzzy, kde-format
-#| msgid "&Proxy"
+#, kde-format
 msgctxt "@label"
 msgid "No proxy"
-msgstr "&Proksi"
+msgstr "Proksisiz"
 
 #: proxy/ui/main.qml:65
-#, fuzzy, kde-format
-#| msgid "U&se the following proxy configuration URL"
+#, kde-format
 msgctxt "@label"
 msgid "Detect proxy configuration automatically"
-msgstr "Quyida&gi proksi moslama URL'dan foydalanish"
+msgstr "Proksi moslamasini avtomatik aniqlaş"
 
 #: proxy/ui/main.qml:75
 #, kde-format
@@ -66,162 +64,149 @@ msgid ""
 "may slow down network access and make your network less secure. Your network "
 "administrator will know whether enabling it is required."
 msgstr ""
+"Avtomatik moslaş, şuningdek Web Proxy Auto-Discovery (WPAD) nomi bilan ham "
+"tanilgan, deyarli heç qaçon töğri moslama emas. Uni zarur bölmasa ham yoqiş "
+"tarmoqqa kirişni sekinlaştirişi va tarmoq xavfsizligini kamaytirişi mumkin. "
+"Uni yoqiş zarur yoki yöqligini tarmoq administratoringiz biladi."
 
 #: proxy/ui/main.qml:83
-#, fuzzy, kde-format
-#| msgid "U&se the following proxy configuration URL"
+#, kde-format
 msgctxt "@label"
 msgid "Use proxy auto-configuration URL"
-msgstr "Quyida&gi proksi moslama URL'dan foydalanish"
+msgstr "Proksi avtomatik moslaş URL manzilidan foydalaniş"
 
 #: proxy/ui/main.qml:104
 #, kde-format
 msgctxt "@label:button"
 msgid "Choose file…"
-msgstr ""
+msgstr "Faylni tanlaş…"
 
 #: proxy/ui/main.qml:119
-#, fuzzy, kde-format
-#| msgid "U&se the following proxy configuration URL"
+#, kde-format
 msgctxt "@label"
 msgid "Use system proxy configuration"
-msgstr "Quyida&gi proksi moslama URL'dan foydalanish"
+msgstr "Tizim proksi moslamasidan foydalaniş"
 
 #: proxy/ui/main.qml:129
-#, fuzzy, kde-format
-#| msgid "Auto &Detect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Auto-Detect"
-msgstr "&Avto-aniqlash"
+msgstr "Avtomatik aniqlaş"
 
 #: proxy/ui/main.qml:137
-#, fuzzy, kde-format
-#| msgid "&Proxy"
+#, kde-format
 msgctxt "@label"
 msgid "HTTP proxy:"
-msgstr "&Proksi"
+msgstr "HTTP proksi:"
 
 #: proxy/ui/main.qml:143
-#, fuzzy, kde-format
-#| msgid "&Proxy"
+#, kde-format
 msgctxt "@label"
 msgid "SSL proxy:"
-msgstr "&Proksi"
+msgstr "SSL proksi:"
 
 #: proxy/ui/main.qml:149
-#, fuzzy, kde-format
-#| msgid "&Proxy"
+#, kde-format
 msgctxt "@label"
 msgid "FTP proxy:"
-msgstr "&Proksi"
+msgstr "FTP proksi:"
 
 #: proxy/ui/main.qml:155
-#, fuzzy, kde-format
-#| msgid "&Proxy"
+#, kde-format
 msgctxt "@label"
 msgid "SOCKS proxy:"
-msgstr "&Proksi"
+msgstr "SOCKS proksi:"
 
 #: proxy/ui/main.qml:161 proxy/ui/main.qml:304
-#, fuzzy, kde-format
-#| msgid "E&xceptions"
+#, kde-format
 msgctxt "@label"
 msgid "Exceptions:"
-msgstr "Qoidadan t&ashqari holatlar"
+msgstr "Istisnolar:"
 
 #: proxy/ui/main.qml:162 proxy/ui/main.qml:301
 #, kde-format
 msgctxt "@placeholder"
 msgid "Comma-separated list of IP addresses"
-msgstr ""
+msgstr "Vergul bilan ajratilgan IP manzillar röyxati"
 
 #: proxy/ui/main.qml:171
-#, fuzzy, kde-format
-#| msgid "Show the &value of the environment variables"
+#, kde-format
 msgctxt "@label"
 msgid "Show the value of the environment variables"
-msgstr "Muhit oʻzgaruvchilarning qiymatini &koʻrsatish"
+msgstr "Muhit özgaruvçilarining qiymatini körsatiş"
 
 #: proxy/ui/main.qml:178
-#, fuzzy, kde-format
-#| msgid "A&utomatically detect proxy configuration"
+#, kde-format
 msgctxt "@label"
 msgid "Use manually-specified proxy configuration"
-msgstr "Proksi &moslamasini avto-aniqlash"
+msgstr "Qölda körsatilgan proksi moslamasidan foydalaniş"
 
 #: proxy/ui/main.qml:196
-#, fuzzy, kde-format
-#| msgid "&Proxy"
+#, kde-format
 msgctxt "@title"
 msgid "HTTP Proxy"
-msgstr "&Proksi"
+msgstr "HTTP proksi"
 
 #: proxy/ui/main.qml:219
-#, fuzzy, kde-format
-#| msgid "&Use the same proxy server for all protocols"
+#, kde-format
 msgctxt "@label"
 msgid "Use this proxy server for all protocols"
-msgstr "Hamma pro&tokollar uchun bitta proksi serverini ishlatish"
+msgstr "Barça protokollar uçun uşbu proksi serverdan foydalaniş"
 
 #: proxy/ui/main.qml:233
-#, fuzzy, kde-format
-#| msgid "&Proxy"
+#, kde-format
 msgctxt "@title"
 msgid "SSL Proxy"
-msgstr "&Proksi"
+msgstr "SSL proksi"
 
 #: proxy/ui/main.qml:256
-#, fuzzy, kde-format
-#| msgid "&Proxy"
+#, kde-format
 msgctxt "@title"
 msgid "FTP Proxy"
-msgstr "&Proksi"
+msgstr "FTP proksi"
 
 #: proxy/ui/main.qml:279
-#, fuzzy, kde-format
-#| msgid "&Proxy"
+#, kde-format
 msgctxt "@title"
 msgid "SOCKS Proxy"
-msgstr "&Proksi"
+msgstr "SOCKS proksi"
 
 #: proxy/ui/main.qml:320
-#, fuzzy, kde-format
-#| msgid "Use proxy only for entries in this list"
+#, kde-format
 msgctxt "@label"
 msgid "Use proxy settings only for addresses in the exceptions list"
-msgstr "Roʻyxatdagilar uchun proksini ishlatish"
+msgstr ""
+"Proksi sozlamalarini faqat istisnolar röyxatidagi manzillar uçun işlatiş"
 
 #: proxy/ui/main.qml:363
 #, kde-format
 msgctxt "@label"
 msgid "Url:"
-msgstr ""
+msgstr "URL:"
 
 #: proxy/ui/main.qml:387
 #, kde-format
 msgctxt "@label"
 msgid "Port:"
-msgstr ""
+msgstr "Port:"
 
 #: proxy/ui/main.qml:410
-#, fuzzy, kde-format
-#| msgid "Manual Proxy Configuration"
+#, kde-format
 msgctxt "@title:dialog"
 msgid "Open Proxy Auto-Configuration File"
-msgstr "Proksini qoʻlbola moslash"
+msgstr "Proksi avtomatik moslaş faylini oçiş"
 
 #: proxy/ui/main.qml:411
-#, fuzzy, kde-format
-#| msgid "U&se the following proxy configuration URL"
+#, kde-format
 msgctxt "@label"
 msgid "Proxy auto-configuration files (*.pac)"
-msgstr "Quyida&gi proksi moslama URL'dan foydalanish"
+msgstr "Proksi avtomatik moslaş fayllari (*.pac)"
 
 #: proxy/wpad-detector/module.cpp:75
 #, kde-format
 msgctxt "@title"
 msgid "Slow network performance detected"
-msgstr ""
+msgstr "Tarmoq unumdorligi pastligi aniqlandi"
 
 #: proxy/wpad-detector/module.cpp:77
 #, kde-format
@@ -231,19 +216,21 @@ msgid ""
 "network performance. Check your proxy settings to make sure that using this "
 "setting is really necessary."
 msgstr ""
+"Proksini avtomatik aniqlaş yoqilgan, biroq bu tizimning tarmoq unumdorligini "
+"pasaytirmoqda. Uşbu sozlamadan foydalaniş haqiqatan ham zarurligiga işonç "
+"hosil qiliş uçun proksi sozlamalaringizni tekşiring."
 
 #: proxy/wpad-detector/module.cpp:84
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Settings"
-msgstr ""
+msgstr "Sozlamalarni oçiş"
 
 #: proxy/wpad-detector/module.cpp:89
-#, fuzzy, kde-format
-#| msgid "&Forever"
+#, kde-format
 msgctxt "@action:button ignore notification"
 msgid "Ignore Forever"
-msgstr "&Hamisha"
+msgstr "Butunlay eʼtiborsiz qoldiriş"
 
 #: trash/kcmtrash.cpp:207
 #, kde-format
@@ -251,6 +238,8 @@ msgid ""
 "<para>KDE's wastebin is configured to use the <b>Finder</b>'s Trash.<br></"
 "para>"
 msgstr ""
+"<para>KDE çiqindidoni <b>Finder</b> savatçasi bilan işlaşga moslangan.<br></"
+"para>"
 
 #: trash/kcmtrash.cpp:209
 #, kde-format
@@ -261,12 +250,15 @@ msgid ""
 "para><para>KDE's trash items will show up in a folder called KDE.trash, in "
 "the Trash can.</para>"
 msgstr ""
+"<para>KDE çiqindidonini böşatiş faqat KDE savatçasidagi bandlarni öçiradi,"
+"<br>Finder orqali savatçani böşatiş esa hamma narsani öçiradi.</"
+"para><para>KDE savatçasi bandlari savatça içidagi KDE.trash nomli jildda "
+"körinadi.</para>"
 
 #: trash/kcmtrash.cpp:250
-#, fuzzy, kde-format
-#| msgid "Delete Folder"
+#, kde-format
 msgid "Delete files older than"
-msgstr "Jildni oʻchirish"
+msgstr "Bundan eski fayllarni öçiriş:"
 
 #: trash/kcmtrash.cpp:253
 #, kde-kuit-format
@@ -277,13 +269,18 @@ msgid ""
 "disabled to <emphasis strong='true'>not</emphasis> automatically delete any "
 "items after a certain timespan</para>"
 msgstr ""
+"<para>Körsatilgan qiymatdan eski fayllarni <emphasis strong='true'>avtomatik "
+"öçiriş</emphasis> ga ruxsat beriş uçun uşbu katakçani belgilang. Maʼlum "
+"vaqtdan keyin bandlarni avtomatik <emphasis strong='true'>öçirmaslik</"
+"emphasis> uçun öçiq qoldiring</para>"
 
 #: trash/kcmtrash.cpp:260
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "%v day"
 msgid_plural "%v days"
-msgstr[0] ""
+msgstr[0] "%v kun"
+msgstr[1] "%v kun"
 
 #: trash/kcmtrash.cpp:262
 #, kde-kuit-format
@@ -292,16 +289,18 @@ msgid ""
 "<para>Set the number of days that files can remain in the trash. Any files "
 "older than this will be automatically deleted.</para>"
 msgstr ""
+"<para>Fayllar çiqindidonda qolişi mumkin bölgan kunlar sonini belgilang. "
+"Bundan eski barça fayllar avtomatik ravişda öçiriladi.</para>"
 
 #: trash/kcmtrash.cpp:266
 #, kde-format
 msgid "Cleanup:"
-msgstr ""
+msgstr "Tozalaş:"
 
 #: trash/kcmtrash.cpp:269
 #, kde-format
 msgid "Limit to"
-msgstr ""
+msgstr "Çeklaş:"
 
 #: trash/kcmtrash.cpp:271
 #, kde-kuit-format
@@ -310,6 +309,8 @@ msgid ""
 "<para>Check this box to limit the trash to the maximum amount of disk space "
 "that you specify below. Otherwise, it will be unlimited.</para>"
 msgstr ""
+"<para>Çiqindidonni quyida körsatilgan maksimal disk maydoni bilan çeklaş "
+"uçun uşbu katakçani belgilang. Aks holda u çeklanmagan böladi.</para>"
 
 #: trash/kcmtrash.cpp:274
 #, kde-format
@@ -320,7 +321,7 @@ msgstr "Hajmi:"
 #, kde-format
 msgctxt "@label:spinbox Percent value"
 msgid "%v%"
-msgstr ""
+msgstr "%v%"
 
 #: trash/kcmtrash.cpp:281
 #, kde-kuit-format
@@ -329,6 +330,8 @@ msgid ""
 "<para>This is the maximum percent of disk space that will be used for the "
 "trash.</para>"
 msgstr ""
+"<para>Bu çiqindidon uçun işlatiladigan disk maydonining maksimal foizidir.</"
+"para>"
 
 #: trash/kcmtrash.cpp:286
 #, kde-kuit-format
@@ -337,24 +340,23 @@ msgid ""
 "<para>This is the calculated amount of disk space that will be allowed for "
 "the trash, the maximum.</para>"
 msgstr ""
+"<para>Bu çiqindidon uçun ruxsat etiladigan maksimal hisoblangan disk "
+"maydonidir.</para>"
 
 #: trash/kcmtrash.cpp:290
-#, fuzzy, kde-format
-#| msgid "Examining"
+#, kde-format
 msgid "Show a warning"
-msgstr "Tekshirilmoqda"
+msgstr "Ogohlantiriş körsatiş"
 
 #: trash/kcmtrash.cpp:291
-#, fuzzy, kde-format
-#| msgid "Delete File(s) Progress"
+#, kde-format
 msgid "Delete oldest files from trash"
-msgstr "Fayl(lar)ni oʻchirish"
+msgstr "Çiqindidondan eng eski fayllarni öçiriş"
 
 #: trash/kcmtrash.cpp:292
-#, fuzzy, kde-format
-#| msgid "Delete File(s) Progress"
+#, kde-format
 msgid "Delete biggest files from trash"
-msgstr "Fayl(lar)ni oʻchirish"
+msgstr "Çiqindidondan eng katta fayllarni öçiriş"
 
 #: trash/kcmtrash.cpp:294
 #, kde-kuit-format
@@ -364,16 +366,17 @@ msgid ""
 "files that you specify, first. If this is set to warn you, it will do so "
 "instead of automatically deleting files.</para>"
 msgstr ""
+"<para>Hajm çekloviga yetilganda, avvalo siz körsatgan turdagi fayllarni "
+"öçiriş afzal köriladi. Agar ogohlantirişga sozlangan bölsa, fayllarni "
+"avtomatik öçiriş örniga sizni ogohlantiradi.</para>"
 
 #: trash/kcmtrash.cpp:296
-#, fuzzy, kde-format
-#| msgid "Trash"
+#, kde-format
 msgid "Full trash:"
-msgstr "Chiqindilar qutisi"
+msgstr "Töla çiqindidon:"
 
 #: webshortcuts/ikwsopts.cpp:42
-#, fuzzy, kde-format
-#| msgid "Name"
+#, kde-format
 msgctxt "@title:column Name label from web search keyword column"
 msgid "Name"
 msgstr "Nomi"
@@ -382,31 +385,30 @@ msgstr "Nomi"
 #, kde-format
 msgctxt "@title:column"
 msgid "Keywords"
-msgstr ""
+msgstr "Kalit sözlar"
 
 #: webshortcuts/ikwsopts.cpp:46
 #, kde-format
 msgctxt "@title:column"
 msgid "Preferred"
-msgstr ""
+msgstr "Afzal körilgan"
 
 #: webshortcuts/ikwsopts.cpp:104
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Check to select this web search keyword as preferred."
-msgstr ""
+msgstr "Uşbu veb-qidiruv kalit sözini afzal sifatida tanlaş uçun belgilang."
 
 #: webshortcuts/ikwsopts.cpp:224
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@item:inlistbox No default web search keyword"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
 #: webshortcuts/ikwsopts.cpp:269
 #, kde-format
 msgid "Search F&ilters"
-msgstr ""
+msgstr "Qidiruv f&iltrlari"
 
 #: webshortcuts/ikwsopts.cpp:299
 #, kde-kuit-format
@@ -419,6 +421,12 @@ msgid ""
 "the KDE project using the Google search engine, you can simply type "
 "<icode>gg:KDE</icode> or <icode>google:KDE</icode>.</para>"
 msgstr ""
+"<para>Veb-qidiruv kalit sözlari Internetdan sözlarni tezda qidiriş imkonini "
+"beradi. Ular Plasma'ning <application>KRunner</application> qidiruvida, "
+"<application>Konqueror</application> manzil satrida va ularni qöllab-"
+"quvvatlaydigan boşqa ilovalarda işlaydi. Masalan, Google qidiruv tizimi "
+"orqali KDE loyihasi haqida maʼlumot qidiriş uçun şunçaki <icode>gg:KDE</"
+"icode> yoki <icode>google:KDE</icode> deb yozişingiz mumkin.</para>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbEnableShortcuts)
 #: webshortcuts/ikwsopts_ui.ui:17
@@ -427,19 +435,20 @@ msgid ""
 "Check to recognise and use the web search keywords in applications that can "
 "use them"
 msgstr ""
+"Veb-qidiruv kalit sözlarini ulardan foydalana oladigan ilovalarda taniş va "
+"işlatiş uçun belgilang"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbEnableShortcuts)
 #: webshortcuts/ikwsopts_ui.ui:20
-#, fuzzy, kde-format
-#| msgid "Default password:"
+#, kde-format
 msgid "&Enable Web search keywords"
-msgstr "Andoza maxfiy soʻz:"
+msgstr "Veb-qidiruv kalit sözlarini &yoqiş"
 
 #. i18n: ectx: property (text), widget (QLabel, lbQuickHelp)
 #: webshortcuts/ikwsopts_ui.ui:36
 #, kde-format
 msgid "<a href=\"whatsthis\">How do these work?</a>"
-msgstr ""
+msgstr "<a href=\"whatsthis\">Bular qanday işlaydi?</a>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbUseSelectedShortcutsOnly)
 #: webshortcuts/ikwsopts_ui.ui:52
@@ -451,65 +460,65 @@ msgid ""
 "Konqueror when text on a page is selected) will only show the preferred "
 "keywords.</p>"
 msgstr ""
+"<p>Kerak bölganda faqat quyidagi röyxatda tanlangan afzal veb-qidiruv kalit "
+"sözlaridan foydalaniş uçun belgilang.</p><p>Agar bu belgilansa, faqat "
+"çeklangan miqdordagi qidiruv kalit sözlarini körsata oladigan ilovalar "
+"(masalan, sahifadagi matn tanlanganda Konqueror) faqat afzal kalit sözlarni "
+"körsatadi.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbUseSelectedShortcutsOnly)
 #: webshortcuts/ikwsopts_ui.ui:55
 #, kde-format
 msgid "&Use preferred keywords only"
-msgstr ""
+msgstr "Faqat &afzal kalit sözlardan foydalaniş"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, searchLineEdit)
 #: webshortcuts/ikwsopts_ui.ui:62
-#, fuzzy, kde-format
-#| msgid "&Search:"
+#, kde-format
 msgid "Search..."
-msgstr "Q&idirish:"
+msgstr "Qidiriş..."
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pbNew)
 #: webshortcuts/ikwsopts_ui.ui:96
-#, fuzzy, kde-format
-#| msgid "Default password:"
+#, kde-format
 msgid "Add a new Web search keyword"
-msgstr "Andoza maxfiy soʻz:"
+msgstr "Yangi veb-qidiruv kalit sözini qöşiş"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbNew)
 #: webshortcuts/ikwsopts_ui.ui:99
 #, kde-format
 msgid "&New…"
-msgstr ""
+msgstr "&Yangi…"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pbChange)
 #: webshortcuts/ikwsopts_ui.ui:109
-#, fuzzy, kde-format
-#| msgid "Default password:"
+#, kde-format
 msgid "Modify the highlighted Web search keyword"
-msgstr "Andoza maxfiy soʻz:"
+msgstr "Ajratilgan veb-qidiruv kalit sözini özgartiriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbChange)
 #: webshortcuts/ikwsopts_ui.ui:112
 #, kde-format
 msgid "Ed&it…"
-msgstr ""
+msgstr "Tahrir&laş…"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pbDelete)
 #: webshortcuts/ikwsopts_ui.ui:122
-#, fuzzy, kde-format
-#| msgid "Default password:"
+#, kde-format
 msgid "Delete the highlighted Web search keyword"
-msgstr "Andoza maxfiy soʻz:"
+msgstr "Ajratilgan veb-qidiruv kalit sözini öçiriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbDelete)
 #: webshortcuts/ikwsopts_ui.ui:125
 #, kde-format
 msgid "De&lete"
-msgstr "Oʻch&irish"
+msgstr "Öç&iriş"
 
 #. i18n: ectx: property (text), widget (QLabel, lbDefaultEngine)
 #: webshortcuts/ikwsopts_ui.ui:161
-#, fuzzy, kde-format
-#| msgid "Default password:"
+#, kde-format
 msgid "Default Web &search keyword:"
-msgstr "Andoza maxfiy soʻz:"
+msgstr "Standart veb-&qidiruv kalit sözi:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, cmbDefaultEngine)
 #: webshortcuts/ikwsopts_ui.ui:186
@@ -520,12 +529,16 @@ msgid ""
 "example in Konqueror's address bar.  This keyword will be used for the "
 "search. To disable this feature select <tt>(None)</tt> from the list.</p>"
 msgstr ""
+"<p>Standart veb-qidiruv kalit sözini tanlang.</p><p>Bu kiritilgan matn "
+"tanilmasa avtomatik qidiradigan ilovalar tomonidan (masalan, Konqueror "
+"manzil satrida) işlatilişi mumkin. Qidiruv uçun uşbu kalit söz işlatiladi. "
+"Bu funksiyani öçiriş uçun röyxatdan <tt>(Yöq)</tt> ni tanlang.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, lbDelimiter)
 #: webshortcuts/ikwsopts_ui.ui:202
 #, kde-format
 msgid "&Keyword delimiter:"
-msgstr ""
+msgstr "&Kalit söz ajratuvçisi:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, cmbDelimiter)
 #: webshortcuts/ikwsopts_ui.ui:221
@@ -533,40 +546,37 @@ msgstr ""
 msgid ""
 "Choose the delimiter to separate the keyword from the phrase or word to be "
 "searched."
-msgstr ""
+msgstr "Kalit sözni qidiriladigan ibora yoki sözdan ajratuvçi belgini tanlang."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbDelimiter)
 #: webshortcuts/ikwsopts_ui.ui:225
 #, kde-format
 msgctxt "Colon as keyword delimiter"
 msgid "Colon"
-msgstr ""
+msgstr "Ikki nuqta"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbDelimiter)
 #: webshortcuts/ikwsopts_ui.ui:230
 #, kde-format
 msgctxt "Space as keyword delimiter"
 msgid "Space"
-msgstr ""
+msgstr "Böş joy"
 
 #: webshortcuts/searchproviderdlg.cpp:48
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgctxt "@item:inlistbox The default character set"
 msgid "Default"
-msgstr "Andoza"
+msgstr "Standart"
 
 #: webshortcuts/searchproviderdlg.cpp:51
-#, fuzzy, kde-format
-#| msgid "&Search:"
+#, kde-format
 msgid "Edit Web Search Keyword"
-msgstr "Q&idirish:"
+msgstr "Veb-qidiruv kalit sözini tahrirlaş"
 
 #: webshortcuts/searchproviderdlg.cpp:59
-#, fuzzy, kde-format
-#| msgid "&Search:"
+#, kde-format
 msgid "New Web Search Keyword"
-msgstr "Q&idirish:"
+msgstr "Yangi veb-qidiruv kalit sözi"
 
 #: webshortcuts/searchproviderdlg.cpp:120
 #, kde-format
@@ -574,13 +584,14 @@ msgid ""
 "The keyword \"%1\" is already assigned to \"%2\". Please choose a different "
 "one."
 msgstr ""
+"\"%1\" kalit sözi allaqaçon \"%2\" ga tayinlangan. Iltimos, boşqasini "
+"tanlang."
 
 #: webshortcuts/searchproviderdlg.cpp:125
-#, fuzzy, kde-format
-#| msgid "%1 %"
+#, kde-format
 msgctxt "- web short cut (e.g. gg): what it refers to (e.g. Google)"
 msgid "- %1: \"%2\""
-msgstr "%1 %"
+msgstr "- %1: \"%2\""
 
 #: webshortcuts/searchproviderdlg.cpp:129
 #, kde-format
@@ -588,6 +599,8 @@ msgid ""
 "The following keywords are already assigned. Please choose different ones.\n"
 "%1"
 msgstr ""
+"Quyidagi kalit sözlar allaqaçon tayinlangan. Iltimos, boşqalarini tanlang.\n"
+"%1"
 
 #: webshortcuts/searchproviderdlg.cpp:142
 #, kde-format
@@ -596,18 +609,20 @@ msgid ""
 "This means that the same page is always going to be visited, regardless of "
 "the text typed in with the keyword."
 msgstr ""
+"URL manzilda foydalanuvçi sörovi uçun %1 örinbosari mavjud emas.\n"
+"Bu kalit söz bilan qanday matn yozilişidan qatʼi nazar, doim bir xil sahifa "
+"oçilişini bildiradi."
 
 #: webshortcuts/searchproviderdlg.cpp:147
 #, kde-format
 msgid "Keep It"
-msgstr ""
+msgstr "Saqlab qoliş"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, lbName)
 #: webshortcuts/searchproviderdlg_ui.ui:17
-#, fuzzy, kde-format
-#| msgid "Enter the address of the FTP proxy server."
+#, kde-format
 msgid "Enter the human-readable name of the search provider here."
-msgstr "FTP proksi serverining manzilini kiriting."
+msgstr "Bu yerga qidiruv provayderining odam öqiy oladigan nomini kiriting."
 
 #. i18n: ectx: property (text), widget (QLabel, lbName)
 #: webshortcuts/searchproviderdlg_ui.ui:23
@@ -637,19 +652,34 @@ msgid ""
 "nothing matches from the left of the reference list.\n"
 "</qt>"
 msgstr ""
+"<qt>\n"
+"Bu yerga qidiruv tizimida qidiriş uçun işlatiladigan URI manzilini kiriting."
+"<br/>Qidiriladigan butun matnni \\{@} yoki \\{0} sifatida körsatiş mumkin."
+"<br/>\n"
+"\\{@} tavsiya etiladi, çunki u yakuniy satrdan barça sörov özgaruvçilarini "
+"(name=value) olib taşlaydi, \\{0} esa özgartirilmagan sörov satri bilan "
+"almaştiriladi.<br/>Sörovdagi muayyan sözlarni körsatiş uçun \\{1} ... \\{n} "
+"dan, foydalanuvçi sörovida 'name=value' körinişida berilgan qiymatni "
+"körsatiş uçun esa \\{name} dan foydalaniş mumkin.<br/>Şuningdek, bir "
+"vaqtning özida bir neçta havolalarni (nomlar, raqamlar va satrlar) körsatiş "
+"mumkin (\\{name1,name2,...,\"satr\"}).<br/>Yakuniy URI uçun birinçi mos "
+"qiymat (çapdan) almaştiriş qiymati sifatida işlatiladi.<br/>Agar havolalar "
+"röyxatidan heç narsa mos kelmasa, standart qiymat sifatida qöştirnoq içidagi "
+"satrdan foydalaniş mumkin.\n"
+"</qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, lbQuery)
 #: webshortcuts/searchproviderdlg_ui.ui:48
-#, fuzzy, kde-format
-#| msgid "URL:"
+#, kde-format
 msgid "&URL:"
-msgstr "URL:"
+msgstr "&URL:"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, cbCharset)
 #: webshortcuts/searchproviderdlg_ui.ui:83
 #, kde-format
 msgid "Select the character set that will be used to encode your search query."
 msgstr ""
+"Qidiruv sörovingizni kodlaş uçun işlatiladigan belgilar töplamini tanlang."
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, leShortcut)
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, leShortcut)
@@ -664,48 +694,56 @@ msgid ""
 "example, the keyword <b>av</b> can be used as in <b>av</b>:<b>my search</b>\n"
 "</qt>"
 msgstr ""
+"<qt>\n"
+"Bu yerga kiritilgan kalit sözlar KDE da psevdo-URI sxemasi sifatida "
+"işlatilişi mumkin. Masalan, <b>av</b> kalit sözi <b>av</b>:<b>mening "
+"qidiruvim</b> körinişida işlatilişi mumkin\n"
+"</qt>"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, leName)
 #: webshortcuts/searchproviderdlg_ui.ui:104
-#, fuzzy, kde-format
-#| msgid "Enter the address of the FTP proxy server."
+#, kde-format
 msgid ""
 "<html><head/><body><p>Enter the human-readable name of the Web search "
 "keyword here.</p></body></html>"
-msgstr "FTP proksi serverining manzilini kiriting."
+msgstr ""
+"<html><head/><body><p>Bu yerga veb-qidiruv kalit sözining odam öqiy oladigan "
+"nomini kiriting.</p></body></html>"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, leName)
 #: webshortcuts/searchproviderdlg_ui.ui:107
-#, fuzzy, kde-format
-#| msgid "Enter the address of the FTP proxy server."
+#, kde-format
 msgid ""
 "<html><head/><body><p>Enter the human-readable name of the Web search "
 "keyword shortcut here.</p></body></html>"
-msgstr "FTP proksi serverining manzilini kiriting."
+msgstr ""
+"<html><head/><body><p>Bu yerga veb-qidiruv kalit sözi yorliğining odam öqiy "
+"oladigan nomini kiriting.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, lbShortcut)
 #: webshortcuts/searchproviderdlg_ui.ui:119
 #, kde-format
 msgid "&Keywords:"
-msgstr ""
+msgstr "&Kalit sözlar:"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, lbCharset)
 #: webshortcuts/searchproviderdlg_ui.ui:132
 #, kde-format
 msgid "Select the character set that will be used to encode your search query"
 msgstr ""
+"Qidiruv sörovingizni kodlaş uçun işlatiladigan belgilar töplamini tanlang"
 
 #. i18n: ectx: property (text), widget (QLabel, lbCharset)
 #: webshortcuts/searchproviderdlg_ui.ui:135
 #, kde-format
 msgid "&Character set:"
-msgstr ""
+msgstr "&Belgilar töplami:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, pbPaste)
 #: webshortcuts/searchproviderdlg_ui.ui:158
 #, kde-format
 msgid "Insert query placeholder"
-msgstr ""
+msgstr "Sörov örinbosarini qöyiş"
 
 #, fuzzy
 #~| msgid "Auto &Detect"

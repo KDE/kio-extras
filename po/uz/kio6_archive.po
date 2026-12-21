@@ -1,14 +1,15 @@
 # translation of kio_tar.po to Uzbek
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2005.
 #
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kio_tar\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-10 00:46+0000\n"
 "PO-Revision-Date: 2005-09-25 12:28+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -22,7 +23,7 @@ msgid ""
 "Could not open the file, probably due to an unsupported file format.\n"
 "%1"
 msgstr ""
-"Arxiv faylini ochib boʻlmadi. Ehtimol bu faylning turi qoʻllanmagan.\n"
+"Arxiv faylini oçib bölmadi. Ehtimol bu faylning turi qöllanmagan.\n"
 "%1"
 
 #: kio_archivebase.cpp:466
@@ -32,5 +33,5 @@ msgid ""
 "unsupported.\n"
 "%1"
 msgstr ""
-"Arxiv faylini ochib boʻlmadi. Ehtimol bu faylning turi qoʻllanmagan.\n"
+"Arxiv faylini oçib bölmadi. Ehtimol bu faylning turi qöllanmagan.\n"
 "%1"
