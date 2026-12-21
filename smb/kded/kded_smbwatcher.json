@@ -43,6 +43,7 @@
         "Description[ta]": "smb:/ நெறிமுறையை பயன்படுத்தும் அடைவுகள் மாறியுள்ளனவா என்று கண்காணிக்கும்",
         "Description[tr]": "smb:/ protokolündeki dizinleri değişiklikler için izler",
         "Description[uk]": "Стежить за змінами у теках, доступ до яких здійснюється за протоколом smb:/",
+        "Description[uz]": "smb:/ protokolidagi jildlarni özgarişlar uçun kuzatadi",
         "Description[vi]": "Giám sát thay đổi ở các thư mục ở trong giao thức smb:/",
         "Description[zh_CN]": "监视 smb:/ 协议目录的更改",
         "Description[zh_TW]": "監控 smb:/ 協定上目錄的變更",
@@ -92,6 +93,7 @@
         "Name[ta]": "SMB கண்காணிப்பி",
         "Name[tr]": "SMB İzleyicisi",
         "Name[uk]": "Наглядач SMB",
+        "Name[uz]": "SMB kuzatuvçisi",
         "Name[vi]": "Trình theo dõi SMB",
         "Name[zh_CN]": "SMB 监视程序",
         "Name[zh_TW]": "SMB 監控器"
