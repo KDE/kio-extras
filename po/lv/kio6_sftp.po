@@ -5,13 +5,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008, 2009, 2010.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio_sftp\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 13:07+0000\n"
-"PO-Revision-Date: 2024-11-20 18:36+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -24,17 +25,17 @@ msgstr ""
 #: kio_sftp.cpp:316
 #, kde-format
 msgid "Incorrect or invalid passphrase"
-msgstr "Nepareiza vai nederīga parole"
+msgstr "Nepareiza vai nederīga ieejas frāze"
 
 #: kio_sftp.cpp:365
 #, kde-format
 msgid "Could not allocate callbacks"
-msgstr "Nebija iespējams piešķirt atpakaļizsaukumus"
+msgstr "Neizdevās piešķirt atpakaļizsaukumus"
 
 #: kio_sftp.cpp:378
 #, kde-format
 msgid "Could not set log verbosity."
-msgstr "Neizdevās iestatīt žurnalēšanas paskaidrojumu līmeni."
+msgstr "Neizdevās iestatīt žurnāla detalizācijas līmeni."
 
 #: kio_sftp.cpp:383
 #, kde-format
@@ -49,17 +50,18 @@ msgstr "Neizdevās iestatīt žurnāla atpakaļizsaukumu."
 #: kio_sftp.cpp:424 kio_sftp.cpp:426 kio_sftp.cpp:986
 #, kde-format
 msgid "SFTP Login"
-msgstr "SFTP ierakstīšanās"
+msgstr "SFTP pieteikšanās"
 
 #: kio_sftp.cpp:441
 #, kde-format
 msgid "Use the username input field to answer this question."
-msgstr "Lietojiet lietotājvārda ievades lauku, lai atbildētu uz šo jautājumu."
+msgstr ""
+"Izmantojiet lietotājvārda ievades lauku, lai atbildētu uz šo jautājumu."
 
 #: kio_sftp.cpp:456
 #, kde-format
 msgid "Please enter your password."
-msgstr "Ierakstiet savu paroli"
+msgstr "Lūdzu, ievadiet savu paroli."
 
 #: kio_sftp.cpp:461 kio_sftp.cpp:989
 #, kde-format
@@ -75,7 +77,7 @@ msgstr "Neizdevās nolasīt saiti: %1 [%2]"
 #: kio_sftp.cpp:655
 #, kde-format
 msgid "Could not create a new SSH session."
-msgstr "Neizdevās sākt jaunu SSH sesiju."
+msgstr "Neizdevās izveidot jaunu SSH sesiju."
 
 #: kio_sftp.cpp:666 kio_sftp.cpp:670
 #, kde-format
@@ -85,17 +87,17 @@ msgstr "Neizdevās iestatīt noildzi."
 #: kio_sftp.cpp:677
 #, kde-format
 msgid "Could not disable Nagle's Algorithm."
-msgstr "Neizdevās izslēgt Neigla algoritmu"
+msgstr "Neizdevās izslēgt Neigla algoritmu."
 
 #: kio_sftp.cpp:683 kio_sftp.cpp:688
 #, kde-format
 msgid "Could not set compression."
-msgstr "Neizdevās iestatīt kompresiju."
+msgstr "Neizdevās iestatīt saspiešanu."
 
 #: kio_sftp.cpp:694
 #, kde-format
 msgid "Could not set host."
-msgstr "Neizdevās iestatīt resursdatora nosaukumu."
+msgstr "Neizdevās iestatīt resursdatoru."
 
 #: kio_sftp.cpp:700
 #, kde-format
@@ -126,6 +128,10 @@ msgid ""
 "%L, %k, %T or %n in IdentityFile, CertificateFile, UserKnownHostsFile or "
 "ProxyCommand."
 msgstr ""
+"Neizdevās lietot SSH konfigurāciju.\n"
+"Pārbaudiet, vai ~/.ssh/config nav marķieris, ko libssh neatbalsta, piemēram, "
+"%i, %L, %k, %T vai %n iestatījumos IdentityFile, CertificateFile, "
+"UserKnownHostsFile vai ProxyCommand."
 
 #: kio_sftp.cpp:777
 #, kde-format
@@ -135,12 +141,12 @@ msgstr "Neizdevās iegūt servera publiskās atslēgas tipa nosaukumu"
 #: kio_sftp.cpp:789
 #, kde-format
 msgid "Could not create hash from server public key"
-msgstr "Neizdevās izveidot jaucējkodu no servera publiskās atslēgas"
+msgstr "Neizdevās izveidot jaucējvērtību no servera publiskās atslēgas"
 
 #: kio_sftp.cpp:798
 #, kde-format
 msgid "Could not create fingerprint for server public key"
-msgstr "Neizdevās izveidot pirkstu nospiedumu servera publiskajai atslēgai"
+msgstr "Neizdevās izveidot servera publiskās atslēgas pirkstu nospiedumu"
 
 #: kio_sftp.cpp:857
 #, kde-format
@@ -152,11 +158,11 @@ msgid ""
 "Please contact your system administrator.\n"
 "%2"
 msgstr ""
-"Nav atrasta „%1“ resursdatora atslēga šim serverim, bet ir konstatēts, ka "
-"tam pastāv cits atslēgu tips.\n"
-"Uzbrucējs var mainīt noklusējuma servera atslēgu, lai jūsu programmai liktu "
-"domāt, ka atslēga nepastāv.\n"
-"Sazinieties ar savu sistēmas administratoru.\n"
+"Šim serverim netika atrasta %1 resursdatora atslēga, bet pastāv cita tipa "
+"atslēga.\n"
+"Uzbrucējs var nomainīt servera noklusējuma atslēgu, lai jūsu klients domātu, "
+"ka atslēga nepastāv.\n"
+"Lūdzu, sazinieties ar savu sistēmas administratoru.\n"
 "%2"
 
 #: kio_sftp.cpp:874
@@ -175,11 +181,11 @@ msgid ""
 "para><para>The %2 key fingerprint sent by the remote host is:<bcode>%3</"
 "bcode>Are you sure you want to continue connecting?</para>"
 msgstr ""
-"<para>Servera „<emphasis>%1</emphasis>“ resursdatora atslēga ir mainīta.</"
-"para><para>Tas var nozīmēt, ka notiek DNS viltošana vai arī resursdatora IP "
-"adrese un atslēga ir nomainītas abas reizē.</para><para>„%2“ atslēgas "
-"pirkstu nospiedums ir:<bcode>%3</bcode>Vai tiešām vēlaties turpināt "
-"savienošanos?</para>"
+"<para>Servera <emphasis>%1</emphasis> resursdatora atslēga ir mainījusies.</"
+"para><para>Tas var nozīmēt, ka notiek DNS viltošana vai ka resursdatora IP "
+"adrese un tā atslēga ir mainījušās vienlaikus.</para><para>Attālā "
+"resursdatora nosūtītais %2 atslēgas pirkstu nospiedums ir:<bcode>%3</"
+"bcode>Vai tiešām vēlaties turpināt savienošanos?</para>"
 
 #: kio_sftp.cpp:886
 #, kde-format
@@ -195,8 +201,8 @@ msgid ""
 "</para><para>The %2 key fingerprint is:<bcode>%3</bcode>Are you sure you "
 "want to continue connecting?</para>"
 msgstr ""
-"<para>Resursdatora „<emphasis>%1</emphasis>“ autentiskums nav zināms.</"
-"para><para>„%2“ atslēgas pirkstu nospiedums ir: <bcode>%3</bcode>Vai "
+"<para>Resursdatora <emphasis>%1</emphasis> autentiskumu nevar noteikt.</"
+"para><para>%2 atslēgas pirkstu nospiedums ir:<bcode>%3</bcode>Vai tiešām "
 "vēlaties turpināt savienošanos?</para>"
 
 #: kio_sftp.cpp:897
@@ -216,13 +222,13 @@ msgstr "Autentificēšanās neizdevās."
 msgid ""
 "Authentication failed. The server didn't send any authentication methods"
 msgstr ""
-"Autentificēšanās neizdevās. Serveris nenosūtīja nekādas autentifikācijas "
-"metodes."
+"Autentificēšanās neizdevās. Serveris nenosūtīja nevienu autentifikācijas "
+"metodi"
 
 #: kio_sftp.cpp:987
 #, kde-format
 msgid "Please enter your username and password."
-msgstr "Ierakstiet savu lietotājvārdu un paroli."
+msgstr "Lūdzu, ievadiet savu lietotājvārdu un paroli."
 
 #: kio_sftp.cpp:998
 #, kde-format
@@ -235,8 +241,8 @@ msgid ""
 "Unable to request the SFTP subsystem. Make sure SFTP is enabled on the "
 "server."
 msgstr ""
-"Neizdevās sazināties ar SFTP apakšsistēmu. Pārliecinieties, ka servera pusē "
-"ir ieslēgts SFTP."
+"Neizdevās pieprasīt SFTP apakšsistēmu. Pārliecinieties, ka serverī ir "
+"ieslēgts SFTP."
 
 #: kio_sftp.cpp:1052
 #, kde-format
@@ -246,7 +252,7 @@ msgstr "Neizdevās inicializēt SFTP sesiju."
 #: kio_sftp.cpp:1056
 #, kde-format
 msgid "Successfully connected to %1"
-msgstr "Veiksmīgi pieslēdzās pie „%1“"
+msgstr "Veiksmīgi savienots ar %1"
 
 #: kio_sftp.cpp:1113
 #, kde-format
@@ -259,7 +265,7 @@ msgid ""
 "Could not change permissions for\n"
 "%1"
 msgstr ""
-"Neizdevās mainīt atļaujas priekš\n"
+"Neizdevās mainīt atļaujas objektam\n"
 "%1"
 
 #, fuzzy

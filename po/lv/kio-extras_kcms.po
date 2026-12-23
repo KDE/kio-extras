@@ -8,13 +8,14 @@
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-28 00:45+0000\n"
-"PO-Revision-Date: 2025-03-26 16:09+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -37,40 +38,31 @@ msgid ""
 "While a file is being uploaded its extension is \".part\". When fully "
 "uploaded it is renamed to its real name."
 msgstr ""
-"Datnes ielādes procesā tam pievieno „.part“ paplašinājums. Kad datne ir "
-"pilnībā lejupielādēta, to pārdēvē uz īsto nosaukumu."
+"Kamēr datne tiek augšupielādēta, tās paplašinājums ir „.part“. Kad "
+"augšupielāde ir pabeigta, datne tiek pārdēvēta uz tās īsto nosaukumu."
 
 #: proxy/ui/main.qml:33
-#, fuzzy, kde-format
-#| msgid ""
-#| "You have to restart the running applications for these changes to take "
-#| "effect."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Restart running applications to make these changes take effect for them."
-msgstr "Lai izmaiņas stātos spēkā, jāpārstartē darbojošās programmas."
+msgstr ""
+"Pārstartējiet darbojošās lietotnes, lai šīs izmaiņas tajās stātos spēkā."
 
 #: proxy/ui/main.qml:49
-#, fuzzy, kde-format
-#| msgid "&No proxy"
+#, kde-format
 msgctxt "@label"
 msgid "No proxy"
-msgstr "&Bez starpniekservera"
+msgstr "Bez starpniekservera"
 
 #: proxy/ui/main.qml:65
-#, fuzzy, kde-format
-#| msgid "&Detect proxy configuration automatically"
+#, kde-format
 msgctxt "@label"
 msgid "Detect proxy configuration automatically"
-msgstr "&Automātiski noteikt starpniekservera konfigurāciju"
+msgstr "Automātiski noteikt starpniekservera konfigurāciju"
 
 #: proxy/ui/main.qml:75
-#, fuzzy, kde-format
-#| msgid ""
-#| "Automatic Configuration, also known as Web Proxy Auto-Discovery (WPAD), "
-#| "is almost never the correct configuration. Enabling it when it is not "
-#| "required may slow down network access and make your network less secure. "
-#| "Your network administrator will know whether enabling it is required."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Automatic Configuration, also known as Web Proxy Auto-Discovery (WPAD), is "
@@ -78,70 +70,61 @@ msgid ""
 "may slow down network access and make your network less secure. Your network "
 "administrator will know whether enabling it is required."
 msgstr ""
-"Automātiskā konfigurācija jeb tīmekļa starpniekservera automātiska atrašana "
-"(WPAD) gandrīz nekad nav pareiza konfigurācija. Tās ieslēgšana bez "
-"vajadzības tikai palēninās tīkla pieeju un to padarīs mazāk drošu. Jūsu "
-"tīkla administrators zinās, vai ir nepieciešams lietot šo opciju."
+"Automātiskā konfigurācija jeb tīmekļa starpniekservera automātiskā atklāšana "
+"(WPAD) gandrīz nekad nav pareizā konfigurācija. Tās ieslēgšana, kad tā nav "
+"vajadzīga, var palēnināt piekļuvi tīklam un padarīt jūsu tīklu mazāk drošu. "
+"Jūsu tīkla administrators zinās, vai tā ir jāieslēdz."
 
 #: proxy/ui/main.qml:83
-#, fuzzy, kde-format
-#| msgid "&Use proxy auto configuration URL:"
+#, kde-format
 msgctxt "@label"
 msgid "Use proxy auto-configuration URL"
-msgstr "I&zmantot starpniekservera autom. konfigurācijas URL:"
+msgstr "Izmantot starpniekservera automātiskās konfigurācijas URL"
 
 #: proxy/ui/main.qml:104
-#, fuzzy, kde-format
-#| msgid "Cannot open file"
+#, kde-format
 msgctxt "@label:button"
 msgid "Choose file…"
-msgstr "Neizdevās atvērt failu"
+msgstr "Izvēlēties datni…"
 
 #: proxy/ui/main.qml:119
-#, fuzzy, kde-format
-#| msgid "Use s&ystem proxy configuration:"
+#, kde-format
 msgctxt "@label"
 msgid "Use system proxy configuration"
-msgstr "Izmantot &sistēmas starpniekservera konfigurāciju:"
+msgstr "Izmantot sistēmas starpniekservera konfigurāciju"
 
 #: proxy/ui/main.qml:129
-#, fuzzy, kde-format
-#| msgid "Auto D&etect"
+#, kde-format
 msgctxt "@action:button"
 msgid "Auto-Detect"
-msgstr "No&teikt automātiski"
+msgstr "Noteikt automātiski"
 
 #: proxy/ui/main.qml:137
-#, fuzzy, kde-format
-#| msgid "HTTP proxy:"
+#, kde-format
 msgctxt "@label"
 msgid "HTTP proxy:"
 msgstr "HTTP starpniekserveris:"
 
 #: proxy/ui/main.qml:143
-#, fuzzy, kde-format
-#| msgid "SSL proxy:"
+#, kde-format
 msgctxt "@label"
 msgid "SSL proxy:"
 msgstr "SSL starpniekserveris:"
 
 #: proxy/ui/main.qml:149
-#, fuzzy, kde-format
-#| msgid "FTP proxy:"
+#, kde-format
 msgctxt "@label"
 msgid "FTP proxy:"
 msgstr "FTP starpniekserveris:"
 
 #: proxy/ui/main.qml:155
-#, fuzzy, kde-format
-#| msgid "SOCKS proxy:"
+#, kde-format
 msgctxt "@label"
 msgid "SOCKS proxy:"
 msgstr "SOCKS starpniekserveris:"
 
 #: proxy/ui/main.qml:161 proxy/ui/main.qml:304
-#, fuzzy, kde-format
-#| msgid "Exceptions:"
+#, kde-format
 msgctxt "@label"
 msgid "Exceptions:"
 msgstr "Izņēmumi:"
@@ -150,91 +133,81 @@ msgstr "Izņēmumi:"
 #, kde-format
 msgctxt "@placeholder"
 msgid "Comma-separated list of IP addresses"
-msgstr ""
+msgstr "Ar komatu atdalīts IP adrešu saraksts"
 
 #: proxy/ui/main.qml:171
-#, fuzzy, kde-format
-#| msgid "Show the &value of the environment variables"
+#, kde-format
 msgctxt "@label"
 msgid "Show the value of the environment variables"
-msgstr "Rādīt vides mainīgo &vērtības"
+msgstr "Rādīt vides mainīgo vērtības"
 
 #: proxy/ui/main.qml:178
-#, fuzzy, kde-format
-#| msgid "Use manually specified proxy configuration:"
+#, kde-format
 msgctxt "@label"
 msgid "Use manually-specified proxy configuration"
-msgstr "Lietot pašrocīgi norādītu starpniekservera konfigurāciju:"
+msgstr "Izmantot pašrocīgi norādītu starpniekservera konfigurāciju"
 
 #: proxy/ui/main.qml:196
-#, fuzzy, kde-format
-#| msgid "HTTP proxy:"
+#, kde-format
 msgctxt "@title"
 msgid "HTTP Proxy"
-msgstr "HTTP starpniekserveris:"
+msgstr "HTTP starpniekserveris"
 
 #: proxy/ui/main.qml:219
-#, fuzzy, kde-format
-#| msgid "Use this proxy server for a&ll protocols"
+#, kde-format
 msgctxt "@label"
 msgid "Use this proxy server for all protocols"
-msgstr "&Izmantot šo starpniekserveri visiem protokoliem"
+msgstr "Izmantot šo starpniekserveri visiem protokoliem"
 
 #: proxy/ui/main.qml:233
-#, fuzzy, kde-format
-#| msgid "SSL proxy:"
+#, kde-format
 msgctxt "@title"
 msgid "SSL Proxy"
-msgstr "SSL starpniekserveris:"
+msgstr "SSL starpniekserveris"
 
 #: proxy/ui/main.qml:256
-#, fuzzy, kde-format
-#| msgid "FTP proxy:"
+#, kde-format
 msgctxt "@title"
 msgid "FTP Proxy"
-msgstr "FTP starpniekserveris:"
+msgstr "FTP starpniekserveris"
 
 #: proxy/ui/main.qml:279
-#, fuzzy, kde-format
-#| msgid "SOCKS proxy:"
+#, kde-format
 msgctxt "@title"
 msgid "SOCKS Proxy"
-msgstr "SOCKS starpniekserveris:"
+msgstr "SOCKS starpniekserveris"
 
 #: proxy/ui/main.qml:320
-#, fuzzy, kde-format
-#| msgid "Use proxy settings only for addresses in the exceptions list"
+#, kde-format
 msgctxt "@label"
 msgid "Use proxy settings only for addresses in the exceptions list"
-msgstr "Izmantot starpniekservera iestatījumus tikai sarakstā esošajām adresēm"
+msgstr ""
+"Izmantot starpniekservera iestatījumus tikai izņēmumu sarakstā esošajām "
+"adresēm"
 
 #: proxy/ui/main.qml:363
 #, kde-format
 msgctxt "@label"
 msgid "Url:"
-msgstr ""
+msgstr "URL:"
 
 #: proxy/ui/main.qml:387
-#, fuzzy, kde-format
-#| msgid "Port:"
+#, kde-format
 msgctxt "@label"
 msgid "Port:"
 msgstr "Ports:"
 
 #: proxy/ui/main.qml:410
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Manual Proxy Configuration"
+#, kde-format
 msgctxt "@title:dialog"
 msgid "Open Proxy Auto-Configuration File"
-msgstr "Manuāla starpniekservera konfigurācija"
+msgstr "Atvērt starpniekservera automātiskās konfigurācijas datni"
 
 #: proxy/ui/main.qml:411
-#, fuzzy, kde-format
-#| msgid "&Use proxy auto configuration URL:"
+#, kde-format
 msgctxt "@label"
 msgid "Proxy auto-configuration files (*.pac)"
-msgstr "I&zmantot starpniekservera autom. konfigurācijas URL:"
+msgstr "Starpniekservera automātiskās konfigurācijas datnes (*.pac)"
 
 #: proxy/wpad-detector/module.cpp:75
 #, kde-format
@@ -285,9 +258,9 @@ msgid ""
 "the Trash can.</para>"
 msgstr ""
 "<para>KDE atkritnes iztukšošana noņems tikai KDE atkritnē esošos vienumus, "
-"bet<br>atkritnes iztukšošana caur „Finder“ dzēsīs visu.</para><para>KDE "
-"atkritnē esošie vienumi būs redzami mapē ar nosaukumu „KDE.trash“, kas "
-"atrodas atkritnē.</para>"
+"bet<br>atkritnes iztukšošana ar „Finder“ izdzēsīs visu.</para><para>KDE "
+"atkritnē esošie vienumi būs redzami mapē „KDE.trash“, kas atrodas atkritnē.</"
+"para>"
 
 #: trash/kcmtrash.cpp:250
 #, kde-format
@@ -304,9 +277,9 @@ msgid ""
 "items after a certain timespan</para>"
 msgstr ""
 "<para>Atzīmējiet šo lauciņu, lai atļautu <emphasis strong='true'>automātiski "
-"dzēst</emphasis> datnes, kas ir vecākas par norādīto vērtību. Atstājiet šo "
-"iestatījumu izslēgtu, lai automātiski <emphasis strong='true'>nedzēstu</"
-"emphasis> jebkādus vienumus pēc noteikta laika</para>"
+"dzēst</emphasis> datnes, kas ir vecākas par norādīto vērtību. Atstājiet to "
+"izslēgtu, lai pēc noteikta laika <emphasis strong='true'>ne</emphasis>dzēstu "
+"automātiski nevienu vienumu</para>"
 
 #: trash/kcmtrash.cpp:260
 #, kde-format
@@ -324,13 +297,13 @@ msgid ""
 "<para>Set the number of days that files can remain in the trash. Any files "
 "older than this will be automatically deleted.</para>"
 msgstr ""
-"<para>Norādiet dienu skaitu, cik ilgi datnes var būt atkritnē. Visas datnes, "
-"kas atkritnē pavadīs ilgāku laiku, sistēma dzēsīs.</para>"
+"<para>Iestatiet dienu skaitu, cik ilgi datnes var atrasties atkritnē. Visas "
+"datnes, kas ir vecākas, tiks automātiski izdzēstas.</para>"
 
 #: trash/kcmtrash.cpp:266
 #, kde-format
 msgid "Cleanup:"
-msgstr "Sakopšana:"
+msgstr "Tīrīšana:"
 
 #: trash/kcmtrash.cpp:269
 #, kde-format
@@ -344,19 +317,20 @@ msgid ""
 "<para>Check this box to limit the trash to the maximum amount of disk space "
 "that you specify below. Otherwise, it will be unlimited.</para>"
 msgstr ""
-"<para>Atzīmējot šo lauciņu, lai ierobežotu atkritnes lielumu diskā līdz "
-"norādītajam. Pretējā gadījumā tās lielums būs neierobežots.</para>"
+"<para>Atzīmējiet šo lauciņu, lai ierobežotu atkritni līdz zemāk norādītajam "
+"maksimālajam diska vietas apjomam. Pretējā gadījumā tā būs neierobežota.</"
+"para>"
 
 #: trash/kcmtrash.cpp:274
 #, kde-format
 msgid "Size:"
-msgstr "Lielums:"
+msgstr "Izmērs:"
 
 #: trash/kcmtrash.cpp:280
 #, kde-format
 msgctxt "@label:spinbox Percent value"
 msgid "%v%"
-msgstr "%v %"
+msgstr "%v%"
 
 #: trash/kcmtrash.cpp:281
 #, kde-kuit-format
@@ -365,7 +339,7 @@ msgid ""
 "<para>This is the maximum percent of disk space that will be used for the "
 "trash.</para>"
 msgstr ""
-"<para>Šī ir maksimālā vieta diskā procentuāli, ko atkritne var aizņemt.</"
+"<para>Šī ir maksimālā diska vietas procentuālā daļa, ko izmantos atkritne.</"
 "para>"
 
 #: trash/kcmtrash.cpp:286
@@ -375,8 +349,8 @@ msgid ""
 "<para>This is the calculated amount of disk space that will be allowed for "
 "the trash, the maximum.</para>"
 msgstr ""
-"<para>Izmanto, lai aprēķinātu maksimālo vietu diskā, ko drīkst aizņemt "
-"vienumi atkritnē.</para>"
+"<para>Šis ir aprēķinātais maksimālais diska vietas apjoms, kas tiks atļauts "
+"atkritnei.</para>"
 
 #: trash/kcmtrash.cpp:290
 #, kde-format
@@ -401,9 +375,9 @@ msgid ""
 "files that you specify, first. If this is set to warn you, it will do so "
 "instead of automatically deleting files.</para>"
 msgstr ""
-"<para>Sasniedzot šo lielumu, atkritne centīsies vispirms dzēst jūsu norādītā "
-"veida datnes. Ja ir ieslēgts brīdinājums, tad pirms datņu dzēšanas saņemsit "
-"brīdinājumu.</para>"
+"<para>Kad ir sasniegts izmēra ierobežojums, vispirms tiks dzēstas jūsu "
+"norādītā veida datnes. Ja ir iestatīts brīdinājums, datņu automātiskas "
+"dzēšanas vietā tiks parādīts brīdinājums.</para>"
 
 #: trash/kcmtrash.cpp:296
 #, kde-format
@@ -420,26 +394,25 @@ msgstr "Nosaukums"
 #, kde-format
 msgctxt "@title:column"
 msgid "Keywords"
-msgstr "Atslēgas vārdi"
+msgstr "Atslēgvārdi"
 
 #: webshortcuts/ikwsopts.cpp:46
 #, kde-format
 msgctxt "@title:column"
 msgid "Preferred"
-msgstr "Priekšroka"
+msgstr "Vēlamais"
 
 #: webshortcuts/ikwsopts.cpp:104
-#, fuzzy, kde-kuit-format
-#| msgid "Choose a delimiter to mark the Web search keyword."
+#, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid "Check to select this web search keyword as preferred."
-msgstr "Norādiet atdalītāju, lai atzīmētu tīmekļa meklēšanas atslēgvārdu."
+msgstr "Atzīmējiet, lai atlasītu šo tīmekļa meklēšanas atslēgvārdu kā vēlamo."
 
 #: webshortcuts/ikwsopts.cpp:224
 #, kde-format
 msgctxt "@item:inlistbox No default web search keyword"
 msgid "None"
-msgstr "Neviens"
+msgstr "Nav"
 
 #: webshortcuts/ikwsopts.cpp:269
 #, kde-format
@@ -457,6 +430,12 @@ msgid ""
 "the KDE project using the Google search engine, you can simply type "
 "<icode>gg:KDE</icode> or <icode>google:KDE</icode>.</para>"
 msgstr ""
+"<para>Tīmekļa meklēšanas atslēgvārdi ļauj ātri meklēt vai uzmeklēt vārdus "
+"internetā. Tie darbojas „Plasma“ meklētājā <application>KRunner</"
+"application>, <application>Konqueror</application> adreses joslā un jebkurās "
+"citās lietotnēs, kas tos atbalsta. Piemēram, lai meklētu informāciju par KDE "
+"projektu ar „Google“ meklētājprogrammu, varat vienkārši ierakstīt <icode>gg:"
+"KDE</icode> vai <icode>google:KDE</icode>.</para>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbEnableShortcuts)
 #: webshortcuts/ikwsopts_ui.ui:17
@@ -465,6 +444,8 @@ msgid ""
 "Check to recognise and use the web search keywords in applications that can "
 "use them"
 msgstr ""
+"Atzīmējiet, lai atpazītu un izmantotu tīmekļa meklēšanas atslēgvārdus "
+"lietotnēs, kas tos var izmantot"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbEnableShortcuts)
 #: webshortcuts/ikwsopts_ui.ui:20
@@ -476,7 +457,7 @@ msgstr "&Ieslēgt tīmekļa meklēšanas atslēgvārdus"
 #: webshortcuts/ikwsopts_ui.ui:36
 #, kde-format
 msgid "<a href=\"whatsthis\">How do these work?</a>"
-msgstr ""
+msgstr "<a href=\"whatsthis\">Kā tie darbojas?</a>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, cbUseSelectedShortcutsOnly)
 #: webshortcuts/ikwsopts_ui.ui:52
@@ -488,12 +469,17 @@ msgid ""
 "Konqueror when text on a page is selected) will only show the preferred "
 "keywords.</p>"
 msgstr ""
+"<p>Atzīmējiet, lai vajadzības gadījumā izmantotu tikai vēlamos tīmekļa "
+"meklēšanas atslēgvārdus, kas atlasīti zemāk esošajā sarakstā.</p><p>Ja tas "
+"ir atzīmēts, lietotnes, kas var parādīt tikai ierobežotu meklēšanas "
+"atslēgvārdu skaitu (piemēram, „Konqueror“, kad lapā ir atlasīts teksts), "
+"rādīs tikai vēlamos atslēgvārdus.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, cbUseSelectedShortcutsOnly)
 #: webshortcuts/ikwsopts_ui.ui:55
 #, kde-format
 msgid "&Use preferred keywords only"
-msgstr "&Lietot tikai priekšrokas atslēgvārdus"
+msgstr "&Lietot tikai vēlamos atslēgvārdus"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, searchLineEdit)
 #: webshortcuts/ikwsopts_ui.ui:62
@@ -517,7 +503,7 @@ msgstr "&Jauns…"
 #: webshortcuts/ikwsopts_ui.ui:109
 #, kde-format
 msgid "Modify the highlighted Web search keyword"
-msgstr "Rediģēt izcelto tīmekļa meklēšanas atslēgvārdu"
+msgstr "Mainīt izcelto tīmekļa meklēšanas atslēgvārdu"
 
 #. i18n: ectx: property (text), widget (QPushButton, pbChange)
 #: webshortcuts/ikwsopts_ui.ui:112
@@ -552,6 +538,11 @@ msgid ""
 "example in Konqueror's address bar.  This keyword will be used for the "
 "search. To disable this feature select <tt>(None)</tt> from the list.</p>"
 msgstr ""
+"<p>Atlasiet noklusējuma tīmekļa meklēšanas atslēgvārdu.</p><p>To var "
+"izmantot lietotnes, kas automātiski meklē, ja ievadi nevar atpazīt, "
+"piemēram, „Konqueror“ adreses joslā. Meklēšanai tiks izmantots šis "
+"atslēgvārds. Lai šo iespēju izslēgtu, sarakstā izvēlieties <tt>(Nav)</tt>.</"
+"p>"
 
 #. i18n: ectx: property (text), widget (QLabel, lbDelimiter)
 #: webshortcuts/ikwsopts_ui.ui:202
@@ -561,15 +552,13 @@ msgstr "&Atslēgvārda atdalītājs:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, cmbDelimiter)
 #: webshortcuts/ikwsopts_ui.ui:221
-#, fuzzy, kde-format
-#| msgid ""
-#| "Choose the delimiter that separates the keyword from the phrase or word "
-#| "to be searched."
+#, kde-format
 msgid ""
 "Choose the delimiter to separate the keyword from the phrase or word to be "
 "searched."
 msgstr ""
-"Atlasiet atdalītāju, kas atdala atslēgvārdu no meklējamā teksta vai vārda."
+"Izvēlieties atdalītāju, ar ko atdalīt atslēgvārdu no meklējamās frāzes vai "
+"vārda."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cmbDelimiter)
 #: webshortcuts/ikwsopts_ui.ui:225
@@ -606,7 +595,7 @@ msgstr "Jauns tīmekļa meklēšanas atslēgvārds"
 msgid ""
 "The keyword \"%1\" is already assigned to \"%2\". Please choose a different "
 "one."
-msgstr "Jauns atslēgvārds „%1“ ir jau piešķirts „%2“. Izvēlieties citu."
+msgstr "Atslēgvārds „%1“ jau ir piešķirts „%2“. Lūdzu, izvēlieties citu."
 
 #: webshortcuts/searchproviderdlg.cpp:125
 #, kde-format
@@ -620,7 +609,7 @@ msgid ""
 "The following keywords are already assigned. Please choose different ones.\n"
 "%1"
 msgstr ""
-"Šie atslēgvārdi jau ir piešķirti. Izvēlieties jaunus.\n"
+"Šie atslēgvārdi jau ir piešķirti. Lūdzu, izvēlieties citus.\n"
 "%1"
 
 #: webshortcuts/searchproviderdlg.cpp:142
@@ -630,10 +619,9 @@ msgid ""
 "This means that the same page is always going to be visited, regardless of "
 "the text typed in with the keyword."
 msgstr ""
-"URL nesatur „%1“ vietturi lietotāja vaicājumam.\n"
-"Tas nozīmē, ka atslēgvārda izmantošana vienmēr novedīs pie vienas un tās "
-"pašas saites atvēršanas, neskatoties uz tekstu, ko ievadāt kopā ar "
-"atslēgvārdu."
+"URL nesatur vietturi %1 lietotāja vaicājumam.\n"
+"Tas nozīmē, ka vienmēr tiks atvērta viena un tā pati lapa neatkarīgi no "
+"teksta, kas ievadīts kopā ar atslēgvārdu."
 
 #: webshortcuts/searchproviderdlg.cpp:147
 #, kde-format
@@ -675,18 +663,18 @@ msgid ""
 "</qt>"
 msgstr ""
 "<qt>\n"
-"Ierakstiet URI, ko izmantot meklēšanai.<br/>Meklēto tekstu varat norādīt kā "
-"„\\{@}“ vai „\\{0}“.<br/>\n"
-"Ieteicams izmantot „\\{@}“, jo šāds pieraksts beigu virknē noņem visus "
-"vaicājuma mainīgos (nosaukums=vērtība), bet „\\{0}“ sistēma aizvietos ar "
-"nemainītu vaicājuma virkni.<br/>Varat lietot „\\{1} ... \\{n}“, lai "
-"precizētu noteiktus vārdus vaicājumā, bet „\\{nosaukums}“, lai precizētu "
-"vērtību, ko lietotāja vaicājumā norāda ar „nosaukums=vērtība“.<br/>Turklāt "
-"ir iespējams norādīt uzreiz vairākas atsauces (nosaukumus, skaitļus un "
-"virknes) („\\{nosaukums1,nosaukums2,...,\"virkne\"}“).<br/>Sistēma beigu URI "
-"adresē aizvietošanai izmantos pirmo atbilstošo vērtību, skatoties no kreisās "
-"puses.<br/>Kā noklusējuma vērtību, ja starp nosaukumiem nav atrasta "
-"atbilstība, varat izmantot teksta virkni pēdiņās.\n"
+"Šeit ievadiet URI, ko izmanto meklēšanai meklētājprogrammā.<br/>Visu "
+"meklējamo tekstu var norādīt kā \\{@} vai \\{0}.<br/>\n"
+"Ieteicams izmantot \\{@}, jo tas no iegūtās virknes noņem visus vaicājuma "
+"mainīgos (nosaukums=vērtība), bet \\{0} tiek aizstāts ar nemainītu vaicājuma "
+"virkni.<br/>Varat izmantot \\{1} ... \\{n}, lai norādītu noteiktus vārdus no "
+"vaicājuma, un \\{name}, lai norādītu vērtību, kas lietotāja vaicājumā dota "
+"kā „name=value“.<br/>Turklāt vienlaikus var norādīt vairākas atsauces "
+"(nosaukumus, skaitļus un virknes) (\\{name1,name2,...,\"string\"}).<br/"
+">Pirmā atbilstošā vērtība (no kreisās puses) tiks izmantota kā "
+"aizstājējvērtība iegūtajā URI.<br/>Pēdiņās likta virkne var tikt izmantota "
+"kā noklusējuma vērtība, ja atsauču sarakstā no kreisās puses nekas "
+"neatbilst.\n"
 "</qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, lbQuery)
@@ -715,9 +703,8 @@ msgid ""
 "</qt>"
 msgstr ""
 "<qt>\n"
-"Ierakstītos atslēgvārdus varat izmantot KDE pseido URI shēmā. Piemēram, "
-"atslēgvārdu <b>av</b> varat izmantot kā <b>av</b>:<b>mans meklētais teksts</"
-"b>\n"
+"Šeit ievadītos atslēgvārdus KDE var izmantot kā pseido URI shēmu. Piemēram, "
+"atslēgvārdu <b>av</b> var izmantot šādi: <b>av</b>:<b>mans meklējums</b>\n"
 "</qt>"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, leName)
@@ -727,8 +714,8 @@ msgid ""
 "<html><head/><body><p>Enter the human-readable name of the Web search "
 "keyword here.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Ierakstiet cilvēkam lasāmu tīmekļa meklēšanas "
-"atslēgvārdu.</p></body></html>"
+"<html><head/><body><p>Šeit ievadiet cilvēkam lasāmu tīmekļa meklēšanas "
+"atslēgvārda nosaukumu.</p></body></html>"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, leName)
 #: webshortcuts/searchproviderdlg_ui.ui:107
@@ -737,8 +724,8 @@ msgid ""
 "<html><head/><body><p>Enter the human-readable name of the Web search "
 "keyword shortcut here.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Ierakstiet cilvēka lasāmu tīmekļa meklēšanas "
-"atslēgvārda saīsni.</p></body></html>"
+"<html><head/><body><p>Šeit ievadiet cilvēkam lasāmu tīmekļa meklēšanas "
+"atslēgvārda saīsnes nosaukumu.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, lbShortcut)
 #: webshortcuts/searchproviderdlg_ui.ui:119
@@ -750,7 +737,7 @@ msgstr "&Atslēgvārdi:"
 #: webshortcuts/searchproviderdlg_ui.ui:132
 #, kde-format
 msgid "Select the character set that will be used to encode your search query"
-msgstr "Atlasa rakstzīmju kopu, ko izmantot sava meklēšanas ieraksta kodēšanai"
+msgstr "Atlasiet rakstzīmju kopu, ko izmantot meklēšanas vaicājuma kodēšanai"
 
 #. i18n: ectx: property (text), widget (QLabel, lbCharset)
 #: webshortcuts/searchproviderdlg_ui.ui:135
@@ -762,7 +749,7 @@ msgstr "&Rakstzīmju kopa:"
 #: webshortcuts/searchproviderdlg_ui.ui:158
 #, kde-format
 msgid "Insert query placeholder"
-msgstr "Ierakstiet vaicājuma vietturi"
+msgstr "Ievietot vaicājuma vietturi"
 
 #~ msgid ""
 #~ "<qt>\n"

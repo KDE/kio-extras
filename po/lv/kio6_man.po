@@ -3,13 +3,14 @@
 #
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio_man\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-06 00:46+0000\n"
-"PO-Revision-Date: 2024-11-20 16:52+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -30,12 +31,12 @@ msgid ""
 "envar> environment variable or a configuration file in the <filename>/etc</"
 "filename> directory."
 msgstr ""
-"Nav atrodama „man“ lapa, kas atbilst <resource>%1</resource>.<nl/><nl/"
-">Pārbaudiet, vai pareizi ierakstījāt lapas nosaukumu. Ievērojiet, ka „man“ "
-"lapu nosaukumos lielajiem un mazajiem burtiem ir nozīme.<nl/><nl/>Ja "
-"nosaukums ir pareizs, iespējams, jums ir jāpaplašina „man“ lapu meklēšanas "
-"ceļš. To varat izmantot vai nu ar <envar>MANPATH</envar> vides mainīgo, vai "
-"arī ar konfigurācijas datni, ko varat atrast  <filename>/etc</filename> mapē."
+"Neizdevās atrast „man“ lapu, kas atbilst <resource>%1</resource>.<nl/><nl/"
+">Pārbaudiet, vai pareizi ierakstījāt lapas nosaukumu, un ņemiet vērā, ka "
+"„man“ lapu nosaukumos ir nozīme lielajiem un mazajiem burtiem.<nl/><nl/>Ja "
+"nosaukums ir pareizs, iespējams, jāpaplašina „man“ lapu meklēšanas ceļš, "
+"izmantojot vai nu vides mainīgo <envar>MANPATH</envar>, vai konfigurācijas "
+"datni direktorijā <filename>/etc</filename>."
 
 #: kio_man.cpp:632
 #, kde-kuit-format
@@ -81,20 +82,19 @@ msgid ""
 "mistakes or be obsolete. In case of doubt, you should have a look at the "
 "English version."
 msgstr ""
-"Ievērībai: ja lasāt „man“ lapu valodā, kas nav angļu valoda, tad ņemiet "
-"vērā, ka tajā var būt kļūdas un novecojušas ziņas. Šaubu gadījumā "
-"salīdziniet ar angļu valodas versiju."
+"Piezīme: ja lasāt „man“ lapu savā valodā, ņemiet vērā, ka tajā var būt "
+"kļūdas vai tā var būt novecojusi. Šaubu gadījumā ieskatieties angļu valodas "
+"versijā."
 
 #: kio_man.cpp:757
-#, fuzzy, kde-format
-#| msgid "Multiple Manual Pages"
+#, kde-format
 msgid "Possible Alternative Manual Pages"
-msgstr "Vairākas rokasgrāmatu lapas"
+msgstr "Iespējamās alternatīvās rokasgrāmatas lapas"
 
 #: kio_man.cpp:758
 #, kde-format
 msgid "There were possible close matches:"
-msgstr ""
+msgstr "Bija iespējamas tuvas atbilstības:"
 
 #: kio_man.cpp:760
 #, kde-kuit-format
@@ -103,13 +103,14 @@ msgid ""
 "No man page matching <resource>%1</resource> could be found, but there were "
 "close or case insensitive matches as above."
 msgstr ""
+"Neizdevās atrast „man“ lapu, kas atbilst <resource>%1</resource>, taču bija "
+"tuvas vai reģistrnejutīgas atbilstības, kā norādīts iepriekš."
 
 #: kio_man.cpp:788 kio_man.cpp:1382
-#, fuzzy, kde-format
-#| msgid "Manual Page Index"
+#, kde-format
 msgctxt "@item the folder that holds every manual page"
 msgid "Manual Pages"
-msgstr "Rokasgrāmatu lapu rādītājs"
+msgstr "Rokasgrāmatas lapas"
 
 #: kio_man.cpp:842
 #, kde-format
@@ -199,12 +200,12 @@ msgstr "Galvenais rokasgrāmatu lapu rādītājs"
 #: kio_man.cpp:926
 #, kde-format
 msgid "Section %1"
-msgstr "%1 nodaļa"
+msgstr "%1. nodaļa"
 
 #: kio_man.cpp:1177
 #, kde-format
 msgid "Index for section %1: %2"
-msgstr "Rādītājs %1 nodaļai: %2"
+msgstr "%1. nodaļas rādītājs: %2"
 
 #: kio_man.cpp:1177
 #, kde-format
@@ -224,9 +225,9 @@ msgid ""
 "install it if necessary, and ensure that it can be found using the "
 "environment variable <envar>PATH</envar>."
 msgstr ""
-"Sistēmā neizdevās atrast „<command>%1</command>“ komandu. Instalējiet visu "
-"nepieciešamo un nodrošiniet, ka to var atrast ar vides mainīgo <envar>PATH</"
-"envar>."
+"Sistēmā neizdevās atrast programmu <command>%1</command>. Lūdzu, instalējiet "
+"to, ja nepieciešams, un pārliecinieties, ka to var atrast, izmantojot vides "
+"mainīgo <envar>PATH</envar>."
 
 #~ msgid "Open of %1 failed."
 #~ msgstr "Nevar atvērt %1."

@@ -4,13 +4,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio_smb\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-21 09:40+0000\n"
-"PO-Revision-Date: 2024-11-20 18:50+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -35,22 +36,22 @@ msgid ""
 "attempted using empty username and password. Depending on server "
 "configuration non-empty usernames may be required</para>"
 msgstr ""
-"<para>Pastāv vairākas iespējas SMB kopīgojuma autentifikācijai.</"
+"<para>SMB koplietojumiem ir vairākas autentifikācijas iespējas.</"
 "para><para><placeholder>lietotājvārds</placeholder>: autentificējoties mājas "
-"tīklā, pietiek ar servera lietotājvārdu</"
-"para><para><placeholder>lietotājvārds@domēns.lv</placeholder>: moderni "
-"korporatīvie ierakstīšanās vārdi ir veidoti līdzīgi e-pasta adresēm</"
-"para><para><placeholder>DOMĒNS\\lietotājvārds</placeholder>: senos "
-"korporatīvos tīklos vai darbgrupās var būt nepieciešams priekšā pievienot "
-"„NetBIOS“ domēna vārdu (no laikiem pirms „Windows 2000“)</"
-"para><para><placeholder>anonīms</placeholder>: mēģināt ierakstīties anonīmi "
-"notiek, ja lietotājvārdu un paroli atstāj tukšu. Servera konfigurācija var "
-"noteikt, ka lietotājvārda lauku nedrīkst atstāt tukšu</para>"
+"tīklā, pietiek ar lietotājvārdu serverī</"
+"para><para><placeholder>lietotājvārds@domēns.lv</placeholder>: mūsdienu "
+"korporatīvie pieteikšanās vārdi ir veidoti kā e-pasta adreses</"
+"para><para><placeholder>DOMĒNS\\lietotājvārds</placeholder>: veciem "
+"korporatīvajiem tīkliem vai darbgrupām var būt nepieciešams prefiksā "
+"pievienot „NetBIOS“ domēna nosaukumu (pirms „Windows 2000“)</"
+"para><para><placeholder>anonymous</placeholder>: anonīmu pieteikšanos var "
+"mēģināt ar tukšu lietotājvārdu un paroli. Atkarībā no servera konfigurācijas "
+"var būt nepieciešams netukšs lietotājvārds</para>"
 
 #: kio_smb_auth.cpp:51
 #, kde-format
 msgid "<qt>Please enter authentication information for <b>%1</b></qt>"
-msgstr "<qt>Ierakstiet <b>%1</b> autentifikācijas informāciju</qt>"
+msgstr "<qt>Lūdzu, ievadiet <b>%1</b> autentifikācijas informāciju</qt>"
 
 #: kio_smb_auth.cpp:54
 #, kde-format
@@ -59,15 +60,15 @@ msgid ""
 "Server = %1\n"
 "Share = %2"
 msgstr ""
-"Ierakstiet autentifikācijas informāciju:\n"
-"Serveris = „%1“\n"
-"Kopīgojums = „%2“"
+"Lūdzu, ievadiet autentifikācijas informāciju:\n"
+"Serveris = %1\n"
+"Koplietojums = %2"
 
 #: kio_smb_browse.cpp:45
 #, kde-format
 msgctxt "@item the top of the shares that can be browsed"
 msgid "Shared Folders (SMB)"
-msgstr ""
+msgstr "Koplietotās mapes (SMB)"
 
 #: kio_smb_browse.cpp:76
 #, kde-format
@@ -76,7 +77,7 @@ msgid ""
 "Unknown file type, neither directory or file."
 msgstr ""
 "%1:\n"
-"Nezināms datnes tips — nav ne mape, ne datne."
+"Nezināms datnes tips — nav ne direktorija, ne datne."
 
 #: kio_smb_browse.cpp:298
 #, kde-format
@@ -95,17 +96,17 @@ msgstr "Ierīcē nav „%1“ datu nesēja"
 #: kio_smb_browse.cpp:309
 #, kde-format
 msgid "Could not connect to host for %1"
-msgstr "Neizdevās pieslēgties resursdatoram, lai piekļūtu „%1“"
+msgstr "Neizdevās savienoties ar resursdatoru, lai piekļūtu %1"
 
 #: kio_smb_browse.cpp:321
 #, kde-format
 msgid "Error while connecting to server responsible for %1"
-msgstr "Kļūda, pieslēdzoties par „%1“ atbildīgajam datoram"
+msgstr "Kļūda, savienojoties ar serveri, kas atbild par %1"
 
 #: kio_smb_browse.cpp:327
 #, kde-format
 msgid "Share could not be found on given server"
-msgstr "Uz norādītā servera kopīgojumu neatrada"
+msgstr "Koplietojums norādītajā serverī netika atrasts"
 
 #: kio_smb_browse.cpp:329
 #, kde-format
@@ -119,8 +120,9 @@ msgid ""
 "network is setup without any name conflicts between names used by Windows "
 "and by UNIX name resolution."
 msgstr ""
-"Neizdevās identificēt unikālu serveri ar doto vārdu. Pārliecinieties, ka "
-"jūsu tīklā nav datoru nosaukumu konfliktu starp „Windows“ un UNIX."
+"Doto nosaukumu neizdevās atrisināt uz unikālu serveri. Pārliecinieties, ka "
+"jūsu tīklā nav nosaukumu konfliktu starp „Windows“ un UNIX nosaukumu "
+"atrisināšanā izmantotajiem nosaukumiem."
 
 #: kio_smb_browse.cpp:346
 #, kde-format
@@ -141,12 +143,13 @@ msgid ""
 "not post it if you are unsure about that - you can send it privately to the "
 "developers if they ask for it)"
 msgstr ""
-"„libsmbclient“ ziņoja par kļūdu, taču nenorādīja, kāda tā ir. Tas var "
-"nozīmēt, ka ir problēmas ar tīklu vai problēma ar „libsmbclient“.\n"
-"Ja vēlaties mums palīdzēt, atsūtiet „tcpdump“ programmas izmeti no "
-"pārlūkošanas laika. Uzmanību — šī izmete var saturēt personīgus datus, "
-"tādēļ, ja neesat par to pārliecināti, sūtiet to izstrādātājiem privāti, bet "
-"ne publiski."
+"libsmbclient ziņoja par kļūdu, bet nenorādīja, kāda ir problēma. Tas var "
+"liecināt par nopietnu problēmu jūsu tīklā, bet var liecināt arī par problēmu "
+"ar libsmbclient.\n"
+"Ja vēlaties mums palīdzēt, lūdzu, sagādājiet tīkla saskarnes tcpdump, kamēr "
+"mēģināt pārlūkot (ņemiet vērā, ka tajā var būt privāti dati, tāpēc "
+"nepublicējiet to, ja neesat par to pārliecināti — varat to nosūtīt "
+"izstrādātājiem privāti, ja viņi to lūdz)"
 
 #: kio_smb_browse.cpp:362
 #, kde-format
@@ -179,7 +182,8 @@ msgid ""
 "Mounting of share \"%1\" from host \"%2\" by user \"%3\" failed.\n"
 "%4"
 msgstr ""
-"Kopīgojuma „%1“ no datora „%2“ kā lietotājam „%3“ piemontēšana neizdevās.\n"
+"Koplietojuma „%1“ piemontēšana no resursdatora „%2“ lietotājam „%3“ "
+"neizdevās.\n"
 "%4"
 
 #: kio_smb_mount.cpp:198

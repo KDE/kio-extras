@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kio-extras package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio-extras\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-23 12:56+0000\n"
-"PO-Revision-Date: 2025-08-19 17:36+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -24,18 +25,14 @@ msgid "Search Folder"
 msgstr "Meklēšanas mape"
 
 #: kio_filenamesearch.cpp:523
-#, fuzzy, kde-format
-#| msgctxt "@info:status"
-#| msgid ""
-#| "Invalid search location\n"
-#| "Trying to search the /proc directory"
+#, kde-format
 msgctxt "@info:status"
 msgid ""
 "Invalid search location\n"
 "Trying to search the %1 directory"
 msgstr ""
 "Nederīga meklēšanas vieta\n"
-"Mēģina meklēt „/proc“ mapē"
+"Mēģina meklēt direktorijā %1"
 
 #: kio_filenamesearch.cpp:548
 #, kde-format
@@ -51,4 +48,4 @@ msgstr ""
 #, kde-format
 msgctxt "@info:%1 is the program used to do the search"
 msgid "%1 failed, exit code: %2, error messages: %3"
-msgstr "„%1“ izslēdzās ar kļūdu, izejas kods: %2, kļūdas ziņojums: %3"
+msgstr "%1 neizdevās, izejas kods: %2, kļūdu ziņojumi: %3"
