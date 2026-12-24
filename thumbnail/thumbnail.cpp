@@ -612,7 +612,7 @@ QImage ThumbnailProtocol::thumbForDirectory(const QString &directory)
     int totalValidThumbs = -1;
 
     while (true) {
-        QDirIterator dir(directory, QDir::Files | QDir::Readable);
+        QDirIterator dir(directory, QDir::Files);
         int skipped = 0;
 
         // Seed the random number generator so that it always returns the same result
@@ -642,6 +642,11 @@ QImage ThumbnailProtocol::thumbForDirectory(const QString &directory)
             if ((fileSize == 0) || (fileSize > m_maxFileSize)) {
                 // don't create thumbnails for files that exceed
                 // the maximum set file size or are empty
+                continue;
+            }
+
+            // After the size check, as it costs one more call per file
+            if (!dir.fileInfo().isReadable()) {
                 continue;
             }
 
