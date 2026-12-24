@@ -138,6 +138,28 @@ EOF
 }
 
 #---------------------------------------------------------
+#                     GnuInfoSearchAlgorithm
+#---------------------------------------------------------
+package GnuInfoSearchAlgorithm {
+	# Returns the first matching menu item arrayref, or undef if none match.
+	sub find {
+		my ($self, $FileName, $Items) = @_;
+		# Same special case as GNU info: "info info" shows the stand-alone Info manual.
+		if (lc($FileName // '') eq "info") {
+			return ["Top", "info-stnd"];
+		}
+		my $prefix = lc($FileName // '');
+		my $prefixMatch;
+		for my $item (@$Items) {
+			my $label = lc($item->[2] // '');
+			return $item if $label eq $prefix;
+			$prefixMatch //= $item if index($label, $prefix) == 0;
+		}
+		return $prefixMatch;
+	}
+}
+
+#---------------------------------------------------------
 #                     FileNotFound
 #---------------------------------------------------------
 # If the file is not found and the node is '', try to go through
@@ -164,16 +186,23 @@ sub FileNotFound {
 		open DIR, $DirFileName;
 	}
 	my $looking = 1;
+	my @items;
 	while (<DIR>) {
 		next if $looking && !/\* Menu/;
 		$looking = 0;
 		my @item = &ParseMenuItem($_,'dir');
 		if (!@item) { next }
+		push @items, \@item;
     		my ($MenuLinkTag, $MenuLinkFile, $MenuLinkRef, $MenuLinkText) = @item;
 		if ($MenuLinkRef eq $FileName) {
 			&Redirect($MenuLinkFile, $MenuLinkTag);
 			exit 0;
 		}
+	}
+	my $item = GnuInfoSearchAlgorithm->find($FileName, \@items);
+	if ($item) {
+		&Redirect($item->[1], $item->[0]);
+		exit 0;
 	}
 	&DieFileNotFound($FileName);
 }
