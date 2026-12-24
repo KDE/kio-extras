@@ -64,35 +64,10 @@ private Q_SLOTS:
         QFETCH(QSize, size);
         QFETCH(QString, expectedThumbnail);
 
-        QStandardPaths::setTestModeEnabled(true);
-        qputenv("KIOWORKER_ENABLE_TESTMODE", "1");
-        // The worker draws the folder icon from the icon theme, and only learns which theme to use
-        // from a platform theme, so the thumbnail is empty without these. The one that reads a
-        // configuration file has to be named: where a portal is asked instead and cannot answer, no
-        // theme is named at all and nothing is drawn.
-        qputenv("QT_QPA_PLATFORMTHEME", "kde");
-        qputenv("XDG_CURRENT_DESKTOP", "KDE");
-        qputenv("XDG_CONFIG_HOME", QFile::encodeName(QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation)));
-        // and the theme itself is shipped with the test, so which folder icon is drawn does not
-        // depend on what the machine running this has installed
-        const QString themeDir = QFileInfo(QFINDTESTDATA("data/icons")).absolutePath();
-        QByteArray dataDirs = qgetenv("XDG_DATA_DIRS");
-        if (dataDirs.isEmpty()) {
-            dataDirs = QByteArrayLiteral("/usr/local/share:/usr/share");
+        useTestIconTheme();
+        if (QTest::currentTestFailed()) {
+            return;
         }
-        dataDirs.prepend(QFile::encodeName(themeDir) + ':');
-        qputenv("XDG_DATA_DIRS", dataDirs);
-        {
-            const QString configPath = QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation);
-            QVERIFY(QDir().mkpath(configPath));
-            KConfig kdeglobals(configPath + QStringLiteral("/kdeglobals"), KConfig::SimpleConfig);
-            KConfigGroup(&kdeglobals, QStringLiteral("Icons")).writeEntry("Theme", QStringLiteral("kio-extras-test"));
-            QVERIFY(kdeglobals.sync());
-        }
-
-        // wipe thumbnail cache so we always start clean
-        QDir cacheDir(QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation));
-        cacheDir.removeRecursively();
 
         // A folder holding a picture, so that the thumbnail carries a sub thumbnail and its frame.
         // The worker rotates each sub thumbnail by an angle it seeds from the folder path, so the
@@ -125,7 +100,7 @@ private Q_SLOTS:
             // The worker draws the folder icon in its own process, and one it cannot find leaves the
             // thumbnail empty, which arrives here as a plain failed() with no error set. Report what
             // this process sees of the same lookup, since the two share an environment.
-            const QString themeFile = themeDir + QStringLiteral("/icons/kio-extras-test/index.theme");
+            const QString themeFile = m_themeDir + QStringLiteral("/icons/kio-extras-test/index.theme");
             qWarning() << "no folder thumbnail. theme file" << themeFile << "exists:" << QFileInfo::exists(themeFile)
                        << "| icon search paths:" << QIcon::themeSearchPaths() << "| theme:" << QIcon::themeName()
                        << "| fallback theme:" << QIcon::fallbackThemeName()
@@ -153,6 +128,42 @@ private Q_SLOTS:
         expectedImage.setDevicePixelRatio(dpr);
         const QString difference = imageDifference(rendered, expectedImage);
         QVERIFY2(difference.isEmpty(), qPrintable(difference));
+    }
+
+    void testFolderThumbnailContent_data()
+    {
+        QTest::addColumn<QString>("picturePath");
+        QTest::addColumn<bool>("readable");
+        QTest::addColumn<bool>("hasPreview");
+
+        QTest::addRow("picture") << "cherry_tree.png" << true << true;
+        QTest::addRow("unreadable picture") << "cherry_tree.png" << false << false;
+        // A DVD folder shows what its VIDEO_TS folder holds
+        QTest::addRow("picture in VIDEO_TS") << "VIDEO_TS/cherry_tree.png" << true << true;
+        QTest::addRow("picture in another folder") << "other/cherry_tree.png" << true << false;
+    }
+
+    void testFolderThumbnailContent()
+    {
+        QFETCH(QString, picturePath);
+        QFETCH(bool, readable);
+        QFETCH(bool, hasPreview);
+
+        useTestIconTheme();
+        if (QTest::currentTestFailed()) {
+            return;
+        }
+
+        QTemporaryDir folder;
+        QVERIFY(folder.isValid());
+        const QString path = folder.filePath(picturePath);
+        QVERIFY(QDir().mkpath(QFileInfo(path).absolutePath()));
+        QVERIFY(QFile::copy(QFINDTESTDATA("data/cherry_tree.png"), path));
+        if (!readable) {
+            QVERIFY(QFile::setPermissions(path, QFile::WriteOwner));
+        }
+
+        QCOMPARE(folderHasPreview(folder.path()), hasPreview);
     }
 
     void testThumbnail_data()
@@ -266,6 +277,56 @@ private Q_SLOTS:
         QVERIFY2(failedSpy.empty(), qPrintable(job->errorString()));
         QVERIFY(!gotPreviewSpy.empty());
     }
+
+private:
+    // The environment that lets the worker draw the folder icon shipped with the test
+    void useTestIconTheme()
+    {
+        QStandardPaths::setTestModeEnabled(true);
+        qputenv("KIOWORKER_ENABLE_TESTMODE", "1");
+        // The worker draws the folder icon from the icon theme, and only learns which theme to use
+        // from a platform theme, so the thumbnail is empty without these. The one that reads a
+        // configuration file has to be named: where a portal is asked instead and cannot answer, no
+        // theme is named at all and nothing is drawn.
+        qputenv("QT_QPA_PLATFORMTHEME", "kde");
+        qputenv("XDG_CURRENT_DESKTOP", "KDE");
+        qputenv("XDG_CONFIG_HOME", QFile::encodeName(QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation)));
+        // and the theme itself is shipped with the test, so which folder icon is drawn does not
+        // depend on what the machine running this has installed
+        m_themeDir = QFileInfo(QFINDTESTDATA("data/icons")).absolutePath();
+        QByteArray dataDirs = qgetenv("XDG_DATA_DIRS");
+        if (dataDirs.isEmpty()) {
+            dataDirs = QByteArrayLiteral("/usr/local/share:/usr/share");
+        }
+        dataDirs.prepend(QFile::encodeName(m_themeDir) + ':');
+        qputenv("XDG_DATA_DIRS", dataDirs);
+        {
+            const QString configPath = QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation);
+            QVERIFY(QDir().mkpath(configPath));
+            KConfig kdeglobals(configPath + QStringLiteral("/kdeglobals"), KConfig::SimpleConfig);
+            KConfigGroup(&kdeglobals, QStringLiteral("Icons")).writeEntry("Theme", QStringLiteral("kio-extras-test"));
+            QVERIFY(kdeglobals.sync());
+        }
+
+        // wipe thumbnail cache so we always start clean
+        QDir cacheDir(QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation));
+        cacheDir.removeRecursively();
+    }
+
+    // Returns whether the worker gave a preview for the folder at path
+    bool folderHasPreview(const QString &path)
+    {
+        KFileItemList items;
+        items.append(KFileItem(QUrl::fromLocalFile(path), QStringLiteral("inode/directory"), S_IFDIR));
+        QStringList enabledPlugins{"directorythumbnail", "imagethumbnail"};
+        auto *job = KIO::filePreview(items, QSize(128, 128), &enabledPlugins);
+        QSignalSpy gotPreviewSpy(job, &KIO::PreviewJob::gotPreview);
+        QSignalSpy resultSpy(job, &KIO::PreviewJob::result);
+        resultSpy.wait();
+        return !gotPreviewSpy.empty();
+    }
+
+    QString m_themeDir;
 };
 
 QTEST_MAIN(ThumbnailTest)
