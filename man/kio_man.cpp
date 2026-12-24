@@ -11,6 +11,7 @@
 #include <QByteArray>
 #include <QCoreApplication>
 #include <QDir>
+#include <QDirIterator>
 #include <QFile>
 #include <QMap>
 #include <QProcess>
@@ -407,10 +408,11 @@ QStringList MANProtocol::findManPagesInSection(const QString &dir, const QString
     // considered "fuzzy".  It must match only a single character.
     static const QRegularExpression charRx("[-_\\. ]");
 
-    QDir dp(dir);
-    dp.setFilter(QDir::Files);
-    const QStringList names = dp.entryList();
-    for (const QString &name : names) {
+    // Unsorted: a section can hold thousands of pages, only the matches are sorted below
+    QDirIterator it(dir, QDir::Files);
+    while (it.hasNext()) {
+        it.next();
+        const QString name = it.fileName();
         if (title_given) {
             // check title if we're looking for a specific page
             bool matched = false;
@@ -445,6 +447,7 @@ QStringList MANProtocol::findManPagesInSection(const QString &dir, const QString
 
         list.append(dir + name);
     }
+    list.sort(Qt::CaseInsensitive);
 
     qCDebug(KIO_MAN_LOG) << "returning" << list.count() << "pages";
     return (list);
