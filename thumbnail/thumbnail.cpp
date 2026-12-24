@@ -712,16 +712,10 @@ QImage ThumbnailProtocol::thumbForDirectory(const QString &directory)
 
     if (validThumbnails == 0) {
         // Eventually propagate the contained items from a sub-directory
-        QDirIterator dir(directory, QDir::Dirs | QDir::NoDotAndDotDot);
-        int max = 50;
-        while (dir.hasNext() && max > 0) {
-            if (wasKilled()) {
-                return QImage();
-            }
-            --max;
-            dir.next();
-            if (m_propagationDirectories.contains(dir.fileName())) {
-                return thumbForDirectory(dir.filePath());
+        for (const QString &name : std::as_const(m_propagationDirectories)) {
+            const QString subDirectory = QDir(directory).filePath(name);
+            if (QFileInfo(subDirectory).isDir()) {
+                return thumbForDirectory(subDirectory);
             }
         }
 
