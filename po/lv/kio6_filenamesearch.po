@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kio-extras\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-23 12:56+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kio_filenamesearch.cpp:112
 #, kde-format
@@ -32,7 +32,7 @@ msgid ""
 "Trying to search the %1 directory"
 msgstr ""
 "Nederīga meklēšanas vieta\n"
-"Mēģina meklēt direktorijā %1"
+"Mēģina meklēt mapē %1"
 
 #: kio_filenamesearch.cpp:548
 #, kde-format

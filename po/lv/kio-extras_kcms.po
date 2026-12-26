@@ -14,16 +14,16 @@ msgstr ""
 "Project-Id-Version: kcmkio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-28 00:45+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.12.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 24.12.3\n"
 
 #. i18n: ectx: label, entry (MarkPartial), group (&lt;default&gt;)
 #: proxy/kioslave.kcfg:12
@@ -703,7 +703,7 @@ msgid ""
 "</qt>"
 msgstr ""
 "<qt>\n"
-"Šeit ievadītos atslēgvārdus KDE var izmantot kā pseido URI shēmu. Piemēram, "
+"Šeit ievadītos atslēgvārdus KDE var izmantot kā pseido-URI shēmu. Piemēram, "
 "atslēgvārdu <b>av</b> var izmantot šādi: <b>av</b>:<b>mans meklējums</b>\n"
 "</qt>"
 
@@ -1245,12 +1245,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Mainīt..."
 
 #, fuzzy
-#~| msgid "&Shortcuts:"
 #~ msgid "Shortcut &name:"
 #~ msgstr "&Saīsnes:"
 
 #, fuzzy
-#~| msgid "&Shortcuts:"
 #~ msgid "Shortcut &URL:"
 #~ msgstr "&Saīsnes:"
 
@@ -1316,7 +1314,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Dzēst v&isu"
 
 #, fuzzy
-#~| msgid "Change &Policy..."
 #~ msgid "Configure &Policy..."
 #~ msgstr "Mainīt &noteikumus..."
 
@@ -1415,17 +1412,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Pieņemt sīkdatnes tikai no to izcelsmes servera"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "<p>Automatically accept temporary cookies meant to expire at the end of "
-#~| "the current session. Such cookies will not be stored in your computer's "
-#~| "hard drive or storage device. Instead, they are deleted when you close "
-#~| "all applications (e.g. your browser) that use them.</p><p>\n"
-#~| "<u>NOTE:</u> Checking this option along with the next one will override "
-#~| "your default as well as site specific cookie policies. However, doing so "
-#~| "also increases your privacy since all cookies will be removed when the "
-#~| "current session ends.</p>\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<p>\n"
 #~ "Automatically accept temporary cookies meant to expire at the end of the "
@@ -1450,20 +1436,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Automātiski pieņemt &sesijas sīkdatnes"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "Determines how cookies received from a remote machine will be handled: \n"
-#~| "<ul>\n"
-#~| "<li><b>Ask</b> will cause KDE to ask for your confirmation whenever a "
-#~| "server wants to set a cookie.</li>\n"
-#~| "<li><b>Accept</b> will cause cookies to be accepted without prompting "
-#~| "you.</li>\n"
-#~| "<li><b>Reject</b> will cause the cookiejar to refuse all cookies it "
-#~| "receives.</li>\n"
-#~| "</ul><p>\n"
-#~| "<u>NOTE:</u> Domain specific policies, which can be set below, always "
-#~| "take precedence over the default policy.</p>\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<qt>\n"
 #~ "Determines how cookies received from a remote machine will be handled: \n"
@@ -1499,7 +1471,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Pieņemt &visas sīkdatnes"
 
 #, fuzzy
-#~| msgid "End of session"
 #~ msgid "Accept &until end of session"
 #~ msgstr "Sesijas beigas"
 
@@ -1555,7 +1526,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Pieņemt"
 
 #, fuzzy
-#~| msgid "End of Session"
 #~ msgid "Accept For Session"
 #~ msgstr "Sesijas beigas"
 
@@ -1566,7 +1536,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Jautāt"
 
 #, fuzzy
-#~| msgid "Do Not Store"
 #~ msgid "Do Not Know"
 #~ msgstr "Neglabāt"
 
@@ -1590,15 +1559,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "politika attiecas."
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "Select the desired policy:\n"
-#~| "<ul>\n"
-#~| "<li><b>Accept</b> - Allows this site to set cookies</li>\n"
-#~| "<li><b>Reject</b> - Refuse all cookies sent from this site</li>\n"
-#~| "<li><b>Ask</b> - Prompt when cookies are received from this site</li>\n"
-#~| "</ul>\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<qt>\n"
 #~ "Select the desired policy:\n"
@@ -1624,7 +1584,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Politika:7"
 
 #, fuzzy
-#~| msgid "End of session"
 #~ msgid "Accept until end of session"
 #~ msgstr "Sesijas beigas"
 
@@ -1637,14 +1596,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "maris.kde@gmail.com, viesturs.zarins@mii.lu.lv"
 
 #, fuzzy
-#~| msgid "Could not change ownership for %1."
 #~ msgid "Could not modify the ownership of file %1"
 #~ msgstr "Nevar izmainīt īpašnieku priekš %1."
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>Could not modify the ownership of file <b>%1</b>. You have "
-#~| "insufficient access to the file to perform the change.</qt>"
 #~ msgid ""
 #~ "Could not modify the ownership of file <filename>%1</filename>. You have "
 #~ "insufficient access to the file to perform the change."
@@ -1653,14 +1608,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "faila atribūtu mainīšanai.</qt>"
 
 #, fuzzy
-#~| msgid "Unable to create io-slave: %1"
 #~ msgid "Unable to create KIO worker: %1"
 #~ msgstr "Nevar izveidot IO apstrādātāju: %1"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not create symlink %1.\n"
-#~| "Please check permissions."
 #~ msgctxt ""
 #~ "The first arg is the path to the symlink that couldn't be created, the "
 #~ "secondarg is the filesystem type (e.g. vfat, exfat)"
@@ -1684,7 +1635,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Miskaste"
 
 #, fuzzy
-#~| msgid "Error processing Exec field in %1"
 #~ msgid "No Exec field in %1"
 #~ msgstr "Kļūda apstrādājot 'Exec' lauku iekš %1"
 
@@ -1744,7 +1694,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Mērķis"
 
 #, fuzzy
-#~| msgid "Rename"
 #~ msgctxt "@title job"
 #~ msgid "Renaming"
 #~ msgstr "Pārdēvēt"
@@ -1808,8 +1757,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Izveidot simbolsaiti"
 
 #, fuzzy
-#~| msgctxt "@title job"
-#~| msgid "Transferring"
 #~ msgid "Transfer data"
 #~ msgstr "Pārsūta"
 
@@ -1823,10 +1770,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Neizdevās palaist procesu %1."
 
 #, fuzzy
-#~| msgid ""
-#~| "Internal Error\n"
-#~| "Please send a full bug report at http://bugs.kde.org\n"
-#~| "%1"
 #~ msgid ""
 #~ "Internal Error\n"
 #~ "Please send a full bug report at https://bugs.kde.org\n"
@@ -2051,9 +1994,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "Lūdzu, pārbaudiet atļaujas."
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not create symlink %1.\n"
-#~| "Please check permissions."
 #~ msgid ""
 #~ "Cannot create symlinks at %1.\n"
 #~ "The destination filesystem doesn't support symlinks."
@@ -2086,15 +2026,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Mapi nevar pārvietot pašu sevī"
 
 #, fuzzy
-#~| msgid "Unable to create io-slave: %1"
 #~ msgid "Unable to create KIO worker. %1"
 #~ msgstr "Nevar izveidot IO apstrādātāju: %1"
 
 #, fuzzy
-#~| msgid ""
-#~| "Unknown error code %1\n"
-#~| "%2\n"
-#~| "Please send a full bug report at http://bugs.kde.org."
 #~ msgid ""
 #~ "Unknown error code %1\n"
 #~ "%2\n"
@@ -2274,7 +2209,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "nevarēja iegūt pieeju ar rakstīšanas atļaujām."
 
 #, fuzzy
-#~| msgid "Cannot Initiate the %1 Protocol"
 #~ msgid "Cannot Launch Process required by the %1 Protocol"
 #~ msgstr "Nevar inicializēt %1 protokolu"
 
@@ -2282,10 +2216,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nevar palaist procesu"
 
 #, fuzzy
-#~| msgid ""
-#~| "The program on your computer which provides access to the <strong>%1</"
-#~| "strong> protocol could not be started. This is usually due to technical "
-#~| "reasons."
 #~ msgid ""
 #~ "The program on your computer which provides access to the <strong>%1</"
 #~ "strong> protocol could not be found or started. This is usually due to "
@@ -2351,11 +2281,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "nesavietojamas."
 
 #, fuzzy
-#~| msgid ""
-#~| "You may perform a search on the Internet for a KDE program (called a "
-#~| "kioslave or ioslave) which supports this protocol. Places to search "
-#~| "include <a href=\"http://kde-apps.org/\">http://kde-apps.org/</a> and <a "
-#~| "href=\"http://freshmeat.net/\">http://freshmeat.net/</a>."
 #~ msgid ""
 #~ "You may perform a search on the Internet for a software plugin (called a "
 #~ "\"KIO worker\") which supports this protocol. Places to search include <a "
@@ -2982,9 +2907,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "atbalstīta KDE programmā, kas realizē protokolu %1."
 
 #, fuzzy
-#~| msgid ""
-#~| "Please file a bug at <a href=\"http://bugs.kde.org/\">http://bugs.kde."
-#~| "org/</a> to inform the KDE team of the unsupported authentication method."
 #~ msgid ""
 #~ "Please file a bug at <a href=\"https://bugs.kde.org/\">https://bugs.kde."
 #~ "org/</a> to inform the KDE team of the unsupported authentication method."
@@ -3158,17 +3080,12 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Datne vai mape ir nomesta pati uz sevis"
 
 #, fuzzy
-#~| msgid ""
-#~| "The operation could not be completed because the source and destination "
-#~| "files are the same file."
 #~ msgid ""
 #~ "The operation could not be completed because the source and destination "
 #~ "file or folder are the same."
 #~ msgstr "Operāciju nevar pabeigt, jo avota un mērķa faili ir tie paši faili."
 
 #, fuzzy
-#~| msgctxt "request type"
-#~| msgid "copy the specified file or folder"
 #~ msgid "Drop the item into a different file or folder."
 #~ msgstr "kopēt norādīto failu vai mapi"
 
@@ -3176,24 +3093,16 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Mape pārvietota pati sevī"
 
 #, fuzzy
-#~| msgid ""
-#~| "The operation could not be completed because the source and destination "
-#~| "files are the same file."
 #~ msgid ""
 #~ "The operation could not be completed because the source can not be moved "
 #~ "into itself."
 #~ msgstr "Operāciju nevar pabeigt, jo avota un mērķa faili ir tie paši faili."
 
 #, fuzzy
-#~| msgctxt "request type"
-#~| msgid "copy the specified file or folder"
 #~ msgid "Move the item into a different folder."
 #~ msgstr "kopēt norādīto failu vai mapi"
 
 #, fuzzy
-#~| msgid ""
-#~| "The operation could not be completed because the source and destination "
-#~| "files are the same file."
 #~ msgid ""
 #~ "The operation could not be completed because the service for requesting "
 #~ "passwords (kpasswdserver) couldn't be contacted"
@@ -3203,15 +3112,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nevar inicializēt %1 protokolu"
 
 #, fuzzy
-#~| msgid "Unable to create io-slave: %1"
 #~ msgid "Unable to Create KIO Worker"
 #~ msgstr "Nevar izveidot IO apstrādātāju: %1"
 
 #, fuzzy
-#~| msgid ""
-#~| "The program on your computer which provides access to the <strong>%1</"
-#~| "strong> protocol could not be started. This is usually due to technical "
-#~| "reasons."
 #~ msgid ""
 #~ "The KIO worker which provides access to the <strong>%1</strong> protocol "
 #~ "could not be started. This is usually due to technical reasons."
@@ -3354,18 +3258,15 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nezināms protokols '%1'."
 
 #, fuzzy
-#~| msgid "Can not find io-slave for protocol '%1'."
 #~ msgid "Can not find a KIO worker for protocol '%1'."
 #~ msgstr "Nevar atrast IO apstrādātāju protokolam '%1'."
 
 #, fuzzy
-#~| msgid "Can not find io-slave for protocol '%1'."
 #~ msgid ""
 #~ "Can not create a socket for launching a KIO worker for protocol '%1'."
 #~ msgstr "Nevar atrast IO apstrādātāju protokolam '%1'."
 
 #, fuzzy
-#~| msgid "Can not find io-slave for protocol '%1'."
 #~ msgid "Can not find 'kioworker' executable at '%1'"
 #~ msgstr "Nevar atrast IO apstrādātāju protokolam '%1'."
 
@@ -3430,7 +3331,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Mapes vispirms"
 
 #, fuzzy
-#~| msgid "Show Hidden Files"
 #~ msgid "Hidden Files Last"
 #~ msgstr "Rādīt slēptos failus"
 
@@ -3477,7 +3377,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Īpašības"
 
 #, fuzzy
-#~| msgid "&View"
 #~ msgid "&View Mode"
 #~ msgstr "&Skats"
 
@@ -3543,13 +3442,11 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Pārvietot šeit"
 
 #, fuzzy
-#~| msgid "*|All Files"
 #~ msgctxt "Default mime type filter that shows all file types"
 #~ msgid "*|All Files"
 #~ msgstr "*|Visi Faili"
 
 #, fuzzy
-#~| msgid "%1 (%2)"
 #~ msgctxt "%1 is the mimetype name, %2 is the extensions"
 #~ msgid "%1 (%2)"
 #~ msgstr "%1 (%2)"
@@ -3680,55 +3577,45 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Mainīts šodien"
 
 #, fuzzy
-#~| msgid "Could not find the program '%1'"
 #~ msgctxt "Placeholder is error message"
 #~ msgid "Could not add to the Places panel: %1"
 #~ msgstr "Nevar atrast programmu '%1'"
 
 #, fuzzy
-#~| msgid "A folder cannot be moved into itself"
 #~ msgid "Only folders can be added to the Places panel."
 #~ msgstr "Mapi nevar pārvietot pašu sevī"
 
 #, fuzzy
-#~| msgid "&Release '%1'"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Releasing…"
 #~ msgstr "&Atlaist '%1'"
 
 #, fuzzy
-#~| msgid "&Release '%1'"
 #~ msgctxt "@action:inmenu"
 #~ msgid "&Release"
 #~ msgstr "&Atlaist '%1'"
 
 #, fuzzy
-#~| msgid "&Safely Remove '%1'"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Safely Removing…"
 #~ msgstr "&Droši atvienot '%1'"
 
 #, fuzzy
-#~| msgid "&Safely Remove '%1'"
 #~ msgctxt "@action:inmenu"
 #~ msgid "&Safely Remove"
 #~ msgstr "&Droši atvienot '%1'"
 
 #, fuzzy
-#~| msgctxt "@title job"
-#~| msgid "Unmounting"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Unmounting…"
 #~ msgstr "Nomontēšana"
 
 #, fuzzy
-#~| msgid "Unmount"
 #~ msgctxt "@action:inmenu"
 #~ msgid "&Unmount"
 #~ msgstr "Nomontēt"
 
 #, fuzzy
-#~| msgid "Eject"
 #~ msgctxt "@action:inmenu"
 #~ msgid "&Eject"
 #~ msgstr "Izgrūst"
@@ -3751,37 +3638,31 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Piemontēt"
 
 #, fuzzy
-#~| msgid "Open With"
 #~ msgctxt "@item:inmenu"
 #~ msgid "Open in New Tab"
 #~ msgstr "Atvērt ar"
 
 #, fuzzy
-#~| msgid "Add Entry..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "Add Entry…"
 #~ msgstr "Pievienot ierakstu..."
 
 #, fuzzy
-#~| msgid "Edit"
 #~ msgctxt "@action:inmenu"
 #~ msgid "&Edit…"
 #~ msgstr "Rediģēt"
 
 #, fuzzy
-#~| msgid "Remove"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Remove"
 #~ msgstr "Izņemt"
 
 #, fuzzy
-#~| msgid "&Hide Entry '%1'"
 #~ msgctxt "@item:inmenu"
 #~ msgid "Hide Section '%1'"
 #~ msgstr "&Slēpt ierakstu '%1'"
 
 #, fuzzy
-#~| msgid "&Hide Entry '%1'"
 #~ msgctxt "@item:inmenu"
 #~ msgid "Hide Section"
 #~ msgstr "&Slēpt ierakstu '%1'"
@@ -3790,13 +3671,11 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Parādīt visus ierakstus"
 
 #, fuzzy
-#~| msgid "Icons View"
 #~ msgctxt "@item:inmenu"
 #~ msgid "Icon Size"
 #~ msgstr "Ikonu skatījums"
 
 #, fuzzy
-#~| msgid "Auto D&etect"
 #~ msgctxt ""
 #~ "@item:inmenu Auto set icon size based on available space inthe Places "
 #~ "side-panel"
@@ -3804,7 +3683,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "At&rast automātiski"
 
 #, fuzzy
-#~| msgid "Date: %1"
 #~ msgctxt "Large icon size"
 #~ msgid "Large (%1x%1)"
 #~ msgstr "Datums: %1"
@@ -3847,10 +3725,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Neizdevās atrast failu \"%1\""
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>Click this button to enter the parent folder.<br /><br />For "
-#~| "instance, if the current location is file:/home/%1 clicking this button "
-#~| "will take you to file:/home.</qt>"
 #~ msgid ""
 #~ "<qt>Click this button to enter the parent folder.<br /><br />For "
 #~ "instance, if the current location is file:/home/konqi clicking this "
@@ -3876,12 +3750,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nospiediet šo pogu, lai izveidotu jaunu mapi."
 
 #, fuzzy
-#~| msgid "Show Places Navigation Panel"
 #~ msgid "Show Places Panel"
 #~ msgstr "Rādīt vietu navigācijas paneli"
 
 #, fuzzy
-#~| msgid "Show Bookmarks"
 #~ msgid "Show Bookmarks Button"
 #~ msgstr "Rādīt grāmatzīmes"
 
@@ -3889,12 +3761,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Opcijas"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>This is the preferences menu for the file dialog. Various options "
-#~| "can be accessed from this menu including: <ul><li>how files are sorted "
-#~| "in the list</li><li>types of view, including icon and list</"
-#~| "li><li>showing of hidden files</li><li>the Places navigation panel</"
-#~| "li><li>file previews</li><li>separating folders from files</li></ul></qt>"
 #~ msgid ""
 #~ "<qt>This is the preferences menu for the file dialog. Various options can "
 #~ "be accessed from this menu including: <ul><li>how files are sorted in the "
@@ -4041,16 +3907,11 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Izveidot saiti uz URL"
 
 #, fuzzy
-#~| msgctxt "@item:inmenu Open With, %1 is application name"
-#~| msgid "%1"
 #~ msgctxt "@item:inmenu Create New"
 #~ msgid "%1"
 #~ msgstr "%1"
 
 #, fuzzy
-#~| msgid ""
-#~| "The name \"%1\" starts with a dot, so the directory will be hidden by "
-#~| "default."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "The name <filename>%1</filename> starts with a dot, so it will be hidden "
@@ -4060,13 +3921,11 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "slēpta."
 
 #, fuzzy
-#~| msgid "An older item named '%1' already exists."
 #~ msgctxt "@info"
 #~ msgid "A directory with name <filename>%1</filename> already exists."
 #~ msgstr "Vecāka vienība ar nosaukumu '%1' jau eksistē."
 
 #, fuzzy
-#~| msgid "A file named %1 already exists."
 #~ msgctxt "@info"
 #~ msgid "A file with name <filename>%1</filename> already exists."
 #~ msgstr "Datne ar nosaukumu %1 jau eksistē."
@@ -4086,9 +3945,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Jauna mape"
 
 #, fuzzy
-#~| msgid ""
-#~| "Create new folder in:\n"
-#~| "%1"
 #~ msgid "Create new folder in %1:"
 #~ msgstr ""
 #~ "Izveidot jaunu mapi iekš:\n"
@@ -4101,13 +3957,11 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Ielīmēt"
 
 #, fuzzy
-#~| msgid "Open With"
 #~ msgctxt "@item:inmenu"
 #~ msgid "Open \"%1\" in New Tab"
 #~ msgstr "Atvērt ar"
 
 #, fuzzy
-#~| msgid "Open With"
 #~ msgctxt "@item:inmenu"
 #~ msgid "Open \"%1\" in New Window"
 #~ msgstr "Atvērt ar"
@@ -4138,7 +3992,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Citi"
 
 #, fuzzy
-#~| msgid "Edit"
 #~ msgid "Edit mode"
 #~ msgstr "Rediģēt"
 
@@ -4152,13 +4005,11 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Jums nav atļauju darbināt šo failu."
 
 #, fuzzy
-#~| msgid "Launching %1"
 #~ msgctxt "Launching application"
 #~ msgid "Launching %1"
 #~ msgstr "Palaiž %1"
 
 #, fuzzy
-#~| msgid "Unable to make the service %1 executable, aborting execution"
 #~ msgid ""
 #~ "Unable to make the service %1 executable, aborting execution.\n"
 #~ "%2."
@@ -4168,20 +4019,14 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Jums nav atļauju atvērt šo failu."
 
 #, fuzzy
-#~| msgid "No media in device for %1"
 #~ msgid "No favicon found for %1"
 #~ msgstr "Nav atrasts datu nesējs iekš %1"
 
 #, fuzzy
-#~| msgid "No media in device for %1"
 #~ msgid "No mail client found"
 #~ msgstr "Nav atrasts datu nesējs iekš %1"
 
 #, fuzzy
-#~| msgid ""
-#~| "The desktop entry of type\n"
-#~| "%1\n"
-#~| "is unknown."
 #~ msgid ""
 #~ "The desktop entry file\n"
 #~ "%1\n"
@@ -4195,7 +4040,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Palaiž %1"
 
 #, fuzzy
-#~| msgid "The file \"%1\" could not be found"
 #~ msgctxt "@info"
 #~ msgid "The command <command>%1</command> could not be found."
 #~ msgstr "Neizdevās atrast failu \"%1\""
@@ -4210,9 +4054,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "ir saites tipa, bet nesatur 'URL=...' ierakstu."
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>The file <b>%1</b> is an executable program. For safety it will not "
-#~| "be started.</qt>"
 #~ msgid ""
 #~ "The executable file \"%1\" is located on a remote filesystem. For safety "
 #~ "reasons it will not be started."
@@ -4221,9 +4062,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "palaista.</qt>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>Unable to make file <b>%1</b> executable.\n"
-#~| "%2.</qt>"
 #~ msgid ""
 #~ "Unable to make file \"%1\" executable.\n"
 #~ "%2."
@@ -4235,12 +4073,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Darbvirsmas elementa failam %1 nav tipa (Type=...) ieraksta."
 
 #, fuzzy
-#~| msgid "Cannot open file"
 #~ msgid "Failed to open the file."
 #~ msgstr "Neizdevās atvērt failu"
 
 #, fuzzy
-#~| msgid "The file \"%1\" could not be found"
 #~ msgid "The program \"%1\" could not be launched."
 #~ msgstr "Neizdevās atrast failu \"%1\""
 
@@ -4248,32 +4084,26 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Datne ir mainīta"
 
 #, fuzzy
-#~| msgid "Reload"
 #~ msgid "Upload"
 #~ msgstr "Pārielādēt"
 
 #, fuzzy
-#~| msgid "Do Not Store"
 #~ msgid "Do Not Upload"
 #~ msgstr "Neglabāt"
 
 #, fuzzy
-#~| msgid "Malformed URL %1."
 #~ msgid "Invalid URL: %1"
 #~ msgstr "Kļūdains URL %1."
 
 #, fuzzy
-#~| msgid "Could not bind %1."
 #~ msgid "File not found: %1"
 #~ msgstr "Nevar sasaistīt %1."
 
 #, fuzzy
-#~| msgid "Do Not Store"
 #~ msgid "Do Not Delete"
 #~ msgstr "Neglabāt"
 
 #, fuzzy
-#~| msgid "Exec"
 #~ msgid "KIOExec"
 #~ msgstr "Izpildīt"
 
@@ -4281,7 +4111,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Stephan Kulow"
 
 #, fuzzy
-#~| msgid "Choose an alternate filename for the new file."
 #~ msgid "Suggested file name for the downloaded file"
 #~ msgstr "Izvēlieties citu faila nosaukumu jaunajam failam."
 
@@ -4305,60 +4134,46 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nevar atrast programmu \"umount\""
 
 #, fuzzy
-#~| msgid "Advanced Permissions"
 #~ msgid "Change File Permissions"
 #~ msgstr "Paplašinātas atļaujas"
 
 #, fuzzy
-#~| msgctxt "@title:column"
-#~| msgid "Permissions"
 #~ msgid "New Permissions: %1"
 #~ msgstr "Atļaujas"
 
 #, fuzzy
-#~| msgid "Remove"
 #~ msgid "Remove File"
 #~ msgstr "Izņemt"
 
 #, fuzzy
-#~| msgid "Directory"
 #~ msgid "Remove Directory"
 #~ msgstr "Mape"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Create directory"
 #~ msgid "Create Directory"
 #~ msgstr "Izveidot mapi"
 
 #, fuzzy
-#~| msgctxt "@title:column"
-#~| msgid "Permissions"
 #~ msgid "Directory Permissions: %1"
 #~ msgstr "Atļaujas"
 
 #, fuzzy
-#~| msgid "Open File Manager"
 #~ msgid "Open File"
 #~ msgstr "Atvērt failu pārvaldnieku"
 
 #, fuzzy
-#~| msgid "Directory"
 #~ msgid "Open Directory"
 #~ msgstr "Mape"
 
 #, fuzzy
-#~| msgid "File name:"
 #~ msgid "New Filename: %1"
 #~ msgstr "Faila nosaukums:"
 
 #, fuzzy
-#~| msgid "Date: %1"
 #~ msgid "Target: %1"
 #~ msgstr "Datums: %1"
 
 #, fuzzy
-#~| msgid "Unknown Interruption"
 #~ msgid "Unknown Action"
 #~ msgstr "Nezināms pārtraukums"
 
@@ -4381,7 +4196,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Savienots ar resursdatoru %1"
 
 #, fuzzy
-#~| msgid "%1 (%2)"
 #~ msgid "%1 (Error %2)"
 #~ msgstr "%1 (%2)"
 
@@ -4421,7 +4235,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nevar pieteikties %1."
 
 #, fuzzy
-#~| msgid "Launching %1"
 #~ msgid ""
 #~ "\n"
 #~ "The server said: \"%1\""
@@ -4441,17 +4254,14 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Kļūdaina starpniekservera autentificēšana."
 
 #, fuzzy
-#~| msgid "There are no special actions available for protocol %1."
 #~ msgid "There is no documentation available for %1."
 #~ msgstr "Protokolam %1 nav pieejamas speciālas darbības."
 
 #, fuzzy
-#~| msgid "The requested lock could not be granted. %1"
 #~ msgid "The requested help file could not be parsed:<br />%1"
 #~ msgstr "Nevar realizēt pieprasīto slēgšanu. %1"
 
 #, fuzzy
-#~| msgid "Could not read file %1."
 #~ msgid "Could not find filename %1 in %2."
 #~ msgstr "Nevar nolasīt failu %1."
 
@@ -4534,10 +4344,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "starpkolekcijas (mapes)."
 
 #, fuzzy
-#~| msgid ""
-#~| "The server was unable to maintain the liveness of the properties listed "
-#~| "in the propertybehavior XML element or you attempted to overwrite a file "
-#~| "while requesting that files are not overwritten. %1"
 #~ msgid ""
 #~ "The server was unable to maintain the liveness of the\n"
 #~ "properties listed in the propertybehavior XML element\n"
@@ -4615,21 +4421,16 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nezināma autorizācijas metode."
 
 #, fuzzy
-#~| msgid "Cannot open file"
 #~ msgid "Cannot Save Cookies"
 #~ msgstr "Neizdevās atvērt failu"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not create symlink %1.\n"
-#~| "Please check permissions."
 #~ msgid "Could not remove %1, check permissions"
 #~ msgstr ""
 #~ "Nevar izveidot simbolsaiti %1.\n"
 #~ "Lūdzu, pārbaudiet atļaujas."
 
 #, fuzzy
-#~| msgid "Could not write to %1."
 #~ msgid "Could not create directory %1"
 #~ msgstr "Neizdevās ierakstīt %1."
 
@@ -4637,7 +4438,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Sīkdatņu brīdinājums"
 
 #, fuzzy
-#~| msgid "Do you want to accept or reject?"
 #~ msgctxt "%2 hostname, %3 optional cross domain suffix (translated below)"
 #~ msgid ""
 #~ "<p>You received a cookie from<br/><b>%2%3</b><br/>Do you want to accept "
@@ -4650,7 +4450,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr[2] "Vēlaties pieņemt vai noraidīt?"
 
 #, fuzzy
-#~| msgid " <b>[Cross Domain]</b>"
 #~ msgctxt "@item:intext cross domain cookie"
 #~ msgid " [Cross Domain]"
 #~ msgstr " <b>[Starpdomēnu!]</b>"
@@ -4674,10 +4473,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Tikai šām sīkdatnēm"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select this option to accept/reject only this cookie. You will be "
-#~| "prompted if another cookie is received. <em>(see WebBrowsing/Cookies in "
-#~| "the System Settings)</em>."
 #~ msgid ""
 #~ "Select this option to only accept or reject this cookie. You will be "
 #~ "prompted again if you receive another cookie."
@@ -4690,12 +4485,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Visām sīkdatnēm no šī do&mēna"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select this option to accept/reject all cookies from this site. Choosing "
-#~| "this option will add a new policy for the site this cookie originated "
-#~| "from. This policy will be permanent until you manually change it from "
-#~| "the System Settings <em>(see WebBrowsing/Cookies in the System "
-#~| "Settings)</em>."
 #~ msgid ""
 #~ "Select this option to accept or reject all cookies from this site. "
 #~ "Choosing this option will add a new policy for the site this cookie "
@@ -4712,11 +4501,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Visām &sīkdatnēm"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select this option to accept/reject all cookies from anywhere. Choosing "
-#~| "this option will change the global cookie policy set in the System "
-#~| "Settings for all cookies <em>(see WebBrowsing/Cookies in the System "
-#~| "Settings)</em>."
 #~ msgid ""
 #~ "Select this option to accept/reject all cookies from anywhere. Choosing "
 #~ "this option will change the global cookie policy for all cookies until "
@@ -4731,7 +4515,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Sīkdatnes detaļas"
 
 #, fuzzy
-#~| msgid "Exposure:"
 #~ msgctxt ""
 #~ "@label a description string of how 'accessible' the cookie is (e.g. see "
 #~ "exposure string in this file)"
@@ -4746,26 +4529,22 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Rādīt nākamās sīkdatnes detaļas"
 
 #, fuzzy
-#~| msgid "Not specified"
 #~ msgctxt "@label cookie has no explicit 'Domain' value specified"
 #~ msgid "Not specified"
 #~ msgstr "Nav uzrādīts"
 
 #, fuzzy
-#~| msgid "End of Session"
 #~ msgctxt "@label the cookie expires when the browser session ends"
 #~ msgid "End of Session"
 #~ msgstr "Sesijas beigas"
 
 #, fuzzy
-#~| msgid "Secure servers only"
 #~ msgctxt ""
 #~ "@label exposure string - the cookie may only be used by https servers"
 #~ msgid "Secure servers only"
 #~ msgstr "Tikai drošiem serveriem"
 
 #, fuzzy
-#~| msgid "Secure servers, page scripts"
 #~ msgctxt ""
 #~ "@label exposure string - the cookie may be used by https servers AND "
 #~ "client-side javascripts"
@@ -4773,14 +4552,12 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Drošiem serveriem, skriptiem"
 
 #, fuzzy
-#~| msgid "Servers"
 #~ msgctxt ""
 #~ "@label exposure string - the cookie may only be used by http servers"
 #~ msgid "Servers"
 #~ msgstr "Serveri"
 
 #, fuzzy
-#~| msgid "Servers, page scripts"
 #~ msgctxt ""
 #~ "@label exposure string - the cookie may be used by http servers AND "
 #~ "client-side javascripts"
@@ -4788,7 +4565,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Serveriem, skriptiem"
 
 #, fuzzy
-#~| msgid "Details"
 #~ msgctxt ""
 #~ "@action:button show details about a cookie that needs approval. This "
 #~ "string gets >> and << appended, to visualize if the dialog expands or "
@@ -4800,7 +4576,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Tīkls"
 
 #, fuzzy
-#~| msgid "Malformed URL %1."
 #~ msgid "Malformed URL %1"
 #~ msgstr "Kļūdains URL %1."
 
@@ -4811,9 +4586,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "nav atbalstīts"
 
 #, fuzzy
-#~| msgid ""
-#~| "Internal error in server\n"
-#~| "%1"
 #~ msgid "Internal error in copyOrMove, should never happen"
 #~ msgstr ""
 #~ "Iekšēja kļūda serverī\n"
@@ -4847,18 +4619,14 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "%1"
 
 #, fuzzy
-#~| msgid "Got an invalid reply when calling %1"
 #~ msgid "Got an invalid reply when calling %1 -> %2"
 #~ msgstr "Saņemta nederīga atbilde uz izsaukumu %1"
 
 #, fuzzy
-#~| msgid "Do you really want to delete this item?"
-#~| msgid_plural "Do you really want to delete these %1 items?"
 #~ msgid "Do you want to retry?"
 #~ msgstr "Vai tiešām vēlaties dzēst šo %1 vienību?"
 
 #, fuzzy
-#~| msgid "Server Authentication"
 #~ msgid "Retry Authentication"
 #~ msgstr "Servera autentificēšana"
 
@@ -4879,7 +4647,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "<qt><b>%1</b> nav mājas mapes.</qt>"
 
 #, fuzzy
-#~| msgid "<qt>You do not have permission to run <b>%1</b>.</qt>"
 #~ msgid "<qt>There is no user called <b>%1</b>.</qt>"
 #~ msgstr "<qt>Jums nav tiesību darbināt <b>%1</b>.</qt>"
 
@@ -4944,7 +4711,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Saitēt šeit"
 
 #, fuzzy
-#~| msgid "Do you wish to store the passphrase in your wallet file?"
 #~ msgid "What do you wish to do with this file?"
 #~ msgstr "Vai vēlaties saglabāt paroli jūsu makā?"
 
@@ -4964,7 +4730,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Pārvieto"
 
 #, fuzzy
-#~| msgid "Rename"
 #~ msgid "Renaming"
 #~ msgstr "Pārdēvēt"
 
@@ -4993,7 +4758,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Atcelt: Mapes izveidošanu"
 
 #, fuzzy
-#~| msgid "Und&o: Create Folder"
 #~ msgid "Und&o: Create Folder(s)"
 #~ msgstr "&Atcelt: Mapes izveidošanu"
 
@@ -5001,7 +4765,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Atcelt: faila izveidošanu"
 
 #, fuzzy
-#~| msgid "Und&o: Rename"
 #~ msgid "Und&o: Batch Rename"
 #~ msgstr "&Atcelt: Pārdēvēšanu"
 
@@ -5021,10 +4784,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Faila kopēšanas atcelšanas apstiprināšana"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Do you want to permanently delete all items from Trash? This action "
-#~| "cannot be undone."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Do you really want to permanently delete this item?<nl/><filename>%1</"
@@ -5037,16 +4796,11 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Dzēst uz visiem laikiem"
 
 #, fuzzy
-#~| msgid "Delete Permanently"
 #~ msgctxt "@action:button"
 #~ msgid "Delete Permanently"
 #~ msgstr "Dzēst uz visiem laikiem"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Do you want to permanently delete all items from Trash? This action "
-#~| "cannot be undone."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Do you really want to permanently delete this item?<nl/><nl/><emphasis "
@@ -5062,10 +4816,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "Vai tiešām vēlaties pilnībā iztukšot miskasti? Šo darbību nevar atcelt."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Do you want to permanently delete all items from Trash? This action "
-#~| "cannot be undone."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Do you want to permanently delete all items from the Trash?<nl/><nl/"
@@ -5078,8 +4828,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Iztukšot miskasti"
 
 #, fuzzy
-#~| msgid "Do you really want to move this item to the trash?"
-#~| msgid_plural "Do you really want to move these %1 items to the trash?"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Do you really want to move this item to the Trash?<nl/><filename>%1</"
@@ -5087,8 +4835,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Vai tiešām vēlaties izmest miskastē šo %1 vienību?"
 
 #, fuzzy
-#~| msgid "Do you really want to move this item to the trash?"
-#~| msgid_plural "Do you really want to move these %1 items to the trash?"
 #~ msgid "Do you really want to move this item to the Trash?"
 #~ msgid_plural "Do you really want to move these %1 items to the Trash?"
 #~ msgstr[0] "Vai tiešām vēlaties izmest miskastē šo %1 vienību?"
@@ -5102,19 +4848,16 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "SSL"
 
 #, fuzzy
-#~| msgid "Add..."
 #~ msgctxt "@action:button"
 #~ msgid "Add..."
 #~ msgstr "Pievienot..."
 
 #, fuzzy
-#~| msgid "Edit"
 #~ msgctxt "@action:button"
 #~ msgid "Edit..."
 #~ msgstr "Rediģēt"
 
 #, fuzzy
-#~| msgid "Delete"
 #~ msgctxt "@action:button"
 #~ msgid "Delete"
 #~ msgstr "Dzēst"
@@ -5242,8 +4985,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "D&arbības"
 
 #, fuzzy
-#~| msgctxt "@title:menu"
-#~| msgid "&Open With..."
 #~ msgctxt "@title:menu"
 #~ msgid "&Open Folder With..."
 #~ msgstr "&Atvērt ar..."
@@ -5253,7 +4994,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Atvērt ar..."
 
 #, fuzzy
-#~| msgid "&Open with %1"
 #~ msgid "&Open folder with %1"
 #~ msgstr "At&vērt ar %1"
 
@@ -5261,8 +5001,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "At&vērt ar %1"
 
 #, fuzzy
-#~| msgctxt "@title:menu"
-#~| msgid "&Open With"
 #~ msgctxt "@title:menu"
 #~ msgid "&Open Folder With"
 #~ msgstr "&Atvērt ar"
@@ -5272,7 +5010,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Atvērt ar"
 
 #, fuzzy
-#~| msgid "&Application"
 #~ msgctxt "@action:inmenu Open With"
 #~ msgid "&Other Application..."
 #~ msgstr "&Programma"
@@ -5292,13 +5029,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Apturēt"
 
 #, fuzzy
-#~| msgid "Mounted on:"
 #~ msgid "Mounted From:"
 #~ msgstr "Montēts uz:"
 
 #, fuzzy
-#~| msgctxt "Amount of used and available space on this device or partition"
-#~| msgid "Free space:"
 #~ msgid "Free Space:"
 #~ msgstr "Brīvā vieta:"
 
@@ -5309,12 +5043,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Atrašanās vieta:"
 
 #, fuzzy
-#~| msgid "C&hange..."
 #~ msgid "Change..."
 #~ msgstr "&Mainīt..."
 
 #, fuzzy
-#~| msgid "Contents:"
 #~ msgid "Content:"
 #~ msgstr "Saturs:"
 
@@ -5331,13 +5063,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Failu sistēma:"
 
 #, fuzzy
-#~| msgctxt "@info:status"
-#~| msgid "Unknown size"
 #~ msgid "Unknown size"
 #~ msgstr "Nezināms izmērs"
 
 #, fuzzy
-#~| msgid "Mounted on:"
 #~ msgid "Mounted On:"
 #~ msgstr "Montēts uz:"
 
@@ -5345,7 +5074,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Piekļūts:"
 
 #, fuzzy
-#~| msgid "Open With"
 #~ msgid "Open With:"
 #~ msgstr "Atvērt ar"
 
@@ -5415,21 +5143,18 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "%c - komentārs"
 
 #, fuzzy
-#~| msgid "&Remember application association for this type of file"
 #~ msgid ""
 #~ "&Remember application association for all files of type\n"
 #~ "\"%1\" (%2)"
 #~ msgstr "Atce&rēties programmas piekārtojumu šim faila tipam"
 
 #, fuzzy
-#~| msgid "&Remember application association for this type of file"
 #~ msgid ""
 #~ "&Remember application association for all files of type\n"
 #~ "\"%1\""
 #~ msgstr "Atce&rēties programmas piekārtojumu šim faila tipam"
 
 #, fuzzy
-#~| msgid "&Terminal options:"
 #~ msgid "Terminal options"
 #~ msgstr "&Termināla parametri:"
 
@@ -5464,7 +5189,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Darbināt terminālī"
 
 #, fuzzy
-#~| msgid "&Terminal options:"
 #~ msgid "Terminal options:"
 #~ msgstr "&Termināla parametri:"
 
@@ -5478,7 +5202,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "nolasīt šo informāciju."
 
 #, fuzzy
-#~| msgid "&Do not close when command exits"
 #~ msgid "Do not close when command exits"
 #~ msgstr "&Neaizvērt, kad komanda beidz darbu"
 
@@ -5527,7 +5250,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "ieraksts uzdevumu joslā."
 
 #, fuzzy
-#~| msgid "Enable &launch feedback"
 #~ msgid "Enable launch feedback"
 #~ msgstr "Ieslēgt pa&laišanas reakciju"
 
@@ -5556,12 +5278,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Kom&entārs:"
 
 #, fuzzy
-#~| msgid "Use preset proxy environment &variables"
 #~ msgid "Environment Variables:"
 #~ msgstr "Izmantot sagatavotus starpniekservera &vides mainīgos"
 
 #, fuzzy
-#~| msgid "Enter the user name you want to run the application as here."
 #~ msgid "Type the command to start this application here."
 #~ msgstr "Ievadiet lietotājvārdu, ar kuru vēlaties darbināt programmu."
 
@@ -5576,21 +5296,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Pārlūkot..."
 
 #, fuzzy
-#~| msgid ""
-#~| "Type the command to start this application here.\n"
-#~| "\n"
-#~| "Following the command, you can have several place holders which will be "
-#~| "replaced with the actual values when the actual program is run:\n"
-#~| "%f - a single file name\n"
-#~| "%F - a list of files; use for applications that can open several local "
-#~| "files at once\n"
-#~| "%u - a single URL\n"
-#~| "%U - a list of URLs\n"
-#~| "%d - the directory of the file to open\n"
-#~| "%D - a list of directories\n"
-#~| "%i - the icon\n"
-#~| "%m - the mini-icon\n"
-#~| "%c - the caption"
 #~ msgid ""
 #~ "Type the arguments to use when starting this application here.\n"
 #~ "\n"
@@ -5621,8 +5326,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "%c - virsraksts"
 
 #, fuzzy
-#~| msgctxt "KFile System Bookmarks"
-#~| msgid "Documents"
 #~ msgid "&Arguments:"
 #~ msgstr "Dokumenti"
 
@@ -5703,9 +5406,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Paplašināti parametri"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>Could not save properties. You do not have sufficient access to "
-#~| "write to <b>%1</b>.</qt>"
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Could not save properties due to insufficient write access to:<nl/"
@@ -5730,8 +5430,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Atsvaidzināt"
 
 #, fuzzy
-#~| msgctxt "@item:inmenu Open With, %1 is application name"
-#~| msgid "%1"
 #~ msgid "%1:"
 #~ msgstr "%1"
 
@@ -5763,12 +5461,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr[2] "%1 apakšmapju"
 
 #, fuzzy
-#~| msgid "Calculating..."
 #~ msgid "Calculating...\n"
 #~ msgstr "Aprēķina..."
 
 #, fuzzy
-#~| msgid "At least %1"
 #~ msgid "At least %1\n"
 #~ msgstr "Vismaz %1"
 
@@ -5776,23 +5472,19 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Jaunais faila nosaukums ir tukšs."
 
 #, fuzzy
-#~| msgid "&Supported file types:"
 #~ msgid "No registered file type"
 #~ msgstr "&Atbalstītie failu tipi:"
 
 #, fuzzy
-#~| msgid "Choose Application"
 #~ msgid "No associated application"
 #~ msgstr "Izvēlieties programmu"
 
 #, fuzzy
-#~| msgid "Created:"
 #~ msgctxt "@action:button Create new file type"
 #~ msgid "Create…"
 #~ msgstr "Izveidots:"
 
 #, fuzzy
-#~| msgid "C&hange..."
 #~ msgctxt "@action:button"
 #~ msgid "Change…"
 #~ msgstr "&Mainīt..."
@@ -5801,12 +5493,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nav pieejas"
 
 #, fuzzy
-#~| msgid "Can View & Modify Content"
 #~ msgid "Can View & Modify"
 #~ msgstr "Var aplūkot un mainīt saturu"
 
 #, fuzzy
-#~| msgid "Can View Content"
 #~ msgid "Can Only View Content"
 #~ msgstr "Var aplūkot saturu"
 
@@ -5814,7 +5504,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Var aplūkot un mainīt saturu"
 
 #, fuzzy
-#~| msgid "Can View Content"
 #~ msgid "Can Only View/Read Content"
 #~ msgstr "Var aplūkot saturu"
 
@@ -6061,7 +5750,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "U&RL"
 
 #, fuzzy
-#~| msgid "Only executables on local file systems are supported."
 #~ msgid ""
 #~ "Could not save properties. Only entries on local file systems are "
 #~ "supported."
@@ -6143,14 +5831,11 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "%1 līdz %2"
 
 #, fuzzy
-#~| msgctxt "@item:inmenu Open With, %1 is application name"
-#~| msgid "%1"
 #~ msgctxt "@action:inmenu Search for <text> with"
 #~ msgid "%1"
 #~ msgstr "%1"
 
 #, fuzzy
-#~| msgid "Change &Policy..."
 #~ msgid "Configure Web Shortcuts..."
 #~ msgstr "Mainīt &noteikumus..."
 
@@ -6210,11 +5895,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Pielietot &visam"
 
 #, fuzzy
-#~| msgid ""
-#~| "Files and folders will be copied into the existing directory, alongside "
-#~| "its existing contents.\n"
-#~| "You will be prompted again in case of a conflict with an existing file "
-#~| "in the directory."
 #~ msgid ""
 #~ "When this is checked the button pressed will be applied to all subsequent "
 #~ "folder conflicts for the remainder of the current job.\n"
@@ -6255,7 +5935,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "Jums vaicās, ja būs konflikts ar kādu eksistējošu failu mapē."
 
 #, fuzzy
-#~| msgid "Overwrite File?"
 #~ msgctxt "Overwrite files into an existing folder when files are older"
 #~ msgid "&Overwrite older files"
 #~ msgstr "Pārrakstīt failu?"
@@ -6283,22 +5962,18 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Mērķis"
 
 #, fuzzy
-#~| msgid "Warning, the destination is more recent."
 #~ msgid "The destination is <b>smaller by %1</b>"
 #~ msgstr "Brīdinājums. Mērķis ir jaunāks."
 
 #, fuzzy
-#~| msgid "the extension <b>%1</b>"
 #~ msgid "The destination is <b>bigger by %1</b>"
 #~ msgstr "paplašinājums <b>%1</b>"
 
 #, fuzzy
-#~| msgid "The new file name is empty."
 #~ msgid "The files are identical."
 #~ msgstr "Jaunais faila nosaukums ir tukšs."
 
 #, fuzzy
-#~| msgid "The new file name is empty."
 #~ msgid "The files are different."
 #~ msgstr "Jaunais faila nosaukums ir tukšs."
 
@@ -6315,25 +5990,21 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Pārdēvēt:"
 
 #, fuzzy
-#~| msgid "Rename"
 #~ msgctxt "@title:window"
 #~ msgid "Rename Item"
 #~ msgstr "Pārdēvēt"
 
 #, fuzzy
-#~| msgid "Rename"
 #~ msgctxt "@title:window"
 #~ msgid "Rename Items"
 #~ msgstr "Pārdēvēt"
 
 #, fuzzy
-#~| msgid "&Rename"
 #~ msgctxt "@action:button"
 #~ msgid "&Rename"
 #~ msgstr "&Pārdēvēt"
 
 #, fuzzy
-#~| msgid "File name:"
 #~ msgctxt ""
 #~ "This a template for new filenames, # is replaced by a number later, must "
 #~ "be the end character"
@@ -6341,7 +6012,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Faila nosaukums:"
 
 #, fuzzy
-#~| msgid "Change the selected identifier text."
 #~ msgctxt "@label:textbox"
 #~ msgid "Rename the %1 selected item to:"
 #~ msgid_plural "Rename the %1 selected items to:"
@@ -6356,7 +6026,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Mēģināt vēlreiz"
 
 #, fuzzy
-#~| msgid "Replace"
 #~ msgid "Replace All"
 #~ msgstr "Aizvietot"
 
@@ -6364,7 +6033,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Izlaist"
 
 #, fuzzy
-#~| msgid "Skip"
 #~ msgid "Skip All"
 #~ msgstr "Izlaist"
 
@@ -6413,10 +6081,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "Pārtrauc, jo nevar noteikt datora identitāti."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Do you want to permanently delete all items from Trash? This action "
-#~| "cannot be undone."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Do you really want to permanently delete this item?<nl/><nl/><filename>"
@@ -6426,10 +6090,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "Vai tiešām vēlaties pilnībā iztukšot miskasti? Šo darbību nevar atcelt."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Do you want to permanently delete all items from Trash? This action "
-#~| "cannot be undone."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Do you really want to permanently delete this %1 item?<nl/><nl/><emphasis "
@@ -6445,10 +6105,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "Vai tiešām vēlaties pilnībā iztukšot miskasti? Šo darbību nevar atcelt."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Do you want to permanently delete all items from Trash? This action "
-#~| "cannot be undone."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Moving this item to Trash failed as it is too large. Permanently delete "
@@ -6458,10 +6114,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "Vai tiešām vēlaties pilnībā iztukšot miskasti? Šo darbību nevar atcelt."
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Do you want to permanently delete all items from Trash? This action "
-#~| "cannot be undone."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Moving this %1 item to Trash failed as it is too large. Permanently "
@@ -6479,8 +6131,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "Vai tiešām vēlaties pilnībā iztukšot miskasti? Šo darbību nevar atcelt."
 
 #, fuzzy
-#~| msgid "Do you really want to move this item to the trash?"
-#~| msgid_plural "Do you really want to move these %1 items to the trash?"
 #~ msgctxt "@info"
 #~ msgid "Do you really want to move this %1 item to the Trash?"
 #~ msgid_plural "Do you really want to move these %1 items to the Trash?"
@@ -6489,19 +6139,16 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr[2] "Vai tiešām vēlaties izmest miskastē šo %1 vienību?"
 
 #, fuzzy
-#~| msgid "Do not ask again"
 #~ msgctxt "@option:checkbox"
 #~ msgid "Do not ask again"
 #~ msgstr "Vairs nejautāt"
 
 #, fuzzy
-#~| msgid "Do not ask again"
 #~ msgctxt "@option:check"
 #~ msgid "Do not ask again"
 #~ msgstr "Vairs nejautāt"
 
 #, fuzzy
-#~| msgid "Do not ask again"
 #~ msgctxt "@option:check"
 #~ msgid "Do not show this message again"
 #~ msgstr "Vairs nejautāt"
@@ -6524,22 +6171,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nezināms HTTP vārds"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p><h1>Cookies</h1> Cookies contain information that Konqueror (or other "
-#~| "KDE applications using the HTTP protocol) stores on your computer, "
-#~| "initiated by a remote Internet server. This means that a web server can "
-#~| "store information about you and your browsing activities on your machine "
-#~| "for later use. You might consider this an invasion of privacy.</p><p> "
-#~| "However, cookies are useful in certain situations. For example, they are "
-#~| "often used by Internet shops, so you can 'put things into a shopping "
-#~| "basket'. Some sites require you have a browser that supports cookies.</"
-#~| "p><p> Because most people want a compromise between privacy and the "
-#~| "benefits cookies offer, KDE offers you the ability to customize the way "
-#~| "it handles cookies. So you might want to set KDE's default policy to ask "
-#~| "you whenever a server wants to set a cookie, allowing you to decide. For "
-#~| "your favorite shopping web sites that you trust, you might want to set "
-#~| "the policy to accept, then you can access the web sites without being "
-#~| "prompted every time KDE receives a cookie.</p>"
 #~ msgid ""
 #~ "<h1>Cookies</h1><p>Cookies contain information that KDE applications "
 #~ "using the HTTP protocol (like Konqueror) store on your computer, "
@@ -6578,27 +6209,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "<h1>Sīkdatņu pārvaldības ātrā palīdzība</h1>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p><h1>Cookies</h1> Cookies contain information that Konqueror (or any "
-#~| "other KDE application using the HTTP protocol) stores on your computer "
-#~| "from a remote Internet server. This means that a web server can store "
-#~| "information about you and your browsing activities on your machine for "
-#~| "later use. You might consider this an invasion of privacy.</"
-#~| "p><p>However, cookies are useful in certain situations. For example, "
-#~| "they are often used by Internet shops, so you can 'put things into a "
-#~| "shopping basket'. Some sites require you have a browser that supports "
-#~| "cookies.</p><p>Because most people want a compromise between privacy and "
-#~| "the benefits cookies offer, KDE offers you the ability to customize the "
-#~| "way it handles cookies. You might, for example want to set KDE's default "
-#~| "policy to ask you whenever a server wants to set a cookie or simply "
-#~| "reject or accept everything. For example, you might choose to accept all "
-#~| "cookies from your favorite shopping web site. For this all you have to "
-#~| "do is either browse to that particular site and when you are presented "
-#~| "with the cookie dialog box, click on <i> This domain </i> under the "
-#~| "'apply to' tab and choose accept or simply specify the name of the site "
-#~| "in the <i> Domain Specific Policy </i> tab and set it to accept. This "
-#~| "enables you to receive cookies from trusted web sites without being "
-#~| "asked every time KDE receives a cookie.</p>"
 #~ msgid ""
 #~ "<h1>Cookies</h1><p>Cookies contain information that KDE application using "
 #~ "the HTTP protocol (like Konqueror) stores on your computer from a remote "
@@ -6667,8 +6277,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "p>"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Configure Shown Data"
 #~ msgid "Configure enhanced browsing features"
 #~ msgstr "Konfigurēt rādāmos datus"
 
@@ -6691,12 +6299,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Darbvirsma nav pieslēgta tīklam"
 
 #, fuzzy
-#~| msgid "mounting is not supported by wince."
 #~ msgid "mounting is not supported by Windows CE."
 #~ msgstr "wince neatbalsta montēšanu."
 
 #, fuzzy
-#~| msgid "mounting is not supported by wince."
 #~ msgid "unmounting is not supported by Windows CE."
 #~ msgstr "wince neatbalsta montēšanu."
 
@@ -6732,7 +6338,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "qt>"
 
 #, fuzzy
-#~| msgid "Could not change ownership for %1."
 #~ msgid "Could not find any application or handler for %1"
 #~ msgstr "Nevar izmainīt īpašnieku priekš %1."
 
@@ -6764,7 +6369,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Darbināt līdz pabeigts"
 
 #, fuzzy
-#~| msgid "&D-Bus registration:"
 #~ msgid "D-Bus registration:"
 #~ msgstr "&D-Bus reģistrācija:"
 
@@ -6777,10 +6381,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Audio"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Do you want to permanently delete all items from Trash? This action "
-#~| "cannot be undone."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Do you really want to permanently delete this item?<nl/><filename>%1</"
@@ -6801,32 +6401,26 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Ikonas izmērs: %1 pikseļi (standarta izmērs)"
 
 #, fuzzy
-#~| msgid "Open With"
 #~ msgid "Open %1 in tab"
 #~ msgstr "Atvērt ar"
 
 #, fuzzy
-#~| msgid "You are not authorized to execute this file."
 #~ msgid "Authentication is required to delete this file."
 #~ msgstr "Jums nav atļauju darbināt šo failu."
 
 #, fuzzy
-#~| msgid "Click this button to create a new folder."
 #~ msgid "Authentication is required to create a folder."
 #~ msgstr "Nospiediet šo pogu, lai izveidotu jaunu mapi."
 
 #, fuzzy
-#~| msgid "Cannot open file"
 #~ msgid "Authentication is required to open this file."
 #~ msgstr "Neizdevās atvērt failu"
 
 #, fuzzy
-#~| msgid "You are not authorized to execute this file."
 #~ msgid "Authentication is required to rename this file."
 #~ msgstr "Jums nav atļauju darbināt šo failu."
 
 #, fuzzy
-#~| msgid "You are not authorized to execute this file."
 #~ msgid "Authentication is required to delete this folder."
 #~ msgstr "Jums nav atļauju darbināt šo failu."
 
@@ -6843,19 +6437,15 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Izņemt ierakstu '%1'"
 
 #, fuzzy
-#~| msgctxt "@action:button"
-#~| msgid "Enter a different name"
 #~ msgctxt "@action:button"
 #~ msgid "Enter a Different Name"
 #~ msgstr "Ievadiet citu nosaukumu"
 
 #, fuzzy
-#~| msgid "Invalid Filenames"
 #~ msgid "Invalid Directory Name"
 #~ msgstr "Nepareizi failu nosaukumi"
 
 #, fuzzy
-#~| msgid "Create new file type"
 #~ msgid "Create New File Type"
 #~ msgstr "Izveidot jaunu faila tipu"
 
@@ -6869,7 +6459,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nevar sazināties ar klauncher: %1"
 
 #, fuzzy
-#~| msgid "Launching %1"
 #~ msgid "klauncher said: %1"
 #~ msgstr "Palaiž %1"
 
@@ -6892,12 +6481,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Faila nosaukums:"
 
 #, fuzzy
-#~| msgid ""
-#~| "<h1>Cache</h1><p>This module lets you configure your cache settings.</"
-#~| "p><p>The cache is an internal memory in Konqueror where recently read "
-#~| "web pages are stored. If you want to retrieve a web page again that you "
-#~| "have recently read, it will not be downloaded from the Internet, but "
-#~| "rather retrieved from the cache, which is a lot faster.</p>"
 #~ msgid ""
 #~ "<h1>Cache</h1><p>This module lets you configure your cache settings.</"
 #~ "p><p>This specific cache is an area on the disk where recently read web "
@@ -6985,20 +6568,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Dublēt identifikāciju"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p><h1>Browser Identification</h1> The browser-identification module "
-#~| "allows you to have full control over how Konqueror will identify itself "
-#~| "to web sites you browse.</p><p>This ability to fake identification is "
-#~| "necessary because some web sites do not display properly when they "
-#~| "detect that they are not talking to current versions of either Netscape "
-#~| "Navigator or Internet Explorer, even if the browser actually supports "
-#~| "all the necessary features to render those pages properly. For such "
-#~| "sites, you can use this feature to try to browse them. Please understand "
-#~| "that this might not always work, since such sites might be using non-"
-#~| "standard web protocols and or specifications.</p><p><u>NOTE:</u> To "
-#~| "obtain specific help on a particular section of the dialog box, simply "
-#~| "click on the quick help button on the window title bar, then click on "
-#~| "the section for which you are seeking help.</p>"
 #~ msgid ""
 #~ "<h1>Browser Identification</h1><p>The browser-identification module "
 #~ "allows you to have full control over how KDE applications using the HTTP "
@@ -7231,8 +6800,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "%1"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Invalid Entry"
 #~ msgid "Invalid link target"
 #~ msgstr "Nederīgs ieraksts"
 
@@ -7240,10 +6807,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Pievienot tīkla mapi"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Do you want to permanently delete all items from Trash? This action "
-#~| "cannot be undone."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "Do you really want to permanently delete these %1 items?<nl/><nl/"
@@ -7252,8 +6815,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "Vai tiešām vēlaties pilnībā iztukšot miskasti? Šo darbību nevar atcelt."
 
 #, fuzzy
-#~| msgid "Do you really want to move this item to the trash?"
-#~| msgid_plural "Do you really want to move these %1 items to the trash?"
 #~ msgctxt "@info"
 #~ msgid "Do you really want to move these %1 items to the Trash?"
 #~ msgstr "Vai tiešām vēlaties izmest miskastē šo %1 vienību?"
@@ -7288,7 +6849,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "Sistēmas iestatījumos."
 
 #, fuzzy
-#~| msgid "A folder named %1 already exists."
 #~ msgid "A folder named \"%1\" already exists."
 #~ msgstr "Mape ar nosaukumu %1 jau eksistē."
 
@@ -7301,9 +6861,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid ""
-#~| "The name \"%1\" starts with a dot, so the directory will be hidden by "
-#~| "default."
 #~ msgctxt "@info"
 #~ msgid ""
 #~ "The name <filename>%1</filename> ends with a space, which is a bit "
@@ -7316,7 +6873,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Disks: %1"
 
 #, fuzzy
-#~| msgid "The new file name is empty."
 #~ msgid "The source file is bigger."
 #~ msgstr "Jaunais faila nosaukums ir tukšs."
 
@@ -7347,23 +6903,18 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Jums nav atļauju darbināt šo servisu."
 
 #, fuzzy
-#~| msgid "The certificate is invalid."
 #~ msgid "Specified socket path is invalid"
 #~ msgstr "Sertifikāts ir nederīgs."
 
 #, fuzzy
-#~| msgid "The protocol %1 is not supported."
 #~ msgid "The socket operation is not supported"
 #~ msgstr "Protokols %1 netiek uzturēts."
 
 #, fuzzy
-#~| msgid "Connection to Server Refused"
 #~ msgid "Connection refused"
 #~ msgstr "Savienojums ar serveri atteikts"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Permissions"
 #~ msgid "Permission denied"
 #~ msgstr "Atļaujas"
 
@@ -7374,14 +6925,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Nezināma kļūda"
 
 #, fuzzy
-#~| msgid "Could not login to %1."
 #~ msgid "Could not set non-blocking mode"
 #~ msgstr "Nevar pieteikties %1."
 
 #, fuzzy
-#~| msgid ""
-#~| "URL cannot be listed\n"
-#~| "%1"
 #~ msgid "Path cannot be used"
 #~ msgstr ""
 #~ "Šim URL nevar iegūt vienību sarakstu\n"
@@ -7394,12 +6941,10 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Tikai lasāma failu sistēma"
 
 #, fuzzy
-#~| msgid "Unknown Error"
 #~ msgid "Unknown socket error"
 #~ msgstr "Nezināma kļūda"
 
 #, fuzzy
-#~| msgid "Writing to %1 is not supported."
 #~ msgid "Operation not supported"
 #~ msgstr "Rakstīšana uz %1 nav atbalstīta."
 
@@ -7410,45 +6955,36 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "SSL atbalsts nav pieejams šajā KDE būvējumā."
 
 #, fuzzy
-#~| msgid "The certificate's CA (Certificate Authority) is invalid."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate authority's certificate is invalid"
 #~ msgstr "Sertifikāta CA (sertifikāta autoritāte) ir nederīga."
 
 #, fuzzy
-#~| msgid "The certificate has been revoked."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate has expired"
 #~ msgstr "Sertifikāts ir anulēts."
 
 #, fuzzy
-#~| msgid "The certificate is invalid."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate is invalid"
 #~ msgstr "Sertifikāts ir nederīgs."
 
 #, fuzzy
-#~| msgid "The certificate has not been issued for this host."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate is not signed by any trusted certificate authority"
 #~ msgstr "Sertifikāts ir izsniegts citai vietnei."
 
 #, fuzzy
-#~| msgid "The certificate has been revoked."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate has been revoked"
 #~ msgstr "Sertifikāts ir anulēts."
 
 #, fuzzy
-#~| msgid "The certificate has not been issued for this host."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate is unsuitable for this purpose"
 #~ msgstr "Sertifikāts ir izsniegts citai vietnei."
 
 #, fuzzy
-#~| msgid ""
-#~| "The CA's (Certificate Authority) certificate can not be found. Most "
-#~| "likely, your trust chain is broken."
 #~ msgctxt "SSL error"
 #~ msgid ""
 #~ "The root certificate authority's certificate is not trusted for this "
@@ -7458,9 +6994,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "uzticamības ķēde ir bojāta."
 
 #, fuzzy
-#~| msgid ""
-#~| "The certificate's CA (Certificate Authority) is not allowed to sign "
-#~| "certificates."
 #~ msgctxt "SSL error"
 #~ msgid ""
 #~ "The certificate authority's certificate is marked to reject this "
@@ -7470,31 +7003,26 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "sertifikātus."
 
 #, fuzzy
-#~| msgid "Do not send a certificate"
 #~ msgctxt "SSL error"
 #~ msgid "The peer did not present any certificate"
 #~ msgstr "Nesūtīt sertifikātu"
 
 #, fuzzy
-#~| msgid "The certificate has not been issued for this host."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate does not apply to the given host"
 #~ msgstr "Sertifikāts ir izsniegts citai vietnei."
 
 #, fuzzy
-#~| msgid "The certificate has not been issued for this host."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate cannot be verified for internal reasons"
 #~ msgstr "Sertifikāts ir izsniegts citai vietnei."
 
 #, fuzzy
-#~| msgid "The certificate is valid."
 #~ msgctxt "SSL error"
 #~ msgid "The certificate chain is too long"
 #~ msgstr "Sertifikāts ir derīgs."
 
 #, fuzzy
-#~| msgid "Unknown Error"
 #~ msgctxt "SSL error"
 #~ msgid "Unknown error"
 #~ msgstr "Nezināma kļūda"
@@ -7507,7 +7035,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "Sakne"
 
 #, fuzzy
-#~| msgid "Could not change permissions for %1."
 #~ msgid "Could not change permissions for '%1'"
 #~ msgstr "Nevar izmainīt atļaujas priekš %1."
 
@@ -7566,17 +7093,14 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ msgstr "&Citu..."
 
 #, fuzzy
-#~| msgid "C&ontinue"
 #~ msgid "Continue"
 #~ msgstr "T&urpināt"
 
 #, fuzzy
-#~| msgid "<qt>The template file <b>%1</b> does not exist.</qt>"
 #~ msgid "<qt>The file or folder <b>%1</b> does not exist.</qt>"
 #~ msgstr "<qt>Šablona fails <b>%1</b> neeksistē.</qt>"
 
 #, fuzzy
-#~| msgid "Ad&vanced Options"
 #~ msgid "Advanced options"
 #~ msgstr "&Paplašināti parametri"
 
@@ -7625,7 +7149,6 @@ msgstr "Ievietot vaicājuma vietturi"
 #~ "ikonu joslā."
 
 #, fuzzy
-#~| msgid "&Place in system tray"
 #~ msgid "Place in system tray"
 #~ msgstr "&Novietot sistēmas ikonu joslā"
 

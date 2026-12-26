@@ -9,16 +9,16 @@ msgstr ""
 "Project-Id-Version: kio_man\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-06 00:46+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.08.3\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kio_man.cpp:517
 #, kde-kuit-format
@@ -36,7 +36,7 @@ msgstr ""
 "„man“ lapu nosaukumos ir nozīme lielajiem un mazajiem burtiem.<nl/><nl/>Ja "
 "nosaukums ir pareizs, iespējams, jāpaplašina „man“ lapu meklēšanas ceļš, "
 "izmantojot vai nu vides mainīgo <envar>MANPATH</envar>, vai konfigurācijas "
-"datni direktorijā <filename>/etc</filename>."
+"datni mapē <filename>/etc</filename>."
 
 #: kio_man.cpp:632
 #, kde-kuit-format

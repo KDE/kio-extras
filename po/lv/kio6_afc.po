@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kio-extras\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-30 00:44+0000\n"
-"PO-Revision-Date: 2026-12-13 10:30+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -82,7 +82,7 @@ msgstr "„Apple“ ierīces"
 #, kde-format
 msgctxt "Link to folder with files stored inside apps"
 msgid "Apps"
-msgstr "Programmas"
+msgstr "Lietotnes"
 
 #: kio_afc.cpp:617
 #, kde-format
