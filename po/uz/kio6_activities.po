@@ -63,4 +63,4 @@ msgstr "Joriy faoliyat"
 #: KioActivities.cpp:112 KioActivitiesApi.cpp:88
 #, kde-format
 msgid "Activity"
-msgstr "Faoliyat turi (komnata)"
+msgstr "Faoliyat"

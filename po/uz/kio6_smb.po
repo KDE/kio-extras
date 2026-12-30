@@ -73,7 +73,7 @@ msgid ""
 "Unknown file type, neither directory or file."
 msgstr ""
 "%1:\n"
-"Noma'lum fayl turi, na jild va na fayl."
+"Nomaʼlum fayl turi, na jild va na fayl."
 
 #: kio_smb_browse.cpp:298
 #, kde-format
@@ -116,7 +116,7 @@ msgid ""
 "network is setup without any name conflicts between names used by Windows "
 "and by UNIX name resolution."
 msgstr ""
-"Körsatilgan nom yagona serverga aylantirib bölmadi. Tarmoğingiz Windows va "
+"Körsatilgan nomni yagona serverga aylantirib bölmadi. Tarmoğingiz Windows va "
 "UNIX nomlarini aniqlaşda işlatiladigan nomlar örtasida ziddiyatlarsiz "
 "sozlanganligiga işonç hosil qiling."
 
