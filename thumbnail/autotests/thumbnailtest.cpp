@@ -305,6 +305,10 @@ private:
             QVERIFY(QDir().mkpath(configPath));
             KConfig kdeglobals(configPath + QStringLiteral("/kdeglobals"), KConfig::SimpleConfig);
             KConfigGroup(&kdeglobals, QStringLiteral("Icons")).writeEntry("Theme", QStringLiteral("kio-extras-test"));
+            // The names other than VIDEO_TS lead back to the folder itself or out of it, and are ignored
+            KConfigGroup(&kdeglobals, QStringLiteral("PreviewSettings"))
+                .writeEntry("PropagationDirectories",
+                            QStringList{QString(), QStringLiteral("."), QStringLiteral("./"), QStringLiteral(".."), QStringLiteral("VIDEO_TS")});
             QVERIFY(kdeglobals.sync());
         }
 

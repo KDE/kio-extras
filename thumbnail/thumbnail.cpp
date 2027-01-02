@@ -539,7 +539,12 @@ QImage ThumbnailProtocol::thumbForDirectory(const QString &directory)
     if (m_propagationDirectories.isEmpty()) {
         // Directories that the directory preview will be propagated into if there is no direct sub-directories
         const QStringList propagationDirectoriesList = globalConfig.readEntry("PropagationDirectories", QStringList() << "VIDEO_TS");
-        m_propagationDirectories = QSet<QString>(propagationDirectoriesList.begin(), propagationDirectoriesList.end());
+        for (const QString &name : propagationDirectoriesList) {
+            // Only the name of a subfolder: "." would propagate a folder into itself forever
+            if (!name.isEmpty() && name != QLatin1String(".") && name != QLatin1String("..") && !name.contains(QLatin1Char('/'))) {
+                m_propagationDirectories.insert(name);
+            }
+        }
     }
 
     const int tiles = 2; // Count of items shown on each dimension
